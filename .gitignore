@@ -1,0 +1,7 @@
+powerpoints/
+slide_previews/
+*.pptx
+*.py
+*.bat
+*.png
+__pycache__/
