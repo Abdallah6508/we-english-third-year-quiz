@@ -209,6 +209,7 @@ html, body {
   font-weight: 900;
   line-height: 1.1;
   letter-spacing: -0.8px;
+  margin-bottom: 22px;
   background: linear-gradient(120deg, #ffffff 10%, #c4b5fd 52%, #67e8f9 95%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
