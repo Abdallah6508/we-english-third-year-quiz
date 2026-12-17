@@ -159,33 +159,22 @@ html, body {
 .school-chip {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
-  text-align: left;
+  gap: 10px;
   font-weight: 800;
   font-size: 0.92rem;
   color: var(--text-soft);
 }
-.school-meta {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  line-height: 1.25;
-}
-.school-name {
-  font-size: 0.94rem;
-  font-weight: 800;
-  color: var(--text);
-}
-.supervisor-top {
-  font-size: 0.86rem;
+.supervisor-banner {
+  font-size: 1rem;
   font-weight: 700;
   color: var(--text-soft);
+  margin-bottom: 10px;
 }
-.supervisor-top strong {
+.supervisor-banner strong {
   color: var(--gold);
   font-weight: 900;
 }
-[data-theme="light"] .supervisor-top strong {
+[data-theme="light"] .supervisor-banner strong {
   color: #6d28d9;
 }
 .we-badge {
