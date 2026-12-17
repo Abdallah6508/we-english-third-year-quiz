@@ -1,4 +1,4 @@
-/* Auto-registered from verified Unit 6 bank (50 questions) */
+/* Unit 6: Let's Hang Out! — 100 Unique Verified Questions */
 window.QUIZ_UNITS = window.QUIZ_UNITS || {};
 window.UNIT6_VIDEOS = {
   "lesson2": {
@@ -825,6 +825,802 @@ window.QUIZ_UNITS.unit6 = {
       ],
       "answer": 1,
       "explanation": "Using Unit 6's real benefits (stress-reducing hormones, better mood, stronger immune system) makes a persuasive argument."
+    },
+    {
+      "id": "unit6_x01",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Spending quality time laughing with close friends can dramatically __________ your mood and energy.",
+      "options": [
+        "warn",
+        "spill",
+        "decline",
+        "boost"
+      ],
+      "answer": 3,
+      "explanation": "'Boost' means to lift, increase, or improve something such as your mood or immune system."
+    },
+    {
+      "id": "unit6_x02",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "She had to politely __________ the dinner invitation because she was studying for her final exam.",
+      "options": [
+        "decline",
+        "cheer",
+        "celebrate",
+        "boost"
+      ],
+      "answer": 0,
+      "explanation": "'Decline' means to politely refuse an offer or invitation."
+    },
+    {
+      "id": "unit6_x03",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "The downtown café had a warm, __________ atmosphere filled with music and laughter.",
+      "options": [
+        "lonely",
+        "lively",
+        "mortifying",
+        "superficial"
+      ],
+      "answer": 1,
+      "explanation": "'Lively' describes a place full of energy, excitement, and cheerful activity."
+    },
+    {
+      "id": "unit6_x04",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "What is the closest synonym of the adjective 'mortifying' from Lesson 1?",
+      "options": [
+        "extremely embarrassing",
+        "deeply relaxing",
+        "wonderfully exciting",
+        "slightly noisy"
+      ],
+      "answer": 0,
+      "explanation": "'Mortifying' means extremely embarrassing or humiliating."
+    },
+    {
+      "id": "unit6_x05",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "True friends show genuine __________ — understanding and sharing each other's feelings.",
+      "options": [
+        "quantity",
+        "promotion",
+        "schedule",
+        "empathy"
+      ],
+      "answer": 3,
+      "explanation": "'Empathy' is the ability to understand and genuinely share another person's emotions."
+    },
+    {
+      "id": "unit6_x06",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "What is the antonym of the adverb 'superficially' (only on the surface)?",
+      "options": [
+        "profoundly / deeply",
+        "rarely / seldom",
+        "casually / quickly",
+        "lightly / briefly"
+      ],
+      "answer": 0,
+      "explanation": "'Profoundly' or 'deeply' is the opposite of 'superficially'."
+    },
+    {
+      "id": "unit6_x07",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Rawan worked so hard all year that she earned a well-deserved job __________.",
+      "options": [
+        "compromise",
+        "promotion",
+        "embarrassment",
+        "decline"
+      ],
+      "answer": 1,
+      "explanation": "A 'promotion' is moving up to a higher, more responsible position at work."
+    },
+    {
+      "id": "unit6_x08",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "The stars wore __________ evening outfits on the red carpet at the film festival.",
+      "options": [
+        "glamorous",
+        "mortifying",
+        "packed",
+        "superficial"
+      ],
+      "answer": 0,
+      "explanation": "'Glamorous' means stylish, attractive, and excitingly elegant."
+    },
+    {
+      "id": "unit6_x09",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Which casual phrasal verb in Unit 6's title means 'to spend relaxed social time with friends'?",
+      "options": [
+        "call off",
+        "give up",
+        "break down",
+        "hang out"
+      ],
+      "answer": 3,
+      "explanation": "'Hang out' means to spend enjoyable, informal time together with friends."
+    },
+    {
+      "id": "unit6_x10",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Even when things went wrong, Sarah stayed __________ and smiled to make her friend feel better.",
+      "options": [
+        "furious",
+        "packed",
+        "cheerful",
+        "mortifying"
+      ],
+      "answer": 2,
+      "explanation": "'Cheerful' means noticeably happy, upbeat, and optimistic."
+    },
+    {
+      "id": "unit6_x11",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Regular social interaction strengthens your __________ system so your body fights illness better.",
+      "options": [
+        "schedule",
+        "plot",
+        "immune",
+        "promotion"
+      ],
+      "answer": 2,
+      "explanation": "Unit 6 notes that healthy socializing boosts both mental health and your physical immune system."
+    },
+    {
+      "id": "unit6_x12",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "What does it mean to 'stand by someone's side' as a true friend?",
+      "options": [
+        "Refuse to forgive small accidents",
+        "Only talk to them when everything is perfect",
+        "Support and stay loyal to them even during awkward or difficult moments",
+        "Ignore their messages when busy"
+      ],
+      "answer": 2,
+      "explanation": "True friends stand by your side with kindness and loyalty when accidents or tough times happen."
+    },
+    {
+      "id": "unit6_x13",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "On which day of the week did the friends meet at the downtown restaurant in 'An Embarrassing Moment'?",
+      "options": [
+        "Monday",
+        "Wednesday",
+        "Tuesday",
+        "Saturday"
+      ],
+      "answer": 3,
+      "explanation": "Lesson 1's story begins with the group meeting downtown on Saturday to celebrate Rawan's promotion."
+    },
+    {
+      "id": "unit6_x14",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Why was the spilled drink incident in Lesson 1 especially mortifying for the narrator?",
+      "options": [
+        "Rawan forgot to attend her own celebration",
+        "They accidentally walked into the wrong restaurant",
+        "It splashed all over Sarah's brand-new white dress in a packed restaurant",
+        "The restaurant had no napkins available"
+      ],
+      "answer": 2,
+      "explanation": "Splashing juice onto a friend's brand-new white dress in public felt mortifying — until Sarah laughed kindly."
+    },
+    {
+      "id": "unit6_x15",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "How did Sarah's gracious reaction change the mood after the juice spilled on her dress?",
+      "options": [
+        "She stopped speaking to the entire group",
+        "Her kindness turned an awkward disaster into a warm reminder of true friendship",
+        "She walked out of the restaurant immediately",
+        "She asked the waiter to charge the narrator twice"
+      ],
+      "answer": 1,
+      "explanation": "Sarah forgave the narrator warmly, showing how real friends value people over material things."
+    },
+    {
+      "id": "unit6_x16",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "According to Lesson 4 ('The Power of Human Connection'), why are face-to-face meetings still irreplaceable?",
+      "options": [
+        "Real-life interaction triggers happiness chemicals and deepens genuine empathy",
+        "People cannot talk online at all",
+        "Social media apps no longer allow text messages",
+        "Face-to-face meetings require zero time"
+      ],
+      "answer": 0,
+      "explanation": "While social media helps maintain contact, real-world hangouts bring deeper emotional and brain benefits."
+    },
+    {
+      "id": "unit6_x17",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "How does hanging out with friends help young people build the skill of 'compromise'?",
+      "options": [
+        "Friends stop sharing opinions altogether",
+        "Everyone goes home separately",
+        "One person always forces the group to obey",
+        "Friends practice agreeing on places, games, and plans that make everyone happy"
+      ],
+      "answer": 3,
+      "explanation": "Making group plans teaches flexibility, listening, and fair compromise."
+    },
+    {
+      "id": "unit6_x18",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "What downside of modern smartphones does Lesson 4 warn about regarding friendships?",
+      "options": [
+        "Some people begin preferring screen chats over meaningful face-to-face gatherings",
+        "Phones erase happy memories from the brain",
+        "Phones stop people from making new friends at work",
+        "Phones make it impossible to schedule a café meetup"
+      ],
+      "answer": 0,
+      "explanation": "Lesson 4 notes technology is double-edged: handy for keeping in touch, but risky if it replaces real meetings."
+    },
+    {
+      "id": "unit6_x19",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "How does Lesson 4 view the natural change of friend groups as we grow older?",
+      "options": [
+        "It proves friendships are not worth investing time in",
+        "It is a normal part of life as people move, start jobs, and grow new interests",
+        "It means you can never make close friends again",
+        "It only happens to people who never use social media"
+      ],
+      "answer": 1,
+      "explanation": "Changing circles as life evolves is completely natural while keeping effort in meaningful bonds."
+    },
+    {
+      "id": "unit6_x20",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "What practical advice helps busy friends overcome 'packed schedules'?",
+      "options": [
+        "Making intentional time — even short coffee meetups or park walks — to stay connected",
+        "Waiting until retirement to see friends",
+        "Canceling every plan automatically",
+        "Only celebrating once every ten years"
+      ],
+      "answer": 0,
+      "explanation": "Prioritizing even simple regular meetups keeps friendships strong despite busy schedules."
+    },
+    {
+      "id": "unit6_x21",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "tf",
+      "prompt": "True or False: Hanging out with friends releases brain chemicals that help us feel happy and relaxed.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True! Lesson 4 confirms positive social time triggers mood-boosting, relaxing brain chemistry."
+    },
+    {
+      "id": "unit6_x22",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "tf",
+      "prompt": "True or False: According to Lesson 4, social media has ONLY negative effects on friendships.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False! Technology is BOTH beneficial (staying in touch across distance) and harmful if it replaces real meetings."
+    },
+    {
+      "id": "unit6_x23",
+      "topic": "Listening 3D",
+      "icon": "🎬",
+      "color": "#ec4899",
+      "video": "lesson2",
+      "type": "mcq",
+      "prompt": "In 'The Power of Socializing' (3D Video), what TWO areas of health benefit from spending time with friends?",
+      "options": [
+        "Only mental health, with zero physical effects",
+        "Both mental health and physical health (such as a stronger immune system)",
+        "Neither mental nor physical health",
+        "Only eyesight and hearing"
+      ],
+      "answer": 1,
+      "explanation": "The Lesson 2 3D video explains that socializing boosts mental well-being AND physical health."
+    },
+    {
+      "id": "unit6_x24",
+      "topic": "Listening 3D",
+      "icon": "🎬",
+      "color": "#ec4899",
+      "video": "lesson2",
+      "type": "mcq",
+      "prompt": "According to 'The Power of Socializing', why is having a few close friends better than hundreds of casual contacts?",
+      "options": [
+        "Because true emotional quality and trust matter far more than sheer quantity",
+        "Because large friend groups are illegal",
+        "Because close friends never talk online",
+        "Because you only need friends on weekends"
+      ],
+      "answer": 0,
+      "explanation": "Lesson 2 highlights the principle: 'Quality matters more than quantity' in lasting friendships."
+    },
+    {
+      "id": "unit6_x25",
+      "topic": "Listening 3D",
+      "icon": "🎬",
+      "color": "#ec4899",
+      "video": "lesson2",
+      "type": "mcq",
+      "prompt": "What role can online communities and messages play according to 'The Power of Socializing'?",
+      "options": [
+        "They never help anyone feel supported",
+        "They completely eliminate the need for in-person friendships",
+        "They always increase stress levels",
+        "They can provide genuine support and connection, especially when friends are far apart"
+      ],
+      "answer": 3,
+      "explanation": "The speaker acknowledges that online connections CAN provide real encouragement and support."
+    },
+    {
+      "id": "unit6_x26",
+      "topic": "Listening 3D",
+      "icon": "🎬",
+      "color": "#ec4899",
+      "video": "lesson2",
+      "type": "tf",
+      "prompt": "True or False (Lesson 2 3D Video): Spending time with friends helps reduce stress hormones in our bodies.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True! Positive socializing releases feel-good hormones that lower stress and brighten mood."
+    },
+    {
+      "id": "unit6_x27",
+      "topic": "Listening 3D",
+      "icon": "🎬",
+      "color": "#ec4899",
+      "video": "lesson3",
+      "type": "mcq",
+      "prompt": "In 'A Beautiful Day with Friends' (3D Video), where did Hend and her friends spend their sunny day outdoors?",
+      "options": [
+        "Inside a crowded shopping mall",
+        "In a school science lab",
+        "In a lovely park with a peaceful lake",
+        "At a noisy airport terminal"
+      ],
+      "answer": 2,
+      "explanation": "Hend and her friends enjoyed a picnic, games, and duck-watching by the lake in the park."
+    },
+    {
+      "id": "unit6_x28",
+      "topic": "Listening 3D",
+      "icon": "🎬",
+      "color": "#ec4899",
+      "video": "lesson3",
+      "type": "mcq",
+      "prompt": "Which outdoor activity did Hend and her friends enjoy AFTER eating their picnic lunch?",
+      "options": [
+        "Watching movies on separate tablets",
+        "Doing silent math worksheets",
+        "Running races, playing football, and taking funny photos together",
+        "Going straight home to sleep"
+      ],
+      "answer": 2,
+      "explanation": "After lunch (sandwiches, fruit, juice), they ran races, played football, and snapped funny photos."
+    },
+    {
+      "id": "unit6_x29",
+      "topic": "Listening 3D",
+      "icon": "🎬",
+      "color": "#ec4899",
+      "video": "lesson3",
+      "type": "mcq",
+      "prompt": "How did Hend and her friends wrap up their memorable day in the evening?",
+      "options": [
+        "They cooked a giant feast at a hotel",
+        "They swam across the park lake",
+        "They went to a loud midnight concert",
+        "They visited a small café near the park and ordered ice cream"
+      ],
+      "answer": 3,
+      "explanation": "In the evening they stopped by a cozy café near the park to share ice cream together."
+    },
+    {
+      "id": "unit6_x30",
+      "topic": "Listening 3D",
+      "icon": "🎬",
+      "color": "#ec4899",
+      "video": "lesson3",
+      "type": "tf",
+      "prompt": "True or False (Lesson 3 3D Video): Hend and her friends ended their afternoon peacefully watching ducks swim in the lake.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True! Later in the afternoon they relaxed by the water watching ducks glide peacefully across the lake."
+    },
+    {
+      "id": "unit6_x31",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "She wondered where __________ my keys the previous evening.",
+      "options": [
+        "have I left",
+        "I had left",
+        "had I left",
+        "did I leave"
+      ],
+      "answer": 1,
+      "explanation": "Reported questions ALWAYS use statement word order (subject + verb) — never auxiliary inversion!"
+    },
+    {
+      "id": "unit6_x32",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Could you tell me what time __________?",
+      "options": [
+        "the café closes",
+        "closes the café",
+        "does the café close",
+        "did the café close"
+      ],
+      "answer": 0,
+      "explanation": "Polite indirect questions ('Could you tell me...') also use statement word order without 'do/does/did'."
+    },
+    {
+      "id": "unit6_x33",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "My cousin wanted to know __________ we were going to the park that afternoon.",
+      "options": [
+        "what",
+        "did",
+        "that",
+        "if"
+      ],
+      "answer": 3,
+      "explanation": "Yes/No reported questions are introduced by 'if' or 'whether' (never 'that')."
+    },
+    {
+      "id": "unit6_x34",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The teacher asked Omar how long __________ English.",
+      "options": [
+        "he had been studying",
+        "has he studied",
+        "did he study",
+        "had he been studying"
+      ],
+      "answer": 0,
+      "explanation": "Present Perfect Continuous ('have you been studying') shifts to Past Perfect Continuous in statement order."
+    },
+    {
+      "id": "unit6_x35",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Do you know whether __________ free to hang out this Friday?",
+      "options": [
+        "is Tarek",
+        "Tarek is",
+        "does Tarek",
+        "was Tarek"
+      ],
+      "answer": 1,
+      "explanation": "'Do you know whether...' is a present indirect question -> statement order ('Tarek is') and no backshift."
+    },
+    {
+      "id": "unit6_x36",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Sarah asked me, 'Are you okay?' → Sarah asked me if __________ okay.",
+      "options": [
+        "I was",
+        "was I",
+        "am I",
+        "I am"
+      ],
+      "answer": 0,
+      "explanation": "'Are you' shifts to past statement order 'I was' after 'asked me if'."
+    },
+    {
+      "id": "unit6_x37",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The waiter inquired __________ we would like to order dessert.",
+      "options": [
+        "that",
+        "who",
+        "which",
+        "whether"
+      ],
+      "answer": 3,
+      "explanation": "'Inquired whether' is a polite formal way to report a Yes/No question."
+    },
+    {
+      "id": "unit6_x38",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "He asked his friend who __________ the funniest photo at the park.",
+      "options": [
+        "had taken",
+        "will take",
+        "takes",
+        "did take"
+      ],
+      "answer": 0,
+      "explanation": "When 'who' is the subject of the question, simply backshift Past Simple ('took') to Past Perfect ('had taken')."
+    },
+    {
+      "id": "unit6_x39",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Nour asked me what I __________ at eight o'clock the night before.",
+      "options": [
+        "was I doing",
+        "had been doing",
+        "did I do",
+        "am doing"
+      ],
+      "answer": 1,
+      "explanation": "Past Continuous ('were you doing') shifts to Past Perfect Continuous ('had been doing') in statement order."
+    },
+    {
+      "id": "unit6_x40",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Rawan asked us if we __________ attend her promotion dinner the following Saturday.",
+      "options": [
+        "would",
+        "will",
+        "shall",
+        "are"
+      ],
+      "answer": 0,
+      "explanation": "In reported questions after a past verb ('asked'), 'will' shifts back to 'would'."
+    },
+    {
+      "id": "unit6_x41",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Which punctuation mark goes at the END of a reported question like 'He asked me where I lived'?",
+      "options": [
+        "A question mark (?)",
+        "An exclamation mark (!)",
+        "A colon (:)",
+        "A full stop (period .)"
+      ],
+      "answer": 3,
+      "explanation": "Reported questions are grammatically statements, so they ALWAYS end with a period (.), NOT a question mark!"
+    },
+    {
+      "id": "unit6_x42",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "My mom asks me every day where I __________ after school.",
+      "options": [
+        "had gone",
+        "would go",
+        "am going",
+        "was going"
+      ],
+      "answer": 2,
+      "explanation": "Because the reporting verb 'asks' is in the PRESENT simple, keep the present tense ('am going')!"
+    },
+    {
+      "id": "unit6_x43",
+      "topic": "Review Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "What belongs in the 'Introduction' of a restaurant, film, or book review?",
+      "options": [
+        "A spoiler giving away the secret final twist",
+        "A list of grammar definitions",
+        "The name/title, basic background, and your initial overall impression",
+        "Only the phone number of the building"
+      ],
+      "answer": 2,
+      "explanation": "A review introduction identifies what is being reviewed and hooks the reader with an initial impression."
+    },
+    {
+      "id": "unit6_x44",
+      "topic": "Review Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Why should a trustworthy review include BOTH Pros and Cons (where relevant)?",
+      "options": [
+        "It replaces the introduction and conclusion",
+        "It proves you disliked everything",
+        "It makes your opinion feel balanced, honest, and helpful to readers",
+        "It confuses readers about your recommendation"
+      ],
+      "answer": 2,
+      "explanation": "Sharing specific strengths alongside honest minor drawbacks builds reader trust."
+    },
+    {
+      "id": "unit6_x45",
+      "topic": "Review Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "When reviewing a movie or novel, what golden rule should you follow about the ending?",
+      "options": [
+        "Reveal every secret twist in the very first sentence",
+        "Never mention the genre or main characters",
+        "Copy the entire script word for word",
+        "Summarize the plot hook WITHOUT giving away major spoilers"
+      ],
+      "answer": 3,
+      "explanation": "Good reviewers describe the premise and acting while keeping major plot twists unspoiled."
+    },
+    {
+      "id": "unit6_x46",
+      "topic": "Review Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which phrase is ideal for the 'Conclusion & Recommendation' section of a café review?",
+      "options": [
+        "Overall, I highly recommend this cozy café for students and friends looking to unwind.",
+        "He asked me whether the waiter was busy.",
+        "Once upon a time in 2045...",
+        "Firstly, the menu has coffee."
+      ],
+      "answer": 0,
+      "explanation": "A strong closing restates your verdict and specifies WHO will enjoy it most."
+    },
+    {
+      "id": "unit6_x47",
+      "topic": "Review Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which specific details make a restaurant review genuinely useful to readers?",
+      "options": [
+        "Listing the waiter's childhood biography",
+        "Food flavor, service speed, atmosphere, cleanliness, and value for money",
+        "Only saying 'It was nice' three times",
+        "Talking about the weather in another country"
+      ],
+      "answer": 1,
+      "explanation": "Concrete details about food, service, ambiance, and prices help readers decide whether to visit."
+    },
+    {
+      "id": "unit6_x48",
+      "topic": "Review Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which linking phrase smoothly shifts from Pros to Cons inside a review?",
+      "options": [
+        "On the downside, ...",
+        "For example, ...",
+        "In conclusion, ...",
+        "First of all, ..."
+      ],
+      "answer": 0,
+      "explanation": "'On the downside,...' or 'One minor drawback is...' cleanly introduces constructive criticism."
+    },
+    {
+      "id": "unit6_x49",
+      "topic": "Review Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "tf",
+      "prompt": "True or False: Using descriptive adjectives like 'lively', 'cozy', 'glamorous', and 'packed' makes a review far more vivid.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True! Vivid adjectives help readers immediately feel the atmosphere of the place or film."
+    },
+    {
+      "id": "unit6_x50",
+      "topic": "Review Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "tf",
+      "prompt": "True or False: A great review only gives a star rating without explaining any reasons or examples.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False! Reviews exist to inform and persuade using clear specific details, pros/cons, and a reasoned verdict."
     }
   ]
 };

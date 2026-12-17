@@ -1,4 +1,4 @@
-/* Unit 5: From Muscles to Mindset — 50 Unique Verified Questions */
+/* Unit 5: From Muscles to Mindset — 100 Unique Verified Questions */
 window.QUIZ_UNITS = window.QUIZ_UNITS || {};
 window.QUIZ_UNITS.unit5 = {
   "key": "unit5",
@@ -804,6 +804,794 @@ window.QUIZ_UNITS.unit5 = {
       ],
       "answer": 0,
       "explanation": "True! Lesson 5 lists dialog & description along with emotion & voice among the 7 pillars of narrative writing."
+    },
+    {
+      "id": "unit5_x01",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Large-scale production of goods in factories using modern machinery is called __________.",
+      "options": [
+        "manufacturing",
+        "construction",
+        "literacy",
+        "warmth"
+      ],
+      "answer": 0,
+      "explanation": "'Manufacturing' is producing goods on a large scale using machines and industrial processes."
+    },
+    {
+      "id": "unit5_x02",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "The economic field involved in building bridges, roads, and skyscrapers is __________.",
+      "options": [
+        "data management",
+        "emotion",
+        "collaboration",
+        "construction"
+      ],
+      "answer": 3,
+      "explanation": "'Construction' refers to the industry and work of building physical structures."
+    },
+    {
+      "id": "unit5_x03",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Deep human understanding of people's needs and feelings that guides wise decisions is __________.",
+      "options": [
+        "human insight",
+        "manufacturing",
+        "repetitive labor",
+        "basic income"
+      ],
+      "answer": 0,
+      "explanation": "'Human insight' (Unit 5 Lesson 1) is intuitive understanding and wisdom machines cannot replicate."
+    },
+    {
+      "id": "unit5_x04",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "The dramatic shift from muscle-based jobs to AI-supported careers is a workplace __________.",
+      "options": [
+        "imitation",
+        "transformation",
+        "plot",
+        "whisper"
+      ],
+      "answer": 1,
+      "explanation": "'Transformation' means a thorough, dramatic change in form or character."
+    },
+    {
+      "id": "unit5_x05",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "The ability to make sensible, fair, and wise decisions in complex situations is called __________.",
+      "options": [
+        "judgment",
+        "construction",
+        "overdependence",
+        "whisper"
+      ],
+      "answer": 0,
+      "explanation": "'Judgment' (Lesson 1) is the uniquely human capacity to evaluate complex situations wisely."
+    },
+    {
+      "id": "unit5_x06",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Global remote teams bring together talented workers from diverse cultural __________.",
+      "options": [
+        "industries",
+        "whispers",
+        "plots",
+        "backgrounds"
+      ],
+      "answer": 3,
+      "explanation": "'Backgrounds' refers to people's varied education, culture, and life experiences."
+    },
+    {
+      "id": "unit5_x07",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Dr. Sami's sensors could not __________ the genuine sparkle in the children's eyes.",
+      "options": [
+        "construct",
+        "manufacture",
+        "capture",
+        "diagnose"
+      ],
+      "answer": 2,
+      "explanation": "'Capture' (Lesson 4 story) means to record or express the true essence or emotion of a moment."
+    },
+    {
+      "id": "unit5_x08",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "A tiny flash of creativity that launches a brilliant new idea is a __________ of inspiration.",
+      "options": [
+        "plot",
+        "whisper",
+        "spark",
+        "workforce"
+      ],
+      "answer": 2,
+      "explanation": "A 'spark' (Lesson 4 vocab) is a bright flash of energy, excitement, or creative inspiration."
+    },
+    {
+      "id": "unit5_x09",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Even though robots can play notes accurately, listeners felt the music lacked human __________.",
+      "options": [
+        "literacy",
+        "industry",
+        "soul",
+        "construction"
+      ],
+      "answer": 2,
+      "explanation": "'Soul' refers to deep emotional spirit, warmth, and inner human feeling."
+    },
+    {
+      "id": "unit5_x10",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Being eager to learn, ask questions, and discover new knowledge describes a __________ mind.",
+      "options": [
+        "repetitive",
+        "lonely",
+        "old-fashioned",
+        "curious"
+      ],
+      "answer": 3,
+      "explanation": "'Curious' means strongly interested in learning and exploring how things work."
+    },
+    {
+      "id": "unit5_x11",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "As technology continues to __________ rapidly, schools keep updating their curricula.",
+      "options": [
+        "spill",
+        "bleach",
+        "advance",
+        "whisper"
+      ],
+      "answer": 2,
+      "explanation": "'Advance' means to move forward, develop, and make major progress."
+    },
+    {
+      "id": "unit5_x12",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Dr. Sami tried to __________ Amina's warmth with code, meaning to produce it again artificially.",
+      "options": [
+        "construct",
+        "recreate",
+        "diagnose",
+        "whisper"
+      ],
+      "answer": 1,
+      "explanation": "'Recreate' means to make or reproduce something again."
+    },
+    {
+      "id": "unit5_x13",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "According to Lesson 1, why do modern companies let advanced systems handle repetitive jobs?",
+      "options": [
+        "So human workers can focus on creativity, critical thinking, and judgment",
+        "Because machines have better emotional intelligence than people",
+        "So companies never have to hire human workers again",
+        "Because farming and construction no longer exist"
+      ],
+      "answer": 0,
+      "explanation": "Lesson 1 (p.8) explicitly states that offloading repetitive work frees humans for creativity and judgment."
+    },
+    {
+      "id": "unit5_x14",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "What does having a 'growth mindset' mean for third-year students preparing for future careers?",
+      "options": [
+        "Avoiding any job that uses digital tools",
+        "Relying strictly on physical muscle strength",
+        "Assuming your current skills will never need updating",
+        "Believing you can keep developing new abilities through learning and effort"
+      ],
+      "answer": 3,
+      "explanation": "A growth mindset embraces continuous learning, mental flexibility, and adapting to change."
+    },
+    {
+      "id": "unit5_x15",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "In the 2045 world of Lesson 4, what impressive tasks could digital systems and AI already perform?",
+      "options": [
+        "Diagnose illnesses accurately, write flawless contracts, and compose music",
+        "Only plow fields with wooden levers",
+        "None — computers had been banned in 2045",
+        "Only print paper newspapers slowly"
+      ],
+      "answer": 0,
+      "explanation": "Lesson 4 opens in 2045 where automated systems diagnose patients, draft contracts, and compose music."
+    },
+    {
+      "id": "unit5_x16",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "What achievement had made Dr. Sami famous before he visited the Cairo café?",
+      "options": [
+        "He had written a book about coral reefs",
+        "His AI creation had won a prestigious storytelling prize",
+        "He had opened Egypt's oldest traditional café",
+        "He was a retired elementary school teacher"
+      ],
+      "answer": 1,
+      "explanation": "Dr. Sami was a leading engineer whose AI storytelling program had won a major prize."
+    },
+    {
+      "id": "unit5_x17",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "What data did Dr. Sami's AI system successfully collect while recording Amina's Friday story?",
+      "options": [
+        "Metaphors, plot twists, and emotion patterns",
+        "The café's coffee recipes",
+        "The children's school exam scores",
+        "Weather forecasts for Cairo"
+      ],
+      "answer": 0,
+      "explanation": "His software analyzed metaphors, plot twists, and emotional cues, yet missed the true human connection."
+    },
+    {
+      "id": "unit5_x18",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Why did schools in the 2045 story begin teaching 'future-proof' skills?",
+      "options": [
+        "To stop students from reading books",
+        "To help students compete with calculators in arithmetic",
+        "Because all schools switched to manual farming",
+        "To prepare students with uniquely human skills that automation cannot easily replace"
+      ],
+      "answer": 3,
+      "explanation": "'Future-proof' skills like empathy, creativity, and adaptability stay valuable even alongside powerful AI."
+    },
+    {
+      "id": "unit5_x19",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "What contrasted the small Cairo café with the rest of the hyper-automated 2045 city?",
+      "options": [
+        "Its genuine warmth, laughter, and face-to-face human connection",
+        "Its strict rule banning children on Fridays",
+        "Its complete silence and glowing screens",
+        "Its giant robots serving tea faster than humans"
+      ],
+      "answer": 0,
+      "explanation": "The café stood out as a sanctuary of real human warmth and community."
+    },
+    {
+      "id": "unit5_x20",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "How did the children physically 'react' while listening to Amina's story?",
+      "options": [
+        "By staring silently at their smartphones",
+        "With gasps, bright smiles, and wide, fascinated eyes",
+        "By asking Dr. Sami to read instead",
+        "By falling asleep immediately"
+      ],
+      "answer": 1,
+      "explanation": "The children's spontaneous gasps, smiles, and wide eyes revealed the magic AI could not duplicate."
+    },
+    {
+      "id": "unit5_x21",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "tf",
+      "prompt": "True or False: In Lesson 1, remote communication tools like Zoom and Google Meet help teams collaborate across distances.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True! Digital literacy includes collaborating smoothly via modern remote platforms."
+    },
+    {
+      "id": "unit5_x22",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "tf",
+      "prompt": "True or False: In Lesson 4, Dr. Sami left the café convinced that AI completely outperforms human storytellers.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False! He humbly concluded: 'We can copy the words, but we can't restore the passion.'"
+    },
+    {
+      "id": "unit5_x23",
+      "topic": "Listening & Future Skills",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "type": "mcq",
+      "prompt": "In Lesson 2's podcast ('Skills for the Future'), why will communication remain vital even in automated workplaces?",
+      "options": [
+        "Because future jobs will ban teamwork",
+        "Because nobody will work remotely",
+        "Teams still need humans to share ideas clearly, resolve conflicts, and inspire colleagues",
+        "Because computers cannot send emails"
+      ],
+      "answer": 2,
+      "explanation": "Official Lesson 2 T/F confirms communication and emotional intelligence remain essential human strengths."
+    },
+    {
+      "id": "unit5_x24",
+      "topic": "Listening & Future Skills",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "type": "mcq",
+      "prompt": "In Lesson 3 ('The Rapid Change in Technology'), what did the factory engineer report about new machines?",
+      "options": [
+        "They slow down assembly lines every week",
+        "They work only two hours per day",
+        "They improve monthly production levels significantly",
+        "They force workers to stop learning"
+      ],
+      "answer": 2,
+      "explanation": "The engineer in Lesson 3 stated that new machines improve production every month."
+    },
+    {
+      "id": "unit5_x25",
+      "topic": "Listening & Future Skills",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "type": "mcq",
+      "prompt": "According to Lesson 3, what happens to some traditional jobs as rapid technology spreads?",
+      "options": [
+        "Every single doctor loses their job",
+        "Zero jobs ever change or disappear",
+        "Some outdated jobs disappear while new tech-related roles emerge",
+        "Technology slows down and stops evolving"
+      ],
+      "answer": 2,
+      "explanation": "Official Lesson 3 T/F confirms some jobs disappear, making retraining and new skills essential."
+    },
+    {
+      "id": "unit5_x26",
+      "topic": "Listening & Future Skills",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "type": "mcq",
+      "prompt": "What does 'overdependence' on technology mean in Lesson 3's warning?",
+      "options": [
+        "Learning how to repair broken smartphones",
+        "Using solar power to charge laptops",
+        "Practicing teamwork with colleagues",
+        "Relying so heavily on devices that people struggle to function or think independently"
+      ],
+      "answer": 3,
+      "explanation": "Scientists warn against both pollution and unhealthy overdependence on automated gadgets."
+    },
+    {
+      "id": "unit5_x27",
+      "topic": "Listening & Future Skills",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "type": "mcq",
+      "prompt": "Why are green energy jobs predicted to grow rapidly according to Lesson 2?",
+      "options": [
+        "Countries worldwide are investing heavily in clean solar and wind power",
+        "Green energy requires zero engineers",
+        "Oil and coal never run out",
+        "Factories have stopped needing electricity"
+      ],
+      "answer": 0,
+      "explanation": "The global transition to renewable energy creates surging demand for skilled green-tech professionals."
+    },
+    {
+      "id": "unit5_x28",
+      "topic": "Listening & Future Skills",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "type": "mcq",
+      "prompt": "What makes 'emotional intelligence' so prized by modern employers in Lesson 2?",
+      "options": [
+        "It prevents software from needing updates",
+        "It helps people understand feelings, empathize with customers, and lead teams effectively",
+        "It allows workers to lift heavier boxes",
+        "It replaces internet connections during remote calls"
+      ],
+      "answer": 1,
+      "explanation": "Emotional intelligence powers leadership, empathy, and healthy teamwork — areas where humans shine."
+    },
+    {
+      "id": "unit5_x29",
+      "topic": "Listening & Future Skills",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "type": "tf",
+      "prompt": "True or False: Official Lesson 3 T/F states that technology is changing very slowly these days.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False! Technology is changing faster than ever, requiring workers to keep learning new skills."
+    },
+    {
+      "id": "unit5_x30",
+      "topic": "Listening & Future Skills",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "type": "tf",
+      "prompt": "True or False: Experts in Lesson 3 agree that technology can greatly improve human life when used responsibly.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True! Responsible innovation improves healthcare, productivity, and daily convenience."
+    },
+    {
+      "id": "unit5_x31",
+      "topic": "Causative & Adj.",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "I'm going to the barber tomorrow to get my hair __________.",
+      "options": [
+        "cut",
+        "cutting",
+        "cuts",
+        "to cut"
+      ],
+      "answer": 0,
+      "explanation": "Passive causative: get + object + past participle ('cut' — irregular p.p. of cut is 'cut'!)."
+    },
+    {
+      "id": "unit5_x32",
+      "topic": "Causative & Adj.",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The boss got the employees __________ overtime to meet the launch deadline.",
+      "options": [
+        "work",
+        "to work",
+        "working",
+        "worked"
+      ],
+      "answer": 1,
+      "explanation": "Active causative with 'get': get + person + 'to' + infinitive ('got the employees to work')."
+    },
+    {
+      "id": "unit5_x33",
+      "topic": "Causative & Adj.",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "My bookcase is too heavy to carry, so I'll have it __________ to my apartment.",
+      "options": [
+        "delivered",
+        "deliver",
+        "to deliver",
+        "delivering"
+      ],
+      "answer": 0,
+      "explanation": "Future passive causative: 'will have + object + past participle' ('have it delivered')."
+    },
+    {
+      "id": "unit5_x34",
+      "topic": "Causative & Adj.",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "He had his broken phone screen __________ at the authorized service center.",
+      "options": [
+        "repair",
+        "repairing",
+        "to repair",
+        "repaired"
+      ],
+      "answer": 3,
+      "explanation": "Passive causative: 'had + object + past participle' ('had his phone screen repaired')."
+    },
+    {
+      "id": "unit5_x35",
+      "topic": "Causative & Adj.",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Our coach persuaded the whole team __________ an extra hour before the finals.",
+      "options": [
+        "to train",
+        "training",
+        "trained",
+        "train"
+      ],
+      "answer": 0,
+      "explanation": "'Persuade + person + to + infinitive' (just like 'allow', 'force', and 'enable')."
+    },
+    {
+      "id": "unit5_x36",
+      "topic": "Causative & Adj.",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The manager had the IT specialist __________ the cloud backup before noon.",
+      "options": [
+        "to check",
+        "check",
+        "checking",
+        "checked"
+      ],
+      "answer": 1,
+      "explanation": "Active causative with 'have': have + person + bare infinitive ('had the IT specialist check')."
+    },
+    {
+      "id": "unit5_x37",
+      "topic": "Causative & Adj.",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Cairo is a __________ city, so rush-hour traffic can be very heavy.",
+      "options": [
+        "densely-populated",
+        "old-fashioned",
+        "pocket-sized",
+        "well-behaved"
+      ],
+      "answer": 0,
+      "explanation": "'Densely-populated' (official Unit 5 p.36 quiz) describes a place with many people living close together."
+    },
+    {
+      "id": "unit5_x38",
+      "topic": "Causative & Adj.",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Grandma still keeps several __________ dresses from the 1970s in her wardrobe.",
+      "options": [
+        "brand-new",
+        "long-lasting",
+        "pocket-sized",
+        "old-fashioned"
+      ],
+      "answer": 3,
+      "explanation": "'Old-fashioned' (official Unit 5 p.36 quiz) describes styles belonging to an earlier era."
+    },
+    {
+      "id": "unit5_x39",
+      "topic": "Causative & Adj.",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "My uncle just bought a __________ electric car with a stunning metallic blue finish.",
+      "options": [
+        "time-consuming",
+        "densely-populated",
+        "brand-new",
+        "old-fashioned"
+      ],
+      "answer": 2,
+      "explanation": "'Brand-new' (official Unit 5 p.36 quiz) means completely new and unused."
+    },
+    {
+      "id": "unit5_x40",
+      "topic": "Causative & Adj.",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Successful entrepreneurs stay __________ so they welcome fresh ideas from every teammate.",
+      "options": [
+        "old-fashioned",
+        "pocket-sized",
+        "open-minded",
+        "time-consuming"
+      ],
+      "answer": 2,
+      "explanation": "'Open-minded' is a compound adjective meaning willing to consider new perspectives."
+    },
+    {
+      "id": "unit5_x41",
+      "topic": "Causative & Adj.",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Digital platforms enable young designers __________ with clients around the globe.",
+      "options": [
+        "collaborating",
+        "collaborate",
+        "to collaborate",
+        "collaborated"
+      ],
+      "answer": 2,
+      "explanation": "'Enable + object + to + infinitive' ('enable young designers to collaborate')."
+    },
+    {
+      "id": "unit5_x42",
+      "topic": "Causative & Adj.",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Did you paint your bedroom yourself, or did you __________ it painted?",
+      "options": [
+        "make",
+        "let",
+        "allow",
+        "have"
+      ],
+      "answer": 3,
+      "explanation": "Only 'have' or 'get' forms the passive causative ('have/get + object + p.p.')."
+    },
+    {
+      "id": "unit5_x43",
+      "topic": "Narrative Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which of the 7 pillars of Narrative Writing refers to the people or creatures taking part in the story?",
+      "options": [
+        "Characters",
+        "Theme",
+        "Point of View",
+        "Setting"
+      ],
+      "answer": 0,
+      "explanation": "'Characters' (such as Amina and Dr. Sami) are the individuals who act and grow in a story."
+    },
+    {
+      "id": "unit5_x44",
+      "topic": "Narrative Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "A story narrated using 'he', 'she', and 'they' is written from the __________ Point of View.",
+      "options": [
+        "Interrogative",
+        "Third-person",
+        "First-person",
+        "Imperative"
+      ],
+      "answer": 1,
+      "explanation": "Third-person narration tells the story from an outside narrator's perspective using 'he/she/they'."
+    },
+    {
+      "id": "unit5_x45",
+      "topic": "Narrative Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "What role does 'Conflict' play inside a narrative plot?",
+      "options": [
+        "It creates the central problem or tension that drives characters to act",
+        "It ends the story before anything happens",
+        "It lists the page numbers of the textbook",
+        "It replaces the setting completely"
+      ],
+      "answer": 0,
+      "explanation": "Conflict (e.g., AI trying to capture human storytelling magic) gives the plot suspense and meaning."
+    },
+    {
+      "id": "unit5_x46",
+      "topic": "Narrative Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Why do skilled storytellers include spoken 'Dialog' inside a narrative?",
+      "options": [
+        "To avoid describing the setting",
+        "To turn the story into a math problem",
+        "To make paragraphs look shorter without adding meaning",
+        "To reveal characters' personalities directly and make scenes feel immediate and real"
+      ],
+      "answer": 3,
+      "explanation": "Natural dialog reveals character voice, emotion, and tension far more vividly than summary alone."
+    },
+    {
+      "id": "unit5_x47",
+      "topic": "Narrative Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "What happens during the 'Resolution' part of a narrative plot?",
+      "options": [
+        "The central conflict is settled and the characters realize what they have learned",
+        "A brand-new unrelated story begins",
+        "The author forgets to finish the ending",
+        "The characters are introduced for the very first time"
+      ],
+      "answer": 0,
+      "explanation": "The resolution ties up the conflict and highlights the story's lasting theme."
+    },
+    {
+      "id": "unit5_x48",
+      "topic": "Narrative Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which sentence uses 'Show, Don't Tell' vivid description best in a narrative?",
+      "options": [
+        "The children liked the story a lot.",
+        "The children leaned forward, their eyes wide and shining in the warm golden lamp light.",
+        "Amina talked and everyone sat.",
+        "It was a good story in a nice place."
+      ],
+      "answer": 1,
+      "explanation": "Concrete sensory details ('eyes wide and shining', 'warm golden lamp light') immerse the reader in the scene."
+    },
+    {
+      "id": "unit5_x49",
+      "topic": "Narrative Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "tf",
+      "prompt": "True or False: Narrative writing can tell either a real personal experience or an imaginative fictional story.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True! Lesson 5 defines narrative writing as telling either a real or fictional story in sequence."
+    },
+    {
+      "id": "unit5_x50",
+      "topic": "Narrative Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "tf",
+      "prompt": "True or False: In narrative writing, 'Theme' means the exact year and city where the story happens.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False! Year and place are the 'Setting'; 'Theme' is the deeper moral or message of the story."
     }
   ]
 };

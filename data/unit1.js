@@ -1,4 +1,4 @@
-/* Auto-registered from verified Unit 1 bank (50 questions) */
+/* Unit 1: Inside The World Of Care — 100 Unique Verified Questions */
 window.QUIZ_UNITS = window.QUIZ_UNITS || {};
 window.QUIZ_UNITS.unit1 = {
   "key": "unit1",
@@ -796,6 +796,794 @@ window.QUIZ_UNITS.unit1 = {
       ],
       "answer": 0,
       "explanation": "Lesson 3 specifies including patient condition, events/changes, medication given, next tasks, and feelings."
+    },
+    {
+      "id": "unit1_x01",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Please pay close __________ while the nurse explains the post-surgery safety instructions.",
+      "options": [
+        "attention",
+        "tension",
+        "buzz",
+        "shift"
+      ],
+      "answer": 0,
+      "explanation": "The collocation 'pay close attention' (official Unit 1 p.17 MCQ) means to listen or watch very carefully."
+    },
+    {
+      "id": "unit1_x02",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "The ambulance arrived within minutes to handle the sudden medical __________.",
+      "options": [
+        "medication",
+        "shift",
+        "reward",
+        "emergency"
+      ],
+      "answer": 3,
+      "explanation": "An 'emergency' is a sudden, urgent, and dangerous situation requiring immediate medical action."
+    },
+    {
+      "id": "unit1_x03",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Helping sick children recover and smile again is a deeply __________ career.",
+      "options": [
+        "rewarding",
+        "unconscious",
+        "exhausting",
+        "chaotic"
+      ],
+      "answer": 0,
+      "explanation": "'Rewarding' (official Unit 1 p.17 MCQ) means giving a deep sense of satisfaction and fulfillment."
+    },
+    {
+      "id": "unit1_x04",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "I heard a loud __________ coming from the on-call nurse's pager in the hallway.",
+      "options": [
+        "kick",
+        "buzz",
+        "pulse",
+        "reward"
+      ],
+      "answer": 1,
+      "explanation": "A 'buzz' is a continuous humming or vibrating sound from a phone, pager, or hospital machine."
+    },
+    {
+      "id": "unit1_x05",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "The 123 operator answered the urgent emergency __________ within three seconds.",
+      "options": [
+        "call",
+        "signal",
+        "reward",
+        "shift"
+      ],
+      "answer": 0,
+      "explanation": "The collocation 'answer an emergency call' (Unit 1 p.17 MCQ) refers to responding to an urgent help line."
+    },
+    {
+      "id": "unit1_x06",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Dedicated nurses always __________ to make frightened patients feel safe and comforted.",
+      "options": [
+        "hit the town",
+        "face the music",
+        "spill the beans",
+        "go the extra mile"
+      ],
+      "answer": 3,
+      "explanation": "'Go the extra mile' (Unit 1 p.15 hard-work idiom) means making more effort than is strictly required."
+    },
+    {
+      "id": "unit1_x07",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Training to become a surgeon takes years of effort — as the idiom says, __________.",
+      "options": [
+        "no pain, no gain",
+        "pale as a ghost",
+        "raining cats and dogs",
+        "a thing of the past"
+      ],
+      "answer": 0,
+      "explanation": "'No pain, no gain' (Unit 1 p.15) means hard work and struggle are necessary to achieve success."
+    },
+    {
+      "id": "unit1_x08",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "A patient who is awake, alert, and aware of their surroundings is described as __________.",
+      "options": [
+        "chaotic",
+        "conscious",
+        "prescribed",
+        "collapsed"
+      ],
+      "answer": 1,
+      "explanation": "'Conscious' means awake and aware; its antonym is 'unconscious'."
+    },
+    {
+      "id": "unit1_x09",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "A scheduled period of work in a hospital (day or night) is called a __________.",
+      "options": [
+        "shift",
+        "pulse",
+        "scope",
+        "stitch"
+      ],
+      "answer": 0,
+      "explanation": "Healthcare staff work in rotating 'shifts' (such as 8-hour or 12-hour shifts)."
+    },
+    {
+      "id": "unit1_x10",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "What is the closest synonym of the medical verb 'collapse'?",
+      "options": [
+        "recover completely",
+        "administer medicine",
+        "monitor charts",
+        "faint and fall down suddenly"
+      ],
+      "answer": 3,
+      "explanation": "'Collapse' means to fall down suddenly due to illness, weakness, or loss of consciousness."
+    },
+    {
+      "id": "unit1_x11",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "What is the antonym of the adjective 'chaotic' in a hospital emergency ward?",
+      "options": [
+        "panicked and messy",
+        "urgent and sudden",
+        "orderly and calm",
+        "noisy and rushed"
+      ],
+      "answer": 2,
+      "explanation": "'Chaotic' describes complete disorder; its antonym is 'orderly', 'organized', or 'calm'."
+    },
+    {
+      "id": "unit1_x12",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "A written order from a doctor authorizing a specific medicine is called a __________.",
+      "options": [
+        "stethoscope",
+        "rollercoaster",
+        "prescription",
+        "victim"
+      ],
+      "answer": 2,
+      "explanation": "A 'prescription' is a doctor's official instruction for the medicine a patient should take."
+    },
+    {
+      "id": "unit1_x13",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "What is the very first thing Nurse Sarah reviews at the start of her hospital shift?",
+      "options": [
+        "The hospital cafeteria lunch menu",
+        "Social media posts on her smartphone",
+        "Patients' medical charts and night-shift updates",
+        "Tomorrow's weather forecast"
+      ],
+      "answer": 2,
+      "explanation": "Nurse Sarah begins by checking patient charts and handover updates from the night shift."
+    },
+    {
+      "id": "unit1_x14",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Why does Mr. Ramy require extra patience and kindness from Nurse Sarah?",
+      "options": [
+        "He is a new paramedic training in the ER",
+        "He is visiting the hospital as a reporter",
+        "He came in for a simple eye checkup",
+        "He is an elderly patient recovering from surgery"
+      ],
+      "answer": 3,
+      "explanation": "Mr. Ramy is an elderly post-surgery patient who needs gentle monitoring and reassurance."
+    },
+    {
+      "id": "unit1_x15",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "What weather condition greeted Dr. Basem as he rushed into the ER in 'Beyond the White Coat'?",
+      "options": [
+        "A heavy downpour ('raining cats and dogs')",
+        "A calm sunny spring morning",
+        "Light winter fog",
+        "A blazing summer sandstorm"
+      ],
+      "answer": 0,
+      "explanation": "Dr. Basem arrived soaked to the skin because it was raining cats and dogs outside."
+    },
+    {
+      "id": "unit1_x16",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Which three emergency cases arrived during the intense night shift in 'Beyond the White Coat'?",
+      "options": [
+        "Two chefs and a bus driver with mild colds",
+        "A car crash victim, an injured construction worker, and a toddler who swallowed a coin",
+        "A broken printer, a lost tourist, and a football player",
+        "Three elderly patients needing routine flu shots"
+      ],
+      "answer": 1,
+      "explanation": "Lesson 4 follows Dr. Basem, Dr. Maha, and Nurse Noura handling those three urgent emergencies."
+    },
+    {
+      "id": "unit1_x17",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "What does the title 'Beyond the White Coat' suggest about doctors and nurses?",
+      "options": [
+        "They are compassionate human beings behind their professional uniforms",
+        "Only clothing determines medical skill",
+        "Doctors should stop wearing white coats in hospitals",
+        "Hospitals only hire people who design uniforms"
+      ],
+      "answer": 0,
+      "explanation": "The title highlights the empathy, courage, and humanity of medical professionals beyond their uniforms."
+    },
+    {
+      "id": "unit1_x18",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Why is clear interprofessional communication between doctors and nurses essential in hospitals?",
+      "options": [
+        "It reduces the need for emergency medicine",
+        "It replaces medical equipment",
+        "It lets staff skip writing medical charts",
+        "It ensures patient safety and coordinated care"
+      ],
+      "answer": 3,
+      "explanation": "Unit 1's educational outcomes emphasize that clear teamwork and reporting directly protect patient safety."
+    },
+    {
+      "id": "unit1_x19",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "What qualities make a truly effective hospital nurse according to Unit 1?",
+      "options": [
+        "Empathy, calmness under pressure, attention to detail, and teamwork",
+        "Rushing through prescriptions without checking charts",
+        "Ignoring emotional distress to save time",
+        "Working alone and avoiding patient questions"
+      ],
+      "answer": 0,
+      "explanation": "Unit 1 showcases nurses combining technical precision with calm leadership and genuine empathy."
+    },
+    {
+      "id": "unit1_x20",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "How did the ER team make sure the panicked toddler's parents stayed hopeful?",
+      "options": [
+        "By telling them to wait until morning",
+        "By acting swiftly and calmly to retrieve the swallowed coin safely",
+        "By transferring them to another city",
+        "By asking the parents to perform the procedure"
+      ],
+      "answer": 1,
+      "explanation": "Calm coordination and the flexible medical scope resolved the toddler's emergency swiftly and safely."
+    },
+    {
+      "id": "unit1_x21",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "tf",
+      "prompt": "True or False: In 'A Day in the Life of a Hospital Nurse', Sarah believes nursing is easy with no emotional challenges.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False! Sarah calls nursing a 'never-ending rollercoaster' with both heartbreaking and rewarding moments."
+    },
+    {
+      "id": "unit1_x22",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "tf",
+      "prompt": "True or False: Nurse Noura panicked and lost focus when several emergency patients arrived at once.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False! Nurse Noura stayed remarkably calm and confident, giving clear instructions throughout the chaos."
+    },
+    {
+      "id": "unit1_x23",
+      "topic": "Listening & Care",
+      "icon": "🚑",
+      "color": "#ec4899",
+      "type": "mcq",
+      "prompt": "In Egypt (Unit 1 Lesson 2), what emergency number do you dial to request an ambulance?",
+      "options": [
+        "123",
+        "101",
+        "555",
+        "999"
+      ],
+      "answer": 0,
+      "explanation": "123 is the Egyptian emergency ambulance hotline featured in Lesson 2's emergency call."
+    },
+    {
+      "id": "unit1_x24",
+      "topic": "Listening & Care",
+      "icon": "🚑",
+      "color": "#ec4899",
+      "type": "mcq",
+      "prompt": "During the 123 emergency call, what vital details must a caller give the operator immediately?",
+      "options": [
+        "The victim's favorite TV show and hobbies",
+        "The exact location, whether the victim is conscious/breathing, and any symptoms",
+        "A long essay about traffic rules",
+        "Only the caller's school grades"
+      ],
+      "answer": 1,
+      "explanation": "Operators need exact address, consciousness/breathing status, and medical history to dispatch help fast."
+    },
+    {
+      "id": "unit1_x25",
+      "topic": "Listening & Care",
+      "icon": "🚑",
+      "color": "#ec4899",
+      "type": "mcq",
+      "prompt": "Why did the emergency operator ask the caller whether the collapsed neighbor was breathing?",
+      "options": [
+        "To calculate the hospital bill",
+        "To test the caller's English grammar",
+        "To decide whether immediate CPR instructions were needed before the ambulance arrived",
+        "To check if the phone battery was full"
+      ],
+      "answer": 2,
+      "explanation": "If a victim is unconscious and not breathing, immediate CPR keeps oxygen flowing until paramedics arrive."
+    },
+    {
+      "id": "unit1_x26",
+      "topic": "Listening & Care",
+      "icon": "🚑",
+      "color": "#ec4899",
+      "type": "mcq",
+      "prompt": "What warning sign had the neighbor mentioned earlier in the day before he collapsed?",
+      "options": [
+        "A minor toothache",
+        "A sprained ankle",
+        "Mild sunburn",
+        "Chest pain"
+      ],
+      "answer": 3,
+      "explanation": "His wife reported he had complained of chest pain earlier and had skipped his medication."
+    },
+    {
+      "id": "unit1_x27",
+      "topic": "Listening & Care",
+      "icon": "🚑",
+      "color": "#ec4899",
+      "type": "mcq",
+      "prompt": "In 'Tired Hands, Caring Hearts' (Lesson 3), why do hospital nurses keep learning new medical skills?",
+      "options": [
+        "Because hospitals have stopped admitting patients",
+        "To replace all doctors in operating rooms",
+        "To provide better, faster, and more up-to-date care for their patients",
+        "Because they want to leave healthcare"
+      ],
+      "answer": 2,
+      "explanation": "Lesson 3 highlights nurses continuously updating their skills while caring for long-term patients."
+    },
+    {
+      "id": "unit1_x28",
+      "topic": "Listening & Care",
+      "icon": "🚑",
+      "color": "#ec4899",
+      "type": "mcq",
+      "prompt": "What positive result have recent hospital improvements brought according to Lesson 3?",
+      "options": [
+        "Emergency rooms have closed at night",
+        "Nurses work without checking vital signs",
+        "Patients now receive faster and more effective treatment",
+        "Doctors no longer write medical reports"
+      ],
+      "answer": 2,
+      "explanation": "Recent upgrades in hospital workflows and equipment have sped up patient diagnosis and treatment."
+    },
+    {
+      "id": "unit1_x29",
+      "topic": "Listening & Care",
+      "icon": "🚑",
+      "color": "#ec4899",
+      "type": "tf",
+      "prompt": "True or False: Staying calm and following the 123 operator's step-by-step instructions can save a victim's life.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True! Calm communication and guided first aid/CPR buy crucial minutes before paramedics arrive."
+    },
+    {
+      "id": "unit1_x30",
+      "topic": "Listening & Care",
+      "icon": "🚑",
+      "color": "#ec4899",
+      "type": "tf",
+      "prompt": "True or False: In Lesson 2, the collapsed neighbor had taken all of his prescribed heart medication on time.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False! His wife told the caller that he had NOT taken his medication earlier."
+    },
+    {
+      "id": "unit1_x31",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Dr. Maha __________ in the emergency department since 2018.",
+      "options": [
+        "has been working",
+        "worked",
+        "will work",
+        "is working"
+      ],
+      "answer": 0,
+      "explanation": "Use Present Perfect Continuous ('has been working') for an ongoing action starting in the past ('since 2018')."
+    },
+    {
+      "id": "unit1_x32",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "How long __________ for the ambulance to arrive?",
+      "options": [
+        "have you been waited",
+        "have you been waiting",
+        "did you wait",
+        "are you waiting"
+      ],
+      "answer": 1,
+      "explanation": "'How long + have/has + subject + been + V-ing' asks about the duration of an ongoing action."
+    },
+    {
+      "id": "unit1_x33",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Nurse Sarah __________ five patients' blood pressure so far this morning.",
+      "options": [
+        "has checked",
+        "checked",
+        "has been checking",
+        "is checking"
+      ],
+      "answer": 0,
+      "explanation": "When a specific number/quantity ('five patients') is mentioned, use Present Perfect Simple ('has checked')."
+    },
+    {
+      "id": "unit1_x34",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The paramedics haven't finished writing the shift report __________.",
+      "options": [
+        "just",
+        "ever",
+        "already",
+        "yet"
+      ],
+      "answer": 3,
+      "explanation": "Use 'yet' at the end of negative Present Perfect sentences and questions."
+    },
+    {
+      "id": "unit1_x35",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The surgeon has __________ completed the operation and is coming out to talk to the family.",
+      "options": [
+        "just",
+        "for",
+        "since",
+        "yet"
+      ],
+      "answer": 0,
+      "explanation": "'Just' goes between 'has/have' and the past participle to mean 'a very short time ago'."
+    },
+    {
+      "id": "unit1_x36",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "My uncle __________ a stethoscope of that exact brand for fifteen years.",
+      "options": [
+        "has been owning",
+        "has owned",
+        "owns",
+        "is owning"
+      ],
+      "answer": 1,
+      "explanation": "'Own' is a stative verb and is NOT used in continuous tenses -> Present Perfect Simple ('has owned')."
+    },
+    {
+      "id": "unit1_x37",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Have you __________ attended a real first-aid training workshop?",
+      "options": [
+        "ever",
+        "never",
+        "yet",
+        "since"
+      ],
+      "answer": 0,
+      "explanation": "Use 'ever' in Present Perfect questions asking about life experiences."
+    },
+    {
+      "id": "unit1_x38",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Dr. Basem's hands are shaking because he __________ surgeries non-stop for six hours.",
+      "options": [
+        "performed",
+        "has been performed",
+        "performs",
+        "has been performing"
+      ],
+      "answer": 3,
+      "explanation": "Present Perfect Continuous explains a visible present result ('hands are shaking') from recent continuous effort."
+    },
+    {
+      "id": "unit1_x39",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Ali __________ to the new Minia clinic twice this month; he says the staff are wonderful.",
+      "options": [
+        "has been",
+        "went",
+        "is going",
+        "has gone"
+      ],
+      "answer": 0,
+      "explanation": "Use 'has been to' when someone visited a place and has already returned ('has gone' means still there)."
+    },
+    {
+      "id": "unit1_x40",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "We have known Nurse Noura __________ we moved to this neighborhood.",
+      "options": [
+        "for",
+        "since",
+        "yet",
+        "already"
+      ],
+      "answer": 1,
+      "explanation": "Use 'since' before a starting point in time or a past-simple clause ('since we moved')."
+    },
+    {
+      "id": "unit1_x41",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "They have been renovating the hospital's ICU wing __________ over eight months.",
+      "options": [
+        "just",
+        "since",
+        "for",
+        "ever"
+      ],
+      "answer": 2,
+      "explanation": "Use 'for' before a period/duration of time ('for over eight months')."
+    },
+    {
+      "id": "unit1_x42",
+      "topic": "Grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Look at the floor! Someone __________ water right outside the pharmacy door.",
+      "options": [
+        "has been spilling",
+        "was spilling",
+        "spills",
+        "has spilled"
+      ],
+      "answer": 3,
+      "explanation": "A single completed recent event with a visible present effect uses Present Perfect Simple ('has spilled')."
+    },
+    {
+      "id": "unit1_x43",
+      "topic": "Blog & Shift Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "What tone is most suitable for a personal experience blog post (Unit 1 Lesson 5)?",
+      "options": [
+        "Rude and dismissive toward the reader",
+        "Strictly legal contract language",
+        "Engaging, personal, and friendly while staying clear and well-structured",
+        "Cold, robotic, and full of unexplained codes"
+      ],
+      "answer": 2,
+      "explanation": "A personal blog post connects with readers using an authentic, engaging, yet organized voice."
+    },
+    {
+      "id": "unit1_x44",
+      "topic": "Blog & Shift Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Why should a blog post begin with a catchy title and an engaging hook?",
+      "options": [
+        "To hide the main topic until the final word",
+        "To make the post harder to understand",
+        "To grab the reader's attention and make them want to keep reading",
+        "To replace the conclusion paragraph"
+      ],
+      "answer": 2,
+      "explanation": "A strong title and hook immediately draw readers into your personal story."
+    },
+    {
+      "id": "unit1_x45",
+      "topic": "Blog & Shift Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "What should the conclusion of a personal blog post include?",
+      "options": [
+        "A list of random phone numbers",
+        "A brand-new unrelated medical case",
+        "A reflection on what you learned and a closing question or call to comment",
+        "No ending sentence at all"
+      ],
+      "answer": 2,
+      "explanation": "Great blog posts wrap up with a meaningful takeaway and invite readers to share their thoughts."
+    },
+    {
+      "id": "unit1_x46",
+      "topic": "Blog & Shift Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "When writing a hospital shift handover report, why is chronological order important?",
+      "options": [
+        "To avoid mentioning patient names",
+        "To lengthen the report unnecessarily",
+        "To make the report sound like a fairy tale",
+        "So the next nurse clearly sees when each symptom, test, and dose occurred"
+      ],
+      "answer": 3,
+      "explanation": "Chronological shift notes prevent medication errors and help incoming staff track patient progress."
+    },
+    {
+      "id": "unit1_x47",
+      "topic": "Blog & Shift Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which detail is MOST critical to record accurately in a nurse's shift report?",
+      "options": [
+        "Medication times, vital signs, and any sudden changes in condition",
+        "Yesterday's football match score",
+        "Opinions about cafeteria coffee",
+        "The color of the nurse's shoes"
+      ],
+      "answer": 0,
+      "explanation": "Accurate clinical facts — dosages, vital signs, and condition changes — directly protect patient lives."
+    },
+    {
+      "id": "unit1_x48",
+      "topic": "Blog & Shift Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which transitional phrase works best to show sequence in a blog post about an emergency?",
+      "options": [
+        "On the other hand, ...",
+        "Within seconds, ...",
+        "In contrast, ...",
+        "For instance, ..."
+      ],
+      "answer": 1,
+      "explanation": "Time transitions like 'Within seconds,...', 'Next,...', and 'Finally,...' keep a personal story flowing."
+    },
+    {
+      "id": "unit1_x49",
+      "topic": "Blog & Shift Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "tf",
+      "prompt": "True or False: Using short paragraphs and clear subheadings makes a blog post much easier to read online.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True! Clean paragraphs and subheadings help online readers scan and enjoy your blog post effortlessly."
+    },
+    {
+      "id": "unit1_x50",
+      "topic": "Blog & Shift Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "tf",
+      "prompt": "True or False: A hospital shift handover report should be vague and leave out medication dosages.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False! Handover reports must be clear, concise, and exact so the next team avoids dangerous mistakes."
     }
   ]
 };

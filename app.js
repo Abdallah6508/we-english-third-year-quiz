@@ -1,7 +1,7 @@
 /* ============================================================================
    WE English Third Year — Unified 6-Unit Anti-Repeat Random Quiz Engine
-   300-Question Bank (6 Units × 50 Qs) -> 20 Fresh Randomized Questions / Round!
-   Zero repeats within each cycle & zero back-to-back repeats on wrap-around.
+   600-Question Bank (6 Units × 100 Qs) -> 20 Fresh Randomized Questions / Round!
+   5 full zero-repeat rounds per unit & zero back-to-back repeats on wrap-around.
    ============================================================================ */
 
 (() => {
@@ -119,8 +119,8 @@
   // Guarantees ZERO repeats until all 50 (or 300) are played AND ZERO back-to-back repeats on wrap-around!
   function buildFreshRound(modeKey) {
     const all = getQuestionPool(modeKey);
-    const seenKey = `we_quiz_${modeKey}_seen_v1`;
-    const lastKey = `we_quiz_${modeKey}_last_v1`;
+    const seenKey = `we_quiz_${modeKey}_seen_v2`;
+    const lastKey = `we_quiz_${modeKey}_last_v2`;
 
     let seen = loadIdSet(seenKey);
     const lastRound = loadIdSet(lastKey);
@@ -269,7 +269,7 @@
         </div>
         <div class="unit-card-title">${escapeHtml(u.title)}</div>
         <div class="unit-card-meta">
-          <span>50 Qs • 20/Round${videoTag}</span>
+          <span>${u.questions.length} Qs • 20/Round${videoTag}</span>
           <span class="unit-card-cta">Start →</span>
         </div>
       `;
