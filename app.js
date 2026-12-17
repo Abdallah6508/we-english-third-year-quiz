@@ -9,8 +9,13 @@
 
   const $ = (id) => document.getElementById(id);
   const SHAPES = ["▲", "◆", "●", "■"];
-  const ROUND_SIZE = 20;
+  const UNIT_ROUND_SIZE = 20;
+  const MIX_ROUND_SIZE = 50;
   const UNIT_ORDER = ["unit1", "unit2", "unit3", "unit4", "unit5", "unit6"];
+
+  function getRoundSize(modeKey) {
+    return modeKey === "all" ? MIX_ROUND_SIZE : UNIT_ROUND_SIZE;
+  }
 
   // Fisher-Yates unbiased shuffle
   function shuffle(arr) {
@@ -115,22 +120,24 @@
     return picked;
   }
 
-  // Build a fresh random 20-question round for the selected unit (or All 6 Units Mix)
-  // Guarantees ZERO repeats until all 50 (or 300) are played AND ZERO back-to-back repeats on wrap-around!
+  // Build a fresh random round (20 Qs per unit, 50 Qs for All 6 Units Mega Mix)
+  // Guarantees ZERO repeats until all 100 (or 600) are played AND ZERO back-to-back repeats on wrap-around!
   function buildFreshRound(modeKey) {
     const all = getQuestionPool(modeKey);
-    const seenKey = `we_quiz_${modeKey}_seen_v2`;
-    const lastKey = `we_quiz_${modeKey}_last_v2`;
+    const roundSize = getRoundSize(modeKey);
+    const ver = modeKey === "all" ? "v3" : "v2";
+    const seenKey = `we_quiz_${modeKey}_seen_${ver}`;
+    const lastKey = `we_quiz_${modeKey}_last_${ver}`;
 
     let seen = loadIdSet(seenKey);
     const lastRound = loadIdSet(lastKey);
 
     const unseen = all.filter((q) => !seen.has(q.id));
-    if (unseen.length < ROUND_SIZE) {
+    if (unseen.length < roundSize) {
       const leftover = shuffle(unseen);
       const leftoverIds = new Set(leftover.map((q) => q.id));
       const refillCandidates = all.filter((q) => !leftoverIds.has(q.id) && !lastRound.has(q.id));
-      const needed = ROUND_SIZE - leftover.length;
+      const needed = roundSize - leftover.length;
       const refill = pickBalanced(refillCandidates, needed);
       const picked = [...leftover, ...refill];
       const newSeen = new Set(picked.map((q) => q.id));
@@ -139,7 +146,7 @@
       return shuffle(picked).map(randomizeChoices);
     }
 
-    const picked = pickBalanced(unseen, ROUND_SIZE);
+    const picked = pickBalanced(unseen, roundSize);
     picked.forEach((q) => seen.add(q.id));
     saveIdSet(seenKey, seen);
     saveIdSet(lastKey, new Set(picked.map((q) => q.id)));
@@ -408,6 +415,7 @@
       ratio >= 0.85 ? "Outstanding Work!" : ratio >= 0.6 ? "Great Job, Class!" : "Nice Effort — Let's Try Again!";
     $("bigScore").textContent = `${score} / ${total}`;
     $("resultSub").textContent = `WE Secondary School of Applied Technology • ${meta.shortTitle}: ${meta.title}`;
+    $("playAgainBtn").textContent = `🔄 Play Again (${getRoundSize(currentMode)} New Qs)`;
 
     const summary = $("summaryGrid");
     summary.innerHTML = "";
