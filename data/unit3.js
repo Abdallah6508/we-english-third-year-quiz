@@ -1,5 +1,18 @@
 window.QUIZ_UNITS = window.QUIZ_UNITS || {};
 window.UNIT_PASSAGES = window.UNIT_PASSAGES || {};
+window.UNIT_VIDEOS = window.UNIT_VIDEOS || {};
+Object.assign(window.UNIT_VIDEOS, {
+  "u3_l2": {
+    "title": "Unit 3 • Lesson 2 — An Interview with a Meteorologist",
+    "src": "media/u3_l2_meteorologist.mp4",
+    "aspect": "wide"
+  },
+  "u3_l3": {
+    "title": "Unit 3 • Lesson 3 — Climate Change & Coastal Cities",
+    "src": "media/u3_l3_coastal_cities.mp4",
+    "aspect": "wide"
+  }
+});
 
 window.QUIZ_UNITS.unit3 = {
   "key": "unit3",
@@ -8,7 +21,7 @@ window.QUIZ_UNITS.unit3 = {
   "title": "Protect Nature, Protect Future",
   "emoji": "🌍",
   "accent": "#10b981",
-  "hasVideos": false,
+  "hasVideos": true,
   "passages": {
     "u3_l1": {
       "id": "u3_l1",

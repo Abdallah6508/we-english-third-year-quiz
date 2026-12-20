@@ -1,5 +1,18 @@
 window.QUIZ_UNITS = window.QUIZ_UNITS || {};
 window.UNIT_PASSAGES = window.UNIT_PASSAGES || {};
+window.UNIT_VIDEOS = window.UNIT_VIDEOS || {};
+Object.assign(window.UNIT_VIDEOS, {
+  "u5_l2": {
+    "title": "Unit 5 • Lesson 2 — Skills for the Future",
+    "src": "media/u5_l2_future_skills.mp4",
+    "aspect": "wide"
+  },
+  "u5_l3": {
+    "title": "Unit 5 • Lesson 3 — The Rapid Change in Technology",
+    "src": "media/u5_l3_rapid_tech.mp4",
+    "aspect": "wide"
+  }
+});
 
 window.QUIZ_UNITS.unit5 = {
   "key": "unit5",
@@ -8,7 +21,7 @@ window.QUIZ_UNITS.unit5 = {
   "title": "From Muscles to Mindset",
   "emoji": "🧠",
   "accent": "#f59e0b",
-  "hasVideos": false,
+  "hasVideos": true,
   "passages": {
     "u5_l1": {
       "id": "u5_l1",

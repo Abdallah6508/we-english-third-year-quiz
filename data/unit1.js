@@ -1,5 +1,18 @@
 window.QUIZ_UNITS = window.QUIZ_UNITS || {};
 window.UNIT_PASSAGES = window.UNIT_PASSAGES || {};
+window.UNIT_VIDEOS = window.UNIT_VIDEOS || {};
+Object.assign(window.UNIT_VIDEOS, {
+  "u1_l2": {
+    "title": "Unit 1 • Lesson 2 — Emergency Call (123)",
+    "src": "media/u1_l2_emergency_call.mp4",
+    "aspect": "wide"
+  },
+  "u1_l3": {
+    "title": "Unit 1 • Lesson 3 — Tired Hands, Caring Hearts",
+    "src": "media/u1_l3_caring_hearts.mp4",
+    "aspect": "wide"
+  }
+});
 
 window.QUIZ_UNITS.unit1 = {
   "key": "unit1",
@@ -8,7 +21,7 @@ window.QUIZ_UNITS.unit1 = {
   "title": "Inside The World Of Care",
   "emoji": "🩺",
   "accent": "#06b6d4",
-  "hasVideos": false,
+  "hasVideos": true,
   "passages": {
     "u1_l1": {
       "id": "u1_l1",

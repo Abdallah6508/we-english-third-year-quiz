@@ -29,7 +29,7 @@
       vocabulary: "Medical terms & hard-work idioms",
       grammar:    "Present Perfect Simple & Continuous",
       reading:    "Hospital Nurse & Beyond the White Coat",
-      listening:  "Emergency Call (123) & Caring Hearts",
+      listening:  "3D Videos: Emergency Call (123) & Caring Hearts",
       writing:    "Personal Blog Post & Shift Reports"
     },
     unit2: {
@@ -43,7 +43,7 @@
       vocabulary: "Climate justice, weather & idioms",
       grammar:    "Modal Verbs of Deduction, Blame & Regret",
       reading:    "Global Activism & Global Climate",
-      listening:  "Meteorologist Interview & Coastal Cities",
+      listening:  "3D Videos: Meteorologist & Alexandria Coast",
       writing:    "Persuasive Writing & Call to Action"
     },
     unit4: {
@@ -57,7 +57,7 @@
       vocabulary: "Future careers, mindset & idioms",
       grammar:    "Causative Verbs & Compound Adjectives",
       reading:    "Discover Your Future & 2045 Cairo Story",
-      listening:  "Future Skills Podcast & Rapid Tech Change",
+      listening:  "3D Videos: Future Skills & Rapid Tech Change",
       writing:    "Narrative Writing (7 Story Pillars)"
     },
     unit6: {
@@ -403,9 +403,9 @@
     CATEGORY_ORDER.forEach((catKey) => {
       const cm = CATEGORY_META[catKey];
       const pool = getQuestionPool(modeKey, catKey);
-      const isU6Listening = modeKey === "unit6" && catKey === "listening";
-      const icon = isU6Listening ? "🎬" : cm.icon;
-      const title = isU6Listening ? "Listening 3D" : (modeKey === "all" ? `All ${cm.label}` : cm.label);
+      const hasUnitVideos = Boolean(meta.hasVideos) && catKey === "listening";
+      const icon = hasUnitVideos ? "🎬" : cm.icon;
+      const title = hasUnitVideos ? "Listening 3D" : (modeKey === "all" ? `All ${cm.label}` : cm.label);
 
       const card = document.createElement("button");
       card.type = "button";
@@ -648,6 +648,8 @@
   function openVideo(vid) {
     SFX.click();
     const player = $("videoPlayer");
+    const box = $("videoModal").querySelector(".video-box");
+    if (box) box.classList.toggle("wide", vid.aspect === "wide");
     $("videoTitle").textContent = vid.title;
     if (player.getAttribute("src") !== vid.src) player.setAttribute("src", vid.src);
     player.currentTime = 0;
