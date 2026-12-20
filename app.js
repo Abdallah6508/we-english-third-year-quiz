@@ -1,7 +1,10 @@
 /* ============================================================================
-   WE English Third Year — Unified 6-Unit Anti-Repeat Random Quiz Engine
-   600-Question Bank (6 Units × 100 Qs) -> 20 Fresh Randomized Questions / Round!
-   5 full zero-repeat rounds per unit & zero back-to-back repeats on wrap-around.
+   WE English Third Year — Unified 6-Unit & 5-Section Anti-Repeat Quiz Engine
+   900-Question Bank (6 Units × 5 Sections × 30 Qs)
+   - Single Section in a Unit:   15 Fresh Random Qs (2 full zero-repeat rounds!)
+   - All Topics Mixed in a Unit: 20 Fresh Random Qs (from 150 Qs)
+   - Single Section All Units:   20 Fresh Random Qs (from 180 Qs)
+   - Full Mega Mix (All 6 Units):50 Fresh Random Qs (from 900 Qs)
    ============================================================================ */
 
 (() => {
@@ -9,12 +12,75 @@
 
   const $ = (id) => document.getElementById(id);
   const SHAPES = ["▲", "◆", "●", "■"];
-  const UNIT_ROUND_SIZE = 20;
-  const MIX_ROUND_SIZE = 50;
   const UNIT_ORDER = ["unit1", "unit2", "unit3", "unit4", "unit5", "unit6"];
 
-  function getRoundSize(modeKey) {
-    return modeKey === "all" ? MIX_ROUND_SIZE : UNIT_ROUND_SIZE;
+  const CATEGORY_ORDER = ["vocabulary", "grammar", "reading", "listening", "writing"];
+  const CATEGORY_META = {
+    vocabulary: { key: "vocabulary", label: "Vocabulary & Idioms", icon: "💬", color: "#8b5cf6" },
+    grammar:    { key: "grammar",    label: "Grammar",             icon: "⚙️", color: "#f59e0b" },
+    reading:    { key: "reading",    label: "Reading",             icon: "📖", color: "#06b6d4" },
+    listening:  { key: "listening",  label: "Listening",           icon: "🎧", color: "#ec4899" },
+    writing:    { key: "writing",    label: "Writing & Skills",    icon: "✍️", color: "#10b981" }
+  };
+
+  // Specific curriculum subtitles per unit so each section card feels tailored
+  const UNIT_SECTION_SUBS = {
+    unit1: {
+      vocabulary: "Medical terms & hard-work idioms",
+      grammar:    "Present Perfect Simple & Continuous",
+      reading:    "Hospital Nurse & Beyond the White Coat",
+      listening:  "Emergency Call (123) & Caring Hearts",
+      writing:    "Personal Blog Post & Shift Reports"
+    },
+    unit2: {
+      vocabulary: "Machines, automation & idioms",
+      grammar:    "Reported Statements, Commands & Requests",
+      reading:    "Machines in Egypt & Machine-Driven World",
+      listening:  "Technical Support Call & Role of Machines",
+      writing:    "Process Description & Argumentative Essay"
+    },
+    unit3: {
+      vocabulary: "Climate justice, weather & idioms",
+      grammar:    "Modal Verbs of Deduction, Blame & Regret",
+      reading:    "Global Activism & Global Climate",
+      listening:  "Meteorologist Interview & Coastal Cities",
+      writing:    "Persuasive Writing & Call to Action"
+    },
+    unit4: {
+      vocabulary: "Marine life, reefs & proverbs",
+      grammar:    "Participle / Compound Adj. & Modal Verbs",
+      reading:    "A Colorful Underwater City (Coral Reefs)",
+      listening:  "Oceans, Coasts, Whales & Weather",
+      writing:    "3-Part Short Story & Formal Complaints"
+    },
+    unit5: {
+      vocabulary: "Future careers, mindset & idioms",
+      grammar:    "Causative Verbs & Compound Adjectives",
+      reading:    "Discover Your Future & 2045 Cairo Story",
+      listening:  "Future Skills Podcast & Rapid Tech Change",
+      writing:    "Narrative Writing (7 Story Pillars)"
+    },
+    unit6: {
+      vocabulary: "Socializing, hangouts & idioms",
+      grammar:    "Reported & Indirect Questions",
+      reading:    "Embarrassing Moment & Human Connection",
+      listening:  "3D Videos: Socializing & Day in the Park",
+      writing:    "4-Part Review Writing & Pros/Cons"
+    },
+    all: {
+      vocabulary: "All 6 Units Vocabulary & Idioms",
+      grammar:    "All 6 Units Grammar Rules Combined",
+      reading:    "All 6 Units Reading Passages Combined",
+      listening:  "All 6 Units Listening & 3D Videos",
+      writing:    "All 6 Units Essay & Writing Skills"
+    }
+  };
+
+  function getRoundSize(modeKey, categoryKey) {
+    if (modeKey === "all") {
+      return categoryKey === "mixed" ? 50 : 20;
+    }
+    return categoryKey === "mixed" ? 20 : 15;
   }
 
   // Fisher-Yates unbiased shuffle
@@ -27,7 +93,6 @@
     return a;
   }
 
-  // Per-unit localStorage persistence for unseen tracking & last-round exclusion
   function loadIdSet(key) {
     try {
       const raw = localStorage.getItem(key);
@@ -50,7 +115,7 @@
       return {
         key: "all",
         shortTitle: "All 6 Units",
-        title: "Mega Mix (Units 1–6)",
+        title: "Units 1–6 Mega Mix",
         emoji: "🌟",
         accent: "#8b5cf6"
       };
@@ -58,33 +123,25 @@
     return window.QUIZ_UNITS[modeKey];
   }
 
-  function getQuestionPool(modeKey) {
-    if (modeKey === "all") {
-      const combined = [];
-      for (const uk of UNIT_ORDER) {
-        const u = window.QUIZ_UNITS[uk];
-        if (!u) continue;
-        u.questions.forEach((q) => {
-          combined.push({
-            ...q,
-            unitKey: u.key,
-            unitBadge: `${u.emoji} ${u.shortTitle}`,
-            groupKey: u.shortTitle
-          });
+  function getQuestionPool(modeKey, categoryKey = "mixed") {
+    const combined = [];
+    const targetUnits = modeKey === "all" ? UNIT_ORDER : [modeKey];
+    for (const uk of targetUnits) {
+      const u = window.QUIZ_UNITS[uk];
+      if (!u) continue;
+      u.questions.forEach((q) => {
+        if (categoryKey !== "mixed" && q.category !== categoryKey) return;
+        combined.push({
+          ...q,
+          unitKey: u.key,
+          unitBadge: modeKey === "all" ? `${u.emoji} ${u.shortTitle}` : `${u.emoji} ${u.shortTitle}: ${u.title}`,
+          groupKey: modeKey === "all" ? u.shortTitle : q.topic
         });
-      }
-      return combined;
+      });
     }
-    const u = window.QUIZ_UNITS[modeKey];
-    return u.questions.map((q) => ({
-      ...q,
-      unitKey: u.key,
-      unitBadge: `${u.emoji} ${u.shortTitle}: ${u.title}`,
-      groupKey: q.topic
-    }));
+    return combined;
   }
 
-  // Randomize A/B/C/D option order for MCQ questions (keep True/False in standard True | False order)
   function randomizeChoices(q) {
     if (q.type === "tf") return { ...q };
     const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
@@ -96,7 +153,6 @@
     };
   }
 
-  // Pick a balanced set of ROUND_SIZE (20) questions from a list, round-robin by groupKey
   function pickBalanced(pool, count) {
     const byGroup = new Map();
     shuffle(pool).forEach((q) => {
@@ -120,14 +176,12 @@
     return picked;
   }
 
-  // Build a fresh random round (20 Qs per unit, 50 Qs for All 6 Units Mega Mix)
-  // Guarantees ZERO repeats until all 100 (or 600) are played AND ZERO back-to-back repeats on wrap-around!
-  function buildFreshRound(modeKey) {
-    const all = getQuestionPool(modeKey);
-    const roundSize = getRoundSize(modeKey);
-    const ver = modeKey === "all" ? "v3" : "v2";
-    const seenKey = `we_quiz_${modeKey}_seen_${ver}`;
-    const lastKey = `we_quiz_${modeKey}_last_${ver}`;
+  // Anti-repeat random round builder per (modeKey, categoryKey)
+  function buildFreshRound(modeKey, categoryKey = "mixed") {
+    const all = getQuestionPool(modeKey, categoryKey);
+    const roundSize = Math.min(getRoundSize(modeKey, categoryKey), all.length);
+    const seenKey = `we_quiz_${modeKey}_${categoryKey}_seen_v5`;
+    const lastKey = `we_quiz_${modeKey}_${categoryKey}_last_v5`;
 
     let seen = loadIdSet(seenKey);
     const lastRound = loadIdSet(lastKey);
@@ -153,7 +207,6 @@
     return shuffle(picked).map(randomizeChoices);
   }
 
-  // Expose helper for automated testing if needed
   window.__buildFreshRound = buildFreshRound;
 
   // Offline Web Audio API gentle sounds
@@ -242,8 +295,9 @@
     return { burst };
   })();
 
-  // Quiz State
+  // App State
   let currentMode = "unit1";
+  let currentCategory = "mixed";
   let roundQuestions = [];
   let index = 0;
   let score = 0;
@@ -256,7 +310,7 @@
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 
-  // Render the 6 Unit Cards on the Home Screen
+  // Screen 1: Render 6 Unit Cards
   function renderUnitSelector() {
     const grid = $("unitGrid");
     grid.innerHTML = "";
@@ -276,18 +330,73 @@
         </div>
         <div class="unit-card-title">${escapeHtml(u.title)}</div>
         <div class="unit-card-meta">
-          <span>${u.questions.length} Qs • 20/Round${videoTag}</span>
-          <span class="unit-card-cta">Start →</span>
+          <span>${u.questions.length} Qs • 5 Sections${videoTag}</span>
+          <span class="unit-card-cta">Open →</span>
         </div>
       `;
-      card.addEventListener("click", () => startUnitQuiz(u.key));
+      card.addEventListener("click", () => openTopicSelector(u.key));
       grid.appendChild(card);
     });
   }
 
-  function startUnitQuiz(modeKey) {
+  // Screen 2: Render the 5 Sections + All Mixed Button for the Selected Unit (or All 6 Units)
+  function openTopicSelector(modeKey) {
     currentMode = modeKey;
-    roundQuestions = buildFreshRound(modeKey);
+    SFX.click();
+    closeVideoSilent();
+
+    const meta = getUnitMeta(modeKey);
+    const totalCount = getQuestionPool(modeKey, "mixed").length;
+    $("selectedUnitTag").textContent = `${meta.emoji} ${meta.shortTitle}: ${meta.title} • ${totalCount} Questions`;
+    $("topicHeading").textContent = modeKey === "all" ? "Choose Section (All 6 Units)" : "Choose Your Section";
+
+    const grid = $("topicGrid");
+    grid.innerHTML = "";
+
+    const subs = UNIT_SECTION_SUBS[modeKey] || UNIT_SECTION_SUBS.all;
+    const perSectionRound = getRoundSize(modeKey, "vocabulary");
+
+    CATEGORY_ORDER.forEach((catKey) => {
+      const cm = CATEGORY_META[catKey];
+      const pool = getQuestionPool(modeKey, catKey);
+      const isU6Listening = modeKey === "unit6" && catKey === "listening";
+      const icon = isU6Listening ? "🎬" : cm.icon;
+      const title = isU6Listening ? "Listening 3D" : (modeKey === "all" ? `All ${cm.label}` : cm.label);
+
+      const card = document.createElement("button");
+      card.type = "button";
+      card.className = "unit-card";
+      card.dataset.category = catKey;
+      card.style.setProperty("--u-accent", cm.color);
+      card.innerHTML = `
+        <div class="unit-card-top">
+          <span class="unit-emoji">${icon}</span>
+          <span class="unit-num-pill">${pool.length} Qs</span>
+        </div>
+        <div class="unit-card-title">${escapeHtml(title)}</div>
+        <div class="unit-card-sub">${escapeHtml(subs[catKey] || "")}</div>
+        <div class="unit-card-meta">
+          <span>${perSectionRound} Fresh Qs / Round</span>
+          <span class="unit-card-cta">Start →</span>
+        </div>
+      `;
+      card.addEventListener("click", () => startQuiz(modeKey, catKey));
+      grid.appendChild(card);
+    });
+
+    const mixedSize = getRoundSize(modeKey, "mixed");
+    $("unitMixedBtn").textContent =
+      modeKey === "all"
+        ? `🌟 Full Mega Mix (All Units & Sections) — ${mixedSize} Fresh Random Questions (${totalCount} Bank)`
+        : `🌟 All Topics Mixed (${meta.shortTitle}) — ${mixedSize} Fresh Random Questions (${totalCount} Bank)`;
+
+    showScreen("topicScreen");
+  }
+
+  function startQuiz(modeKey, categoryKey) {
+    currentMode = modeKey;
+    currentCategory = categoryKey;
+    roundQuestions = buildFreshRound(modeKey, categoryKey);
     index = 0;
     score = 0;
     locked = false;
@@ -301,6 +410,10 @@
     SFX.click();
     closeVideoSilent();
     showScreen("welcomeScreen");
+  }
+
+  function goTopics() {
+    openTopicSelector(currentMode);
   }
 
   function renderQuestion() {
@@ -317,10 +430,11 @@
     badge.textContent = `${q.icon} ${q.topic}`;
     badge.style.background = q.color;
 
+    const videoBank = window.UNIT_VIDEOS || window.UNIT6_VIDEOS || {};
     const vidBtn = $("watchVideoBtn");
-    if (q.video && window.UNIT6_VIDEOS && window.UNIT6_VIDEOS[q.video]) {
+    if (q.video && videoBank[q.video]) {
       vidBtn.style.display = "inline-flex";
-      vidBtn.onclick = () => openVideo(window.UNIT6_VIDEOS[q.video]);
+      vidBtn.onclick = () => openVideo(videoBank[q.video]);
     } else {
       vidBtn.style.display = "none";
       vidBtn.onclick = null;
@@ -409,13 +523,14 @@
     const ratio = score / total;
     const stars = ratio >= 0.9 ? 5 : ratio >= 0.75 ? 4 : ratio >= 0.55 ? 3 : ratio >= 0.35 ? 2 : 1;
     const meta = getUnitMeta(currentMode);
+    const catLabel = currentCategory === "mixed" ? "All Topics Mixed" : CATEGORY_META[currentCategory].label;
 
     $("starsRow").textContent = "⭐".repeat(stars) + "☆".repeat(5 - stars);
     $("resultHeadline").textContent =
       ratio >= 0.85 ? "Outstanding Work!" : ratio >= 0.6 ? "Great Job, Class!" : "Nice Effort — Let's Try Again!";
     $("bigScore").textContent = `${score} / ${total}`;
-    $("resultSub").textContent = `WE Secondary School of Applied Technology • ${meta.shortTitle}: ${meta.title}`;
-    $("playAgainBtn").textContent = `🔄 Play Again (${getRoundSize(currentMode)} New Qs)`;
+    $("resultSub").textContent = `WE Secondary School • ${meta.shortTitle} • ${catLabel}`;
+    $("playAgainBtn").textContent = `🔄 Play Again (${getRoundSize(currentMode, currentCategory)} New Qs)`;
 
     const summary = $("summaryGrid");
     summary.innerHTML = "";
@@ -454,18 +569,17 @@
     SFX.click();
   }
 
-  // Utility Toggles
+  // Utility Toggles (synced across all screens)
   function toggleTheme() {
     const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", next);
-    $("themeBtn1").textContent = next === "dark" ? "☀️ Daylight" : "🌙 Dark";
-    $("themeBtn2").textContent = next === "dark" ? "☀️" : "🌙";
+    document.querySelectorAll(".theme-toggle").forEach((b) => (b.textContent = next === "dark" ? "☀️ Daylight" : "🌙 Dark"));
+    document.querySelectorAll(".theme-toggle-short").forEach((b) => (b.textContent = next === "dark" ? "☀️" : "🌙"));
     SFX.click();
   }
   function toggleSound() {
     const on = SFX.toggle();
-    $("soundBtn1").textContent = on ? "🔊" : "🔇";
-    $("soundBtn2").textContent = on ? "🔊" : "🔇";
+    document.querySelectorAll(".sound-toggle").forEach((b) => (b.textContent = on ? "🔊" : "🔇"));
   }
   function toggleFullscreen() {
     if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {});
@@ -474,21 +588,23 @@
   }
 
   // Bind UI Events
-  $("allMixBtn").addEventListener("click", () => startUnitQuiz("all"));
+  $("allMixBtn").addEventListener("click", () => openTopicSelector("all"));
+  $("backToUnitsFromTopics").addEventListener("click", goHome);
+  $("unitMixedBtn").addEventListener("click", () => startQuiz(currentMode, "mixed"));
+
+  $("backTopicsBtn").addEventListener("click", goTopics);
   $("backUnitsBtn").addEventListener("click", goHome);
   $("nextBtn").addEventListener("click", nextQuestion);
-  $("playAgainBtn").addEventListener("click", () => startUnitQuiz(currentMode));
+  $("playAgainBtn").addEventListener("click", () => startQuiz(currentMode, currentCategory));
+  $("changeTopicBtn").addEventListener("click", goTopics);
   $("chooseAnotherBtn").addEventListener("click", goHome);
 
   $("closeVideoBtn").addEventListener("click", closeVideo);
   $("videoFullBtn").addEventListener("click", () => $("videoPlayer").requestFullscreen?.().catch(() => {}));
 
-  $("themeBtn1").addEventListener("click", toggleTheme);
-  $("themeBtn2").addEventListener("click", toggleTheme);
-  $("soundBtn1").addEventListener("click", toggleSound);
-  $("soundBtn2").addEventListener("click", toggleSound);
-  $("fullBtn1").addEventListener("click", toggleFullscreen);
-  $("fullBtn2").addEventListener("click", toggleFullscreen);
+  document.querySelectorAll(".theme-toggle, .theme-toggle-short").forEach((b) => b.addEventListener("click", toggleTheme));
+  document.querySelectorAll(".sound-toggle").forEach((b) => b.addEventListener("click", toggleSound));
+  document.querySelectorAll(".full-toggle").forEach((b) => b.addEventListener("click", toggleFullscreen));
 
   // Keyboard shortcuts (1-4 to pick answer, Enter for Next, Esc to close video)
   document.addEventListener("keydown", (e) => {

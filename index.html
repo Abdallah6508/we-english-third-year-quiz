@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WE English — Third Year All-Units Interactive Quiz</title>
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <div class="glow-bg" aria-hidden="true">
@@ -22,40 +22,68 @@
           <span>WE Secondary School of Applied Technology</span>
         </div>
         <div class="utility-btns">
-          <button id="themeBtn1" class="btn btn-icon" title="Light / Dark Mode">☀️ Daylight</button>
-          <button id="soundBtn1" class="btn btn-icon" title="Sound On / Off">🔊</button>
-          <button id="fullBtn1" class="btn btn-icon" title="Fullscreen">⛶</button>
+          <button id="themeBtn1" class="btn btn-icon theme-toggle" title="Light / Dark Mode">☀️ Daylight</button>
+          <button id="soundBtn1" class="btn btn-icon sound-toggle" title="Sound On / Off">🔊</button>
+          <button id="fullBtn1" class="btn btn-icon full-toggle" title="Fullscreen">⛶</button>
         </div>
       </div>
 
       <div class="supervisor-banner">
         Supervised by <strong>Mr. Ahmed Mohamed Abdel Aal</strong>
       </div>
-      <span class="unit-tag">Advanced English — Third Year • Units 1 to 6 • 600 Questions</span>
+      <span class="unit-tag">Advanced English — Third Year • Units 1 to 6 • 900 Questions</span>
       <h1>Choose Your Unit</h1>
 
       <!-- 6 UNIT CARDS (RENDERED BY app.js) -->
       <div id="unitGrid" class="unit-grid"></div>
 
-      <!-- ALL 6 UNITS MEGA MIX BUTTON -->
+      <!-- ALL 6 UNITS MEGA MIX BUTTON (OPENS ALL-UNITS TOPIC PICKER) -->
       <button id="allMixBtn" class="btn btn-primary mix-btn">
-        🌟 All 6 Units Mega Mix — 50 Fresh Random Questions (600 Bank)
+        🌟 All 6 Units Mega Mix — Choose Section or 50-Q Full Mix (900 Bank)
       </button>
     </div>
   </section>
 
-  <!-- SCREEN 2: CLEAN ONE-QUESTION-AT-A-TIME QUIZ -->
+  <!-- SCREEN 2: TOPIC / SECTION SELECTOR SCREEN -->
+  <section id="topicScreen" class="screen">
+    <div class="welcome-card topic-card">
+      <div class="welcome-top">
+        <button id="backToUnitsFromTopics" class="btn btn-icon btn-home">← All Units</button>
+        <div class="utility-btns">
+          <button id="themeBtnT" class="btn btn-icon theme-toggle" title="Light / Dark Mode">☀️ Daylight</button>
+          <button id="soundBtnT" class="btn btn-icon sound-toggle" title="Sound On / Off">🔊</button>
+          <button id="fullBtnT" class="btn btn-icon full-toggle" title="Fullscreen">⛶</button>
+        </div>
+      </div>
+
+      <span id="selectedUnitTag" class="unit-tag">🩺 Unit 1: Inside The World Of Care • 150 Questions</span>
+      <h1 id="topicHeading">Choose Your Section</h1>
+
+      <!-- 5 SECTION CARDS (VOCAB, GRAMMAR, READING, LISTENING, WRITING) -->
+      <div id="topicGrid" class="topic-grid"></div>
+
+      <!-- ALL TOPICS MIXED BUTTON FOR THE CHOSEN UNIT (OR 50Q FULL MEGA MIX) -->
+      <button id="unitMixedBtn" class="btn btn-primary mix-btn">
+        🌟 All Topics Mixed — 20 Fresh Random Questions (150 Bank)
+      </button>
+    </div>
+  </section>
+
+  <!-- SCREEN 3: CLEAN ONE-QUESTION-AT-A-TIME QUIZ -->
   <section id="quizScreen" class="screen quiz-screen">
     <div class="quiz-wrap">
       <header class="quiz-header">
-        <button id="backUnitsBtn" class="btn btn-icon btn-home" title="Choose Another Unit">🏠 Units</button>
-        <div id="qCounter" class="q-counter">Question 1 / 20</div>
+        <div class="nav-btns">
+          <button id="backTopicsBtn" class="btn btn-icon btn-home" title="Choose Another Section">← Sections</button>
+          <button id="backUnitsBtn" class="btn btn-icon btn-home" title="Choose Another Unit">🏠 Units</button>
+        </div>
+        <div id="qCounter" class="q-counter">Question 1 / 15</div>
         <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
         <div id="scorePill" class="score-pill">⭐ Score: 0</div>
         <div class="utility-btns">
-          <button id="themeBtn2" class="btn btn-icon" title="Light / Dark Mode">☀️</button>
-          <button id="soundBtn2" class="btn btn-icon" title="Sound On / Off">🔊</button>
-          <button id="fullBtn2" class="btn btn-icon" title="Fullscreen">⛶</button>
+          <button id="themeBtn2" class="btn btn-icon theme-toggle-short" title="Light / Dark Mode">☀️</button>
+          <button id="soundBtn2" class="btn btn-icon sound-toggle" title="Sound On / Off">🔊</button>
+          <button id="fullBtn2" class="btn btn-icon full-toggle" title="Fullscreen">⛶</button>
         </div>
       </header>
 
@@ -80,25 +108,26 @@
     </div>
   </section>
 
-  <!-- SCREEN 3: CELEBRATION RESULTS -->
+  <!-- SCREEN 4: CELEBRATION RESULTS -->
   <section id="resultScreen" class="screen">
     <div class="result-card">
       <div class="trophy-icon">🏆</div>
       <div id="starsRow" class="stars-row">⭐⭐⭐⭐⭐</div>
       <h1 id="resultHeadline">Outstanding Work!</h1>
-      <div id="bigScore" class="big-score">20 / 20</div>
+      <div id="bigScore" class="big-score">15 / 15</div>
       <p id="resultSub" class="result-sub">WE Secondary School of Applied Technology</p>
 
       <div id="summaryGrid" class="summary-grid"></div>
 
       <div class="result-actions">
-        <button id="playAgainBtn" class="btn btn-primary">🔄 Play Again (20 New Qs)</button>
-        <button id="chooseAnotherBtn" class="btn btn-secondary">📚 Choose Another Unit</button>
+        <button id="playAgainBtn" class="btn btn-primary">🔄 Play Again (15 New Qs)</button>
+        <button id="changeTopicBtn" class="btn btn-secondary">📂 Change Section</button>
+        <button id="chooseAnotherBtn" class="btn btn-secondary">🏠 All Units</button>
       </div>
     </div>
   </section>
 
-  <!-- SIMPLE 3D VIDEO POPUP (UNIT 6 LISTENING QUESTIONS) -->
+  <!-- SIMPLE 3D VIDEO POPUP (UNIT 6 + FUTURE UNITS 1–5 VIDEOS) -->
   <div id="videoModal" class="video-modal" role="dialog" aria-modal="true">
     <div class="video-box">
       <h3 id="videoTitle">3D Listening Video</h3>
@@ -110,13 +139,13 @@
     </div>
   </div>
 
-  <!-- ALL 6 UNITS QUESTION BANKS (600 UNIQUE QUESTIONS, 100% OFFLINE) -->
-  <script src="data/unit1.js"></script>
-  <script src="data/unit2.js"></script>
-  <script src="data/unit3.js"></script>
-  <script src="data/unit4.js"></script>
-  <script src="data/unit5.js"></script>
-  <script src="data/unit6.js"></script>
-  <script src="app.js?v=4"></script>
+  <!-- ALL 6 UNITS QUESTION BANKS (900 UNIQUE QUESTIONS — 30 PER SECTION × 5 SECTIONS × 6 UNITS) -->
+  <script src="data/unit1.js?v=5"></script>
+  <script src="data/unit2.js?v=5"></script>
+  <script src="data/unit3.js?v=5"></script>
+  <script src="data/unit4.js?v=5"></script>
+  <script src="data/unit5.js?v=5"></script>
+  <script src="data/unit6.js?v=5"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>

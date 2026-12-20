@@ -1,4 +1,4 @@
-/* Unit 3: Protect Nature, Protect Future — 100 Unique Verified Questions */
+/* Unit 3: Protect Nature, Protect Future — 150 Unique Verified Questions (30 per Section × 5 Sections) */
 window.QUIZ_UNITS = window.QUIZ_UNITS || {};
 window.QUIZ_UNITS.unit3 = {
   "key": "unit3",
@@ -29,7 +29,8 @@ window.QUIZ_UNITS.unit3 = {
         "bear the brunt"
       ],
       "answer": 3,
-      "explanation": "'Bear the brunt' is a formal idiom meaning to suffer the worst impact of something bad."
+      "explanation": "'Bear the brunt' is a formal idiom meaning to suffer the worst impact of something bad.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_v02",
@@ -45,7 +46,8 @@ window.QUIZ_UNITS.unit3 = {
         "spill the beans"
       ],
       "answer": 0,
-      "explanation": "'Shoulder the burden' formally means to accept responsibility for something difficult."
+      "explanation": "'Shoulder the burden' formally means to accept responsibility for something difficult.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_v03",
@@ -61,7 +63,8 @@ window.QUIZ_UNITS.unit3 = {
         "go full steam ahead"
       ],
       "answer": 1,
-      "explanation": "'Take the heat' is an informal idiom meaning to accept criticism or blame."
+      "explanation": "'Take the heat' is an informal idiom meaning to accept criticism or blame.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_v04",
@@ -77,7 +80,8 @@ window.QUIZ_UNITS.unit3 = {
         "kick off"
       ],
       "answer": 0,
-      "explanation": "'Face the music' is an informal idiom meaning to accept the unpleasant consequences of one's actions."
+      "explanation": "'Face the music' is an informal idiom meaning to accept the unpleasant consequences of one's actions.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_v05",
@@ -93,7 +97,8 @@ window.QUIZ_UNITS.unit3 = {
         "equity"
       ],
       "answer": 3,
-      "explanation": "'Equity' means fairness and equal, just treatment for all groups."
+      "explanation": "'Equity' means fairness and equal, just treatment for all groups.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_v06",
@@ -109,7 +114,8 @@ window.QUIZ_UNITS.unit3 = {
         "scorching"
       ],
       "answer": 2,
-      "explanation": "'Vulnerable' means easily harmed, damaged, or placed at risk."
+      "explanation": "'Vulnerable' means easily harmed, damaged, or placed at risk.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_v07",
@@ -125,7 +131,8 @@ window.QUIZ_UNITS.unit3 = {
         "overlook"
       ],
       "answer": 1,
-      "explanation": "'Uphold' means to support, defend, and maintain a law, rule, or right."
+      "explanation": "'Uphold' means to support, defend, and maintain a law, rule, or right.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_v08",
@@ -141,7 +148,8 @@ window.QUIZ_UNITS.unit3 = {
         "prolonged"
       ],
       "answer": 0,
-      "explanation": "'Tangible' means real, concrete, and clearly noticeable rather than merely theoretical."
+      "explanation": "'Tangible' means real, concrete, and clearly noticeable rather than merely theoretical.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_v09",
@@ -157,7 +165,8 @@ window.QUIZ_UNITS.unit3 = {
         "profound"
       ],
       "answer": 3,
-      "explanation": "'Profound' means very deep, serious, and significant."
+      "explanation": "'Profound' means very deep, serious, and significant.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_v10",
@@ -173,7 +182,8 @@ window.QUIZ_UNITS.unit3 = {
         "brief"
       ],
       "answer": 2,
-      "explanation": "'Prolonged' means continuing for a very long time."
+      "explanation": "'Prolonged' means continuing for a very long time.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_v11",
@@ -189,7 +199,8 @@ window.QUIZ_UNITS.unit3 = {
         "food shortage"
       ],
       "answer": 2,
-      "explanation": "'Climate resilience' is the capacity to withstand and recover from climate-related shocks."
+      "explanation": "'Climate resilience' is the capacity to withstand and recover from climate-related shocks.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_v12",
@@ -205,7 +216,8 @@ window.QUIZ_UNITS.unit3 = {
         "meteorological"
       ],
       "answer": 0,
-      "explanation": "'Marginalized' describes groups treated as less important or excluded from decision-making."
+      "explanation": "'Marginalized' describes groups treated as less important or excluded from decision-making.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_r01",
@@ -221,7 +233,8 @@ window.QUIZ_UNITS.unit3 = {
         "Industrialized nations"
       ],
       "answer": 3,
-      "explanation": "Lesson 1 explains that industrialized nations produce most emissions, while the Global South suffers most."
+      "explanation": "Lesson 1 explains that industrialized nations produce most emissions, while the Global South suffers most.",
+      "category": "reading"
     },
     {
       "id": "unit3_r02",
@@ -237,7 +250,8 @@ window.QUIZ_UNITS.unit3 = {
         "Only wealthy countries experience extreme heatwaves"
       ],
       "answer": 0,
-      "explanation": "Climate justice insists that those who contribute least to emissions must not bear the worst harm."
+      "explanation": "Climate justice insists that those who contribute least to emissions must not bear the worst harm.",
+      "category": "reading"
     },
     {
       "id": "unit3_r03",
@@ -253,7 +267,8 @@ window.QUIZ_UNITS.unit3 = {
         "Television weather broadcasting studios"
       ],
       "answer": 2,
-      "explanation": "Youth Climate Lab leads tangible local projects including community solar, waste reduction, and recycling."
+      "explanation": "Youth Climate Lab leads tangible local projects including community solar, waste reduction, and recycling.",
+      "category": "reading"
     },
     {
       "id": "unit3_r04",
@@ -269,7 +284,8 @@ window.QUIZ_UNITS.unit3 = {
         "quickly melting"
       ],
       "answer": 0,
-      "explanation": "Compound nouns join two nouns where the first describes the second (e.g., 'carbon footprint', 'climate change')."
+      "explanation": "Compound nouns join two nouns where the first describes the second (e.g., 'carbon footprint', 'climate change').",
+      "category": "reading"
     },
     {
       "id": "unit3_r05",
@@ -285,7 +301,8 @@ window.QUIZ_UNITS.unit3 = {
         "82 mm higher"
       ],
       "answer": 3,
-      "explanation": "Lesson 4 states global sea level in 2016 was 82 mm above the 1983 average."
+      "explanation": "Lesson 4 states global sea level in 2016 was 82 mm above the 1983 average.",
+      "category": "reading"
     },
     {
       "id": "unit3_r06",
@@ -301,7 +318,8 @@ window.QUIZ_UNITS.unit3 = {
         "5 to 10 meters"
       ],
       "answer": 0,
-      "explanation": "Scientists project a global sea-level rise of 0.2 to 2 meters by 2100."
+      "explanation": "Scientists project a global sea-level rise of 0.2 to 2 meters by 2100.",
+      "category": "reading"
     },
     {
       "id": "unit3_r07",
@@ -317,7 +335,8 @@ window.QUIZ_UNITS.unit3 = {
         "25 million people"
       ],
       "answer": 2,
-      "explanation": "Lesson 4 reports that around 275 million people live in low-lying coastal zones."
+      "explanation": "Lesson 4 reports that around 275 million people live in low-lying coastal zones.",
+      "category": "reading"
     },
     {
       "id": "unit3_r08",
@@ -333,7 +352,8 @@ window.QUIZ_UNITS.unit3 = {
         "forecast"
       ],
       "answer": 2,
-      "explanation": "'Displacement' refers to the forced movement of people away from their homes due to climate hazards."
+      "explanation": "'Displacement' refers to the forced movement of people away from their homes due to climate hazards.",
+      "category": "reading"
     },
     {
       "id": "unit3_r09",
@@ -347,7 +367,8 @@ window.QUIZ_UNITS.unit3 = {
         "False"
       ],
       "answer": 0,
-      "explanation": "True! Youth worldwide are calling for immediate, ambitious, and fair climate policies."
+      "explanation": "True! Youth worldwide are calling for immediate, ambitious, and fair climate policies.",
+      "category": "reading"
     },
     {
       "id": "unit3_r10",
@@ -361,7 +382,8 @@ window.QUIZ_UNITS.unit3 = {
         "False"
       ],
       "answer": 1,
-      "explanation": "False! Lesson 4 explains two connected causes: melting glaciers/ice sheets AND thermal expansion of seawater."
+      "explanation": "False! Lesson 4 explains two connected causes: melting glaciers/ice sheets AND thermal expansion of seawater.",
+      "category": "reading"
     },
     {
       "id": "unit3_l01",
@@ -377,7 +399,8 @@ window.QUIZ_UNITS.unit3 = {
         "A weather presenter builds sea walls along beaches"
       ],
       "answer": 1,
-      "explanation": "Tamer Mansor explains that meteorologists scientifically collect and analyze atmospheric data."
+      "explanation": "Tamer Mansor explains that meteorologists scientifically collect and analyze atmospheric data.",
+      "category": "listening"
     },
     {
       "id": "unit3_l02",
@@ -393,7 +416,8 @@ window.QUIZ_UNITS.unit3 = {
         "An entire year"
       ],
       "answer": 2,
-      "explanation": "In the radio interview, Tamer Mansor says weather can typically be forecast 5 to 7 days ahead."
+      "explanation": "In the radio interview, Tamer Mansor says weather can typically be forecast 5 to 7 days ahead.",
+      "category": "listening"
     },
     {
       "id": "unit3_l03",
@@ -409,7 +433,8 @@ window.QUIZ_UNITS.unit3 = {
         "A bit pessimistic, expecting more extreme heatwaves"
       ],
       "answer": 3,
-      "explanation": "Tamer admits he feels a bit pessimistic because Egypt is likely to experience more extreme heatwaves."
+      "explanation": "Tamer admits he feels a bit pessimistic because Egypt is likely to experience more extreme heatwaves.",
+      "category": "listening"
     },
     {
       "id": "unit3_l04",
@@ -425,7 +450,8 @@ window.QUIZ_UNITS.unit3 = {
         "freezing cold"
       ],
       "answer": 0,
-      "explanation": "'Scorching hot' means extremely, burningly hot."
+      "explanation": "'Scorching hot' means extremely, burningly hot.",
+      "category": "listening"
     },
     {
       "id": "unit3_l05",
@@ -441,7 +467,8 @@ window.QUIZ_UNITS.unit3 = {
         "Luxor"
       ],
       "answer": 1,
-      "explanation": "Lesson 3 focuses on coastal cities like Alexandria where waves threaten low-lying streets."
+      "explanation": "Lesson 3 focuses on coastal cities like Alexandria where waves threaten low-lying streets.",
+      "category": "listening"
     },
     {
       "id": "unit3_l06",
@@ -457,7 +484,8 @@ window.QUIZ_UNITS.unit3 = {
         "Banning meteorologists from making forecasts"
       ],
       "answer": 0,
-      "explanation": "Authorities are building sea walls, expanding renewable energy, and educating citizens through campaigns."
+      "explanation": "Authorities are building sea walls, expanding renewable energy, and educating citizens through campaigns.",
+      "category": "listening"
     },
     {
       "id": "unit3_l07",
@@ -471,7 +499,8 @@ window.QUIZ_UNITS.unit3 = {
         "False"
       ],
       "answer": 0,
-      "explanation": "True! 'Freezing cold' means bitterly, icy cold."
+      "explanation": "True! 'Freezing cold' means bitterly, icy cold.",
+      "category": "listening"
     },
     {
       "id": "unit3_l08",
@@ -485,7 +514,8 @@ window.QUIZ_UNITS.unit3 = {
         "False"
       ],
       "answer": 1,
-      "explanation": "False! He stated that extreme weather events and unusual heatwaves are becoming MORE frequent globally."
+      "explanation": "False! He stated that extreme weather events and unusual heatwaves are becoming MORE frequent globally.",
+      "category": "listening"
     },
     {
       "id": "unit3_g01",
@@ -501,7 +531,8 @@ window.QUIZ_UNITS.unit3 = {
         "shouldn't"
       ],
       "answer": 1,
-      "explanation": "Use 'must + infinitive' when you are 95–100% certain something is true right now."
+      "explanation": "Use 'must + infinitive' when you are 95–100% certain something is true right now.",
+      "category": "grammar"
     },
     {
       "id": "unit3_g02",
@@ -517,7 +548,8 @@ window.QUIZ_UNITS.unit3 = {
         "may"
       ],
       "answer": 0,
-      "explanation": "Use 'can't + infinitive' when you are certain something is impossible in the present."
+      "explanation": "Use 'can't + infinitive' when you are certain something is impossible in the present.",
+      "category": "grammar"
     },
     {
       "id": "unit3_g03",
@@ -533,7 +565,8 @@ window.QUIZ_UNITS.unit3 = {
         "must have rained"
       ],
       "answer": 3,
-      "explanation": "Use 'must have + past participle' for near-certain deduction about a past event."
+      "explanation": "Use 'must have + past participle' for near-certain deduction about a past event.",
+      "category": "grammar"
     },
     {
       "id": "unit3_g04",
@@ -549,7 +582,8 @@ window.QUIZ_UNITS.unit3 = {
         "must have gone"
       ],
       "answer": 2,
-      "explanation": "Use 'can't have + p.p.' when evidence proves a past action definitely did NOT happen."
+      "explanation": "Use 'can't have + p.p.' when evidence proves a past action definitely did NOT happen.",
+      "category": "grammar"
     },
     {
       "id": "unit3_g05",
@@ -565,7 +599,8 @@ window.QUIZ_UNITS.unit3 = {
         "should have written"
       ],
       "answer": 1,
-      "explanation": "'Can't have written' expresses strong certainty that he did not write it in the past."
+      "explanation": "'Can't have written' expresses strong certainty that he did not write it in the past.",
+      "category": "grammar"
     },
     {
       "id": "unit3_g06",
@@ -581,7 +616,8 @@ window.QUIZ_UNITS.unit3 = {
         "might go"
       ],
       "answer": 0,
-      "explanation": "Since schools are closed on Friday, 'can't have gone' expresses logical past impossibility."
+      "explanation": "Since schools are closed on Friday, 'can't have gone' expresses logical past impossibility.",
+      "category": "grammar"
     },
     {
       "id": "unit3_g07",
@@ -597,7 +633,8 @@ window.QUIZ_UNITS.unit3 = {
         "may have left"
       ],
       "answer": 3,
-      "explanation": "'May have + p.p.' (or 'might have + p.p.') expresses uncertainty about a past event."
+      "explanation": "'May have + p.p.' (or 'might have + p.p.') expresses uncertainty about a past event.",
+      "category": "grammar"
     },
     {
       "id": "unit3_g08",
@@ -613,7 +650,8 @@ window.QUIZ_UNITS.unit3 = {
         "I didn't eat enough food earlier"
       ],
       "answer": 2,
-      "explanation": "'Shouldn't have + p.p.' expresses regret or blame for a past mistake."
+      "explanation": "'Shouldn't have + p.p.' expresses regret or blame for a past mistake.",
+      "category": "grammar"
     },
     {
       "id": "unit3_g09",
@@ -629,7 +667,8 @@ window.QUIZ_UNITS.unit3 = {
         "must hurt"
       ],
       "answer": 2,
-      "explanation": "'Could have + p.p.' describes something that was possible in the past but did not actually happen."
+      "explanation": "'Could have + p.p.' describes something that was possible in the past but did not actually happen.",
+      "category": "grammar"
     },
     {
       "id": "unit3_g10",
@@ -645,7 +684,8 @@ window.QUIZ_UNITS.unit3 = {
         "mustn't come"
       ],
       "answer": 0,
-      "explanation": "'Should have + p.p.' expresses criticism or blame when someone failed to do the right thing."
+      "explanation": "'Should have + p.p.' expresses criticism or blame when someone failed to do the right thing.",
+      "category": "grammar"
     },
     {
       "id": "unit3_g11",
@@ -661,7 +701,8 @@ window.QUIZ_UNITS.unit3 = {
         "must have forgotten"
       ],
       "answer": 3,
-      "explanation": "'Must have forgotten' shows strong logical deduction about what happened earlier."
+      "explanation": "'Must have forgotten' shows strong logical deduction about what happened earlier.",
+      "category": "grammar"
     },
     {
       "id": "unit3_g12",
@@ -677,7 +718,8 @@ window.QUIZ_UNITS.unit3 = {
         "must have talked"
       ],
       "answer": 0,
-      "explanation": "'Shouldn't have + p.p.' is used to express blame for a wrong action in the past."
+      "explanation": "'Shouldn't have + p.p.' is used to express blame for a wrong action in the past.",
+      "category": "grammar"
     },
     {
       "id": "unit3_w01",
@@ -693,7 +735,8 @@ window.QUIZ_UNITS.unit3 = {
         "To write a fictional mystery with plot twists"
       ],
       "answer": 2,
-      "explanation": "Persuasive writing aims to convince readers to accept an opinion or take meaningful action."
+      "explanation": "Persuasive writing aims to convince readers to accept an opinion or take meaningful action.",
+      "category": "writing"
     },
     {
       "id": "unit3_w02",
@@ -709,7 +752,8 @@ window.QUIZ_UNITS.unit3 = {
         "Please open your textbook to page 49."
       ],
       "answer": 0,
-      "explanation": "A rhetorical question asks something for dramatic effect to make readers think, not for a literal answer."
+      "explanation": "A rhetorical question asks something for dramatic effect to make readers think, not for a literal answer.",
+      "category": "writing"
     },
     {
       "id": "unit3_w03",
@@ -725,7 +769,8 @@ window.QUIZ_UNITS.unit3 = {
         "Strong Reasons and Evidence"
       ],
       "answer": 3,
-      "explanation": "Strong reasons backed by verifiable facts and statistics make a persuasive argument credible."
+      "explanation": "Strong reasons backed by verifiable facts and statistics make a persuasive argument credible.",
+      "category": "writing"
     },
     {
       "id": "unit3_w04",
@@ -741,7 +786,8 @@ window.QUIZ_UNITS.unit3 = {
         "A list of unrelated vocabulary"
       ],
       "answer": 0,
-      "explanation": "A 'Call to Action' tells the reader clearly what step they should take after reading."
+      "explanation": "A 'Call to Action' tells the reader clearly what step they should take after reading.",
+      "category": "writing"
     },
     {
       "id": "unit3_w05",
@@ -757,7 +803,8 @@ window.QUIZ_UNITS.unit3 = {
         "Past Deduction"
       ],
       "answer": 2,
-      "explanation": "Strong, confident modal and emphatic words strengthen the writer's persuasive tone."
+      "explanation": "Strong, confident modal and emphatic words strengthen the writer's persuasive tone.",
+      "category": "writing"
     },
     {
       "id": "unit3_w06",
@@ -773,7 +820,8 @@ window.QUIZ_UNITS.unit3 = {
         "Chronological Plot"
       ],
       "answer": 2,
-      "explanation": "Emotional appeal connects with readers' feelings (hope, pride, concern) to inspire action."
+      "explanation": "Emotional appeal connects with readers' feelings (hope, pride, concern) to inspire action.",
+      "category": "writing"
     },
     {
       "id": "unit3_w07",
@@ -789,7 +837,8 @@ window.QUIZ_UNITS.unit3 = {
         "Clear Opinion or Point of View"
       ],
       "answer": 3,
-      "explanation": "A persuasive writer takes a clear, unmistakable stance right from the beginning."
+      "explanation": "A persuasive writer takes a clear, unmistakable stance right from the beginning.",
+      "category": "writing"
     },
     {
       "id": "unit3_w08",
@@ -803,7 +852,8 @@ window.QUIZ_UNITS.unit3 = {
         "False"
       ],
       "answer": 0,
-      "explanation": "True! Lesson 5 lists all 5 pillars: clear opinion, strong evidence, emotional appeal, persuasive language, and call to action."
+      "explanation": "True! Lesson 5 lists all 5 pillars: clear opinion, strong evidence, emotional appeal, persuasive language, and call to action.",
+      "category": "writing"
     },
     {
       "id": "unit3_x01",
@@ -819,7 +869,8 @@ window.QUIZ_UNITS.unit3 = {
         "hopeful"
       ],
       "answer": 2,
-      "explanation": "'Pessimistic' (official Unit 3 p.15 & p.26 MCQ) describes someone who expects bad results."
+      "explanation": "'Pessimistic' (official Unit 3 p.15 & p.26 MCQ) describes someone who expects bad results.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_x02",
@@ -835,7 +886,8 @@ window.QUIZ_UNITS.unit3 = {
         "advantage"
       ],
       "answer": 2,
-      "explanation": "A 'burden' (official Unit 3 p.15 MCQ) is a heavy responsibility, worry, or source of trouble."
+      "explanation": "A 'burden' (official Unit 3 p.15 MCQ) is a heavy responsibility, worry, or source of trouble.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_x03",
@@ -851,7 +903,8 @@ window.QUIZ_UNITS.unit3 = {
         "mild"
       ],
       "answer": 2,
-      "explanation": "'Scorching' (official Unit 3 p.15 MCQ) means intensely, burningly hot."
+      "explanation": "'Scorching' (official Unit 3 p.15 MCQ) means intensely, burningly hot.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_x04",
@@ -867,7 +920,8 @@ window.QUIZ_UNITS.unit3 = {
         "meteorologist"
       ],
       "answer": 3,
-      "explanation": "A 'meteorologist' (official Unit 3 p.26 MCQ) is a scientist who studies and forecasts weather."
+      "explanation": "A 'meteorologist' (official Unit 3 p.26 MCQ) is a scientist who studies and forecasts weather.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_x05",
@@ -883,7 +937,8 @@ window.QUIZ_UNITS.unit3 = {
         "vulnerable"
       ],
       "answer": 0,
-      "explanation": "'Sustainable' means able to continue over time without depleting or damaging natural resources."
+      "explanation": "'Sustainable' means able to continue over time without depleting or damaging natural resources.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_x06",
@@ -899,7 +954,8 @@ window.QUIZ_UNITS.unit3 = {
         "artifact"
       ],
       "answer": 1,
-      "explanation": "An 'activist' works actively to bring about political, social, or environmental change."
+      "explanation": "An 'activist' works actively to bring about political, social, or environmental change.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_x07",
@@ -915,7 +971,8 @@ window.QUIZ_UNITS.unit3 = {
         "prolonged"
       ],
       "answer": 0,
-      "explanation": "'Optimistic' means hopeful and confident about the future — the opposite of 'pessimistic'."
+      "explanation": "'Optimistic' means hopeful and confident about the future — the opposite of 'pessimistic'.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_x08",
@@ -931,7 +988,8 @@ window.QUIZ_UNITS.unit3 = {
         "heatwave"
       ],
       "answer": 3,
-      "explanation": "A 'heatwave' is an extended period of unusually high temperatures."
+      "explanation": "A 'heatwave' is an extended period of unusually high temperatures.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_x09",
@@ -947,7 +1005,8 @@ window.QUIZ_UNITS.unit3 = {
         "bleach"
       ],
       "answer": 0,
-      "explanation": "'Emphasize' means to give special importance or stress to a key point."
+      "explanation": "'Emphasize' means to give special importance or stress to a key point.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_x10",
@@ -963,7 +1022,8 @@ window.QUIZ_UNITS.unit3 = {
         "forecast"
       ],
       "answer": 1,
-      "explanation": "A 'crisis' is a time of intense difficulty, danger, or critical turning point."
+      "explanation": "A 'crisis' is a time of intense difficulty, danger, or critical turning point.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_x11",
@@ -979,7 +1039,8 @@ window.QUIZ_UNITS.unit3 = {
         "ambitious"
       ],
       "answer": 0,
-      "explanation": "'Shallow' (or superficial) is the direct antonym of 'profound'."
+      "explanation": "'Shallow' (or superficial) is the direct antonym of 'profound'.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_x12",
@@ -995,7 +1056,8 @@ window.QUIZ_UNITS.unit3 = {
         "projections"
       ],
       "answer": 3,
-      "explanation": "'Projections' are scientific forecasts or estimates of future trends based on current data."
+      "explanation": "'Projections' are scientific forecasts or estimates of future trends based on current data.",
+      "category": "vocabulary"
     },
     {
       "id": "unit3_x13",
@@ -1011,7 +1073,8 @@ window.QUIZ_UNITS.unit3 = {
         "The North Pole"
       ],
       "answer": 0,
-      "explanation": "Lesson 1 notes that low-income communities in the Global South bear the brunt of climate change."
+      "explanation": "Lesson 1 notes that low-income communities in the Global South bear the brunt of climate change.",
+      "category": "reading"
     },
     {
       "id": "unit3_x14",
@@ -1027,7 +1090,8 @@ window.QUIZ_UNITS.unit3 = {
         "Too many recycling centers"
       ],
       "answer": 1,
-      "explanation": "Lesson 1 lists rising seas, prolonged droughts, food shortages, and extreme weather events."
+      "explanation": "Lesson 1 lists rising seas, prolonged droughts, food shortages, and extreme weather events.",
+      "category": "reading"
     },
     {
       "id": "unit3_x15",
@@ -1043,7 +1107,8 @@ window.QUIZ_UNITS.unit3 = {
         "So countries stop measuring greenhouse gases"
       ],
       "answer": 0,
-      "explanation": "Climate justice demands fair, inclusive representation for the communities most affected."
+      "explanation": "Climate justice demands fair, inclusive representation for the communities most affected.",
+      "category": "reading"
     },
     {
       "id": "unit3_x16",
@@ -1059,7 +1124,8 @@ window.QUIZ_UNITS.unit3 = {
         "greenhouse gas & rainfall pattern"
       ],
       "answer": 3,
-      "explanation": "Unit 3 lists compound nouns such as 'climate change', 'greenhouse gas', 'carbon footprint', 'energy efficiency', and 'rainfall pattern'."
+      "explanation": "Unit 3 lists compound nouns such as 'climate change', 'greenhouse gas', 'carbon footprint', 'energy efficiency', and 'rainfall pattern'.",
+      "category": "reading"
     },
     {
       "id": "unit3_x17",
@@ -1075,7 +1141,8 @@ window.QUIZ_UNITS.unit3 = {
         "Glaciers grow twice as thick each summer"
       ],
       "answer": 2,
-      "explanation": "'Accelerated' melting of polar ice sheets and glaciers is one of the two key drivers of sea-level rise."
+      "explanation": "'Accelerated' melting of polar ice sheets and glaciers is one of the two key drivers of sea-level rise.",
+      "category": "reading"
     },
     {
       "id": "unit3_x18",
@@ -1091,7 +1158,8 @@ window.QUIZ_UNITS.unit3 = {
         "Meteorologists moving to television studios"
       ],
       "answer": 2,
-      "explanation": "Climate migration describes population displacement caused by rising seas, floods, or extreme drought."
+      "explanation": "Climate migration describes population displacement caused by rising seas, floods, or extreme drought.",
+      "category": "reading"
     },
     {
       "id": "unit3_x19",
@@ -1107,7 +1175,8 @@ window.QUIZ_UNITS.unit3 = {
         "More dry land appearing along beaches"
       ],
       "answer": 2,
-      "explanation": "Rising oceans threaten coastal homes, ports, freshwater supplies, and vital infrastructure."
+      "explanation": "Rising oceans threaten coastal homes, ports, freshwater supplies, and vital infrastructure.",
+      "category": "reading"
     },
     {
       "id": "unit3_x20",
@@ -1123,7 +1192,8 @@ window.QUIZ_UNITS.unit3 = {
         "transformative"
       ],
       "answer": 3,
-      "explanation": "'Transformative' describes major actions or shifts that reshape systems deeply."
+      "explanation": "'Transformative' describes major actions or shifts that reshape systems deeply.",
+      "category": "reading"
     },
     {
       "id": "unit3_x21",
@@ -1137,7 +1207,8 @@ window.QUIZ_UNITS.unit3 = {
         "False"
       ],
       "answer": 0,
-      "explanation": "True! Their community solar, recycling, and waste-reduction programs create real, visible change."
+      "explanation": "True! Their community solar, recycling, and waste-reduction programs create real, visible change.",
+      "category": "reading"
     },
     {
       "id": "unit3_x22",
@@ -1151,7 +1222,8 @@ window.QUIZ_UNITS.unit3 = {
         "False"
       ],
       "answer": 1,
-      "explanation": "False! Official Lesson 4 T/F confirms climate migration predicts widespread population displacement."
+      "explanation": "False! Official Lesson 4 T/F confirms climate migration predicts widespread population displacement.",
+      "category": "reading"
     },
     {
       "id": "unit3_x23",
@@ -1167,7 +1239,8 @@ window.QUIZ_UNITS.unit3 = {
         "It has no connection to climate change"
       ],
       "answer": 0,
-      "explanation": "Tamer Mansor noted this year's heatwave is unusual as extreme weather becomes more frequent globally."
+      "explanation": "Tamer Mansor noted this year's heatwave is unusual as extreme weather becomes more frequent globally.",
+      "category": "listening"
     },
     {
       "id": "unit3_x24",
@@ -1183,7 +1256,8 @@ window.QUIZ_UNITS.unit3 = {
         "foggy"
       ],
       "answer": 3,
-      "explanation": "'Foggy' describes thick low cloud or mist reducing visibility."
+      "explanation": "'Foggy' describes thick low cloud or mist reducing visibility.",
+      "category": "listening"
     },
     {
       "id": "unit3_x25",
@@ -1199,7 +1273,8 @@ window.QUIZ_UNITS.unit3 = {
         "chilly"
       ],
       "answer": 0,
-      "explanation": "'Stormy' refers to violent weather with strong winds, thunder, and heavy rain."
+      "explanation": "'Stormy' refers to violent weather with strong winds, thunder, and heavy rain.",
+      "category": "listening"
     },
     {
       "id": "unit3_x26",
@@ -1215,7 +1290,8 @@ window.QUIZ_UNITS.unit3 = {
         "They stop listening to forecasts"
       ],
       "answer": 1,
-      "explanation": "Lesson 3 notes that coastal families and shop owners take precautions alongside state defenses."
+      "explanation": "Lesson 3 notes that coastal families and shop owners take precautions alongside state defenses.",
+      "category": "listening"
     },
     {
       "id": "unit3_x27",
@@ -1231,7 +1307,8 @@ window.QUIZ_UNITS.unit3 = {
         "To stop tourists from reading forecasts"
       ],
       "answer": 0,
-      "explanation": "Awareness campaigns empower citizens to prepare for coastal risks and adopt sustainable habits."
+      "explanation": "Awareness campaigns empower citizens to prepare for coastal risks and adopt sustainable habits.",
+      "category": "listening"
     },
     {
       "id": "unit3_x28",
@@ -1247,7 +1324,8 @@ window.QUIZ_UNITS.unit3 = {
         "chilly"
       ],
       "answer": 3,
-      "explanation": "'Chilly' (Lesson 2 weather vocabulary) means noticeably cool or slightly cold."
+      "explanation": "'Chilly' (Lesson 2 weather vocabulary) means noticeably cool or slightly cold.",
+      "category": "listening"
     },
     {
       "id": "unit3_x29",
@@ -1261,7 +1339,8 @@ window.QUIZ_UNITS.unit3 = {
         "False"
       ],
       "answer": 0,
-      "explanation": "True! Meteorologist Tamer Mansor confirmed accurate forecasting generally covers 5 to 7 days ahead."
+      "explanation": "True! Meteorologist Tamer Mansor confirmed accurate forecasting generally covers 5 to 7 days ahead.",
+      "category": "listening"
     },
     {
       "id": "unit3_x30",
@@ -1275,7 +1354,8 @@ window.QUIZ_UNITS.unit3 = {
         "False"
       ],
       "answer": 1,
-      "explanation": "False! A weather presenter delivers the forecast on air, while a meteorologist collects and analyzes the data."
+      "explanation": "False! A weather presenter delivers the forecast on air, while a meteorologist collects and analyzes the data.",
+      "category": "listening"
     },
     {
       "id": "unit3_x31",
@@ -1291,7 +1371,8 @@ window.QUIZ_UNITS.unit3 = {
         "mightn't"
       ],
       "answer": 2,
-      "explanation": "Present continuous deduction ('must be sleeping') expresses near certainty about an action happening now."
+      "explanation": "Present continuous deduction ('must be sleeping') expresses near certainty about an action happening now.",
+      "category": "grammar"
     },
     {
       "id": "unit3_x32",
@@ -1307,7 +1388,8 @@ window.QUIZ_UNITS.unit3 = {
         "can't"
       ],
       "answer": 3,
-      "explanation": "Use 'can't be' when a known fact proves a present identity or claim is impossible."
+      "explanation": "Use 'can't be' when a known fact proves a present identity or claim is impossible.",
+      "category": "grammar"
     },
     {
       "id": "unit3_x33",
@@ -1323,7 +1405,8 @@ window.QUIZ_UNITS.unit3 = {
         "can't have been"
       ],
       "answer": 2,
-      "explanation": "'Must have been' expresses strong logical deduction about a past state or weather event."
+      "explanation": "'Must have been' expresses strong logical deduction about a past state or weather event.",
+      "category": "grammar"
     },
     {
       "id": "unit3_x34",
@@ -1339,7 +1422,8 @@ window.QUIZ_UNITS.unit3 = {
         "mustn't have been"
       ],
       "answer": 2,
-      "explanation": "'Might have + p.p.' expresses uncertain past possibility when you are guessing."
+      "explanation": "'Might have + p.p.' expresses uncertain past possibility when you are guessing.",
+      "category": "grammar"
     },
     {
       "id": "unit3_x35",
@@ -1355,7 +1439,8 @@ window.QUIZ_UNITS.unit3 = {
         "should buy"
       ],
       "answer": 2,
-      "explanation": "'Needn't have + p.p.' means an action was done in the past even though it turned out to be unnecessary."
+      "explanation": "'Needn't have + p.p.' means an action was done in the past even though it turned out to be unnecessary.",
+      "category": "grammar"
     },
     {
       "id": "unit3_x36",
@@ -1371,7 +1456,8 @@ window.QUIZ_UNITS.unit3 = {
         "should have turned"
       ],
       "answer": 3,
-      "explanation": "'Should have + p.p.' expresses mild blame when someone failed to do the right thing."
+      "explanation": "'Should have + p.p.' expresses mild blame when someone failed to do the right thing.",
+      "category": "grammar"
     },
     {
       "id": "unit3_x37",
@@ -1387,7 +1473,8 @@ window.QUIZ_UNITS.unit3 = {
         "can't have been"
       ],
       "answer": 0,
-      "explanation": "Scoring 100% after thorough study leads to the logical past deduction 'must have been'."
+      "explanation": "Scoring 100% after thorough study leads to the logical past deduction 'must have been'.",
+      "category": "grammar"
     },
     {
       "id": "unit3_x38",
@@ -1403,7 +1490,8 @@ window.QUIZ_UNITS.unit3 = {
         "should work"
       ],
       "answer": 1,
-      "explanation": "'Must have been + V-ing' deduces a continuous recent past activity from visible evidence."
+      "explanation": "'Must have been + V-ing' deduces a continuous recent past activity from visible evidence.",
+      "category": "grammar"
     },
     {
       "id": "unit3_x39",
@@ -1419,7 +1507,8 @@ window.QUIZ_UNITS.unit3 = {
         "shouldn't have + p.p."
       ],
       "answer": 0,
-      "explanation": "Unit 3's deduction scale: must (95–100%), may/could (~50%), might (~30%), can't (impossible)."
+      "explanation": "Unit 3's deduction scale: must (95–100%), may/could (~50%), might (~30%), can't (impossible).",
+      "category": "grammar"
     },
     {
       "id": "unit3_x40",
@@ -1435,7 +1524,8 @@ window.QUIZ_UNITS.unit3 = {
         "should have practiced"
       ],
       "answer": 3,
-      "explanation": "'Should have practiced' expresses past regret or criticism for not preparing enough."
+      "explanation": "'Should have practiced' expresses past regret or criticism for not preparing enough.",
+      "category": "grammar"
     },
     {
       "id": "unit3_x41",
@@ -1451,7 +1541,8 @@ window.QUIZ_UNITS.unit3 = {
         "must have been"
       ],
       "answer": 0,
-      "explanation": "'Can't have been' expresses strong logical certainty that something in the past was NOT true."
+      "explanation": "'Can't have been' expresses strong logical certainty that something in the past was NOT true.",
+      "category": "grammar"
     },
     {
       "id": "unit3_x42",
@@ -1467,7 +1558,8 @@ window.QUIZ_UNITS.unit3 = {
         "can't have gone"
       ],
       "answer": 1,
-      "explanation": "'Could have gone' (official Unit 3 p.34 MCQ) describes a past option that was possible but not chosen."
+      "explanation": "'Could have gone' (official Unit 3 p.34 MCQ) describes a past option that was possible but not chosen.",
+      "category": "grammar"
     },
     {
       "id": "unit3_x43",
@@ -1483,7 +1575,8 @@ window.QUIZ_UNITS.unit3 = {
         "To avoid giving any statistics"
       ],
       "answer": 0,
-      "explanation": "Inclusive pronouns make readers feel personally involved in solving climate challenges."
+      "explanation": "Inclusive pronouns make readers feel personally involved in solving climate challenges.",
+      "category": "writing"
     },
     {
       "id": "unit3_x44",
@@ -1499,7 +1592,8 @@ window.QUIZ_UNITS.unit3 = {
         "According to climate records, global sea levels rose 82 mm above the 1983 average by 2016."
       ],
       "answer": 3,
-      "explanation": "Citing verifiable statistics and official data makes a persuasive essay authoritative."
+      "explanation": "Citing verifiable statistics and official data makes a persuasive essay authoritative.",
+      "category": "writing"
     },
     {
       "id": "unit3_x45",
@@ -1515,7 +1609,8 @@ window.QUIZ_UNITS.unit3 = {
         "Past Deduction"
       ],
       "answer": 0,
-      "explanation": "Three punchy imperative verbs deliver a memorable, motivating Call to Action."
+      "explanation": "Three punchy imperative verbs deliver a memorable, motivating Call to Action.",
+      "category": "writing"
     },
     {
       "id": "unit3_x46",
@@ -1531,7 +1626,8 @@ window.QUIZ_UNITS.unit3 = {
         "Alexandria has streets and buildings."
       ],
       "answer": 1,
-      "explanation": "Vivid human imagery awakens empathy and urgency in the reader."
+      "explanation": "Vivid human imagery awakens empathy and urgency in the reader.",
+      "category": "writing"
     },
     {
       "id": "unit3_x47",
@@ -1547,7 +1643,8 @@ window.QUIZ_UNITS.unit3 = {
         "may"
       ],
       "answer": 2,
-      "explanation": "'Must' conveys firm necessity and urgency ('We must invest in renewable energy today')."
+      "explanation": "'Must' conveys firm necessity and urgency ('We must invest in renewable energy today').",
+      "category": "writing"
     },
     {
       "id": "unit3_x48",
@@ -1563,7 +1660,8 @@ window.QUIZ_UNITS.unit3 = {
         "In the body paragraphs supporting your main reasons"
       ],
       "answer": 3,
-      "explanation": "Each body paragraph presents a clear reason backed up with facts, examples, or data."
+      "explanation": "Each body paragraph presents a clear reason backed up with facts, examples, or data.",
+      "category": "writing"
     },
     {
       "id": "unit3_x49",
@@ -1577,7 +1675,8 @@ window.QUIZ_UNITS.unit3 = {
         "False"
       ],
       "answer": 0,
-      "explanation": "True! Rhetorical questions engage the audience actively without expecting a spoken reply."
+      "explanation": "True! Rhetorical questions engage the audience actively without expecting a spoken reply.",
+      "category": "writing"
     },
     {
       "id": "unit3_x50",
@@ -1591,7 +1690,860 @@ window.QUIZ_UNITS.unit3 = {
         "False"
       ],
       "answer": 1,
-      "explanation": "False! Characteristic #1 of persuasive writing (Unit 3 p.49) is a Clear Opinion / Point of View."
+      "explanation": "False! Characteristic #1 of persuasive writing (Unit 3 p.49) is a Clear Opinion / Point of View.",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y01",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Careful steps taken ahead of time to stay safe during coastal storms are called __________.",
+      "options": [
+        "precautions",
+        "emissions",
+        "heatwaves",
+        "droughts"
+      ],
+      "answer": 0,
+      "explanation": "'Precautions' (Unit 3 p.31 listening) are preventative measures taken in advance to avoid danger.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit3_y02",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Huge slow-moving rivers of ice on mountains and near the poles are called __________.",
+      "options": [
+        "burdens",
+        "glaciers",
+        "megacities",
+        "forecasts"
+      ],
+      "answer": 1,
+      "explanation": "'Glaciers' (Unit 3 p.31) melt as global temperatures rise, raising sea levels.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit3_y03",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "A __________ is a scientific statement predicting future weather conditions.",
+      "options": [
+        "burden",
+        "crisis",
+        "forecast",
+        "drought"
+      ],
+      "answer": 2,
+      "explanation": "A weather 'forecast' predicts temperatures, wind, and rain days ahead.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit3_y04",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "When a country puts funding into solar parks to fight pollution, it __________ in renewable energy.",
+      "options": [
+        "floods",
+        "melts",
+        "ignores",
+        "invests"
+      ],
+      "answer": 3,
+      "explanation": "'Invest in' (Unit 3 p.31) means to commit money or resources to gain future benefits.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit3_y05",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "What is the closest synonym of 'low-lying areas' near the Mediterranean coast?",
+      "options": [
+        "dry desert plateaus",
+        "tall snowy mountain peaks",
+        "flat land close to or below sea level",
+        "deep underground caves"
+      ],
+      "answer": 2,
+      "explanation": "'Low-lying areas' sit near sea level and are the very first zones flooded when seas rise.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit3_y06",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Preparing 'in advance' before winter storms hit means preparing __________.",
+      "options": [
+        "without checking forecasts",
+        "beforehand / ahead of time",
+        "after the flood finishes",
+        "too late to help"
+      ],
+      "answer": 1,
+      "explanation": "'In advance' (Unit 3 p.31) means early, beforehand, prior to an event.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit3_y07",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Why does Lesson 1 describe climate change as BOTH an environmental crisis AND a justice issue?",
+      "options": [
+        "Because storms only happen in industrial capitals",
+        "Because youth groups refuse to recycle",
+        "Because nations that emit the least carbon often suffer the harshest climate disasters",
+        "Because every country produces the exact same amount of emissions"
+      ],
+      "answer": 2,
+      "explanation": "The gap between who causes emissions and who bears the brunt makes climate change a moral justice issue.",
+      "category": "reading"
+    },
+    {
+      "id": "unit3_y08",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "In Lesson 1's official comprehension quiz, what are young people around the world demanding?",
+      "options": [
+        "A return to coal-powered trains",
+        "More international holiday flights",
+        "Higher taxes on developing nations",
+        "Immediate and ambitious climate action"
+      ],
+      "answer": 3,
+      "explanation": "Official Unit 3 p.10 MCQ #1: young people demand 'immediate and ambitious climate action'.",
+      "category": "reading"
+    },
+    {
+      "id": "unit3_y09",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Which practical local solutions prove youth climate activism creates 'tangible' results?",
+      "options": [
+        "Complaining online without taking local action",
+        "Waiting passively for fifty years",
+        "Community solar projects, waste reduction drives, and neighborhood recycling",
+        "Building more coal power stations"
+      ],
+      "answer": 2,
+      "explanation": "Initiatives like Youth Climate Lab deliver visible, measurable improvements in their communities.",
+      "category": "reading"
+    },
+    {
+      "id": "unit3_y10",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "How does a compound noun like 'energy efficiency' work grammatically (Lesson 1 tip)?",
+      "options": [
+        "It always requires a past participle",
+        "Two nouns are placed together where the first noun describes or specifies the second",
+        "Two verbs are combined with an exclamation mark",
+        "An adverb replaces the main subject"
+      ],
+      "answer": 1,
+      "explanation": "In compound nouns ('energy efficiency', 'carbon footprint'), the first noun modifies the second.",
+      "category": "reading"
+    },
+    {
+      "id": "unit3_y11",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "What TWO connected physical mechanisms drive global sea-level rise in Lesson 4?",
+      "options": [
+        "Fishing nets AND coral tourism",
+        "Earthquakes AND desert sandstorms",
+        "Accelerated melting of glaciers/ice sheets AND thermal expansion of warming seawater",
+        "Ocean winds AND boat traffic"
+      ],
+      "answer": 2,
+      "explanation": "Lesson 4 explains that melting land ice plus thermal expansion of heated seawater raise global seas.",
+      "category": "reading"
+    },
+    {
+      "id": "unit3_y12",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Why do global climate agreements focus on BOTH mitigation and adaptation (Lesson 4)?",
+      "options": [
+        "Adaptation increases carbon emissions on purpose",
+        "Only one of them is ever needed",
+        "Mitigation means moving every city into the desert",
+        "Mitigation cuts future emissions while adaptation protects cities from changes already underway"
+      ],
+      "answer": 3,
+      "explanation": "Cutting greenhouse gases (mitigation) plus coastal defenses (adaptation) form a complete climate strategy.",
+      "category": "reading"
+    },
+    {
+      "id": "unit3_y13",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Why does Lesson 4 warn that 275 million coastal residents face major future risks?",
+      "options": [
+        "All 275 million people live on mountain tops",
+        "Coastal regions receive zero sunlight",
+        "Projected sea-level rise of 0.2 to 2 meters by 2100 threatens low-lying homes and cities",
+        "Sea levels are dropping below 1983 averages"
+      ],
+      "answer": 2,
+      "explanation": "Even a modest rise in ocean levels increases flooding across densely populated coastal zones.",
+      "category": "reading"
+    },
+    {
+      "id": "unit3_y14",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "How does 'energy efficiency' help fight climate change?",
+      "options": [
+        "Leaving lights on longer makes power plants cleaner",
+        "Using less electricity to perform the same tasks directly lowers greenhouse gas emissions",
+        "It stops solar panels from working",
+        "It doubles fuel consumption in cars"
+      ],
+      "answer": 1,
+      "explanation": "Higher energy efficiency cuts wasted power and shrinks our collective carbon footprint.",
+      "category": "reading"
+    },
+    {
+      "id": "unit3_y15",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "tf",
+      "prompt": "True or False: In Lesson 1, marginalized communities are often the most vulnerable to droughts and food shortages.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True! Communities with fewer financial resources struggle most to recover from climate shocks.",
+      "category": "reading"
+    },
+    {
+      "id": "unit3_y16",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "tf",
+      "prompt": "True or False: In 2016, global sea levels were lower than the 1983 average.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False! Lesson 4 reports global sea levels in 2016 were 82 mm HIGHER than the 1983 average.",
+      "category": "reading"
+    },
+    {
+      "id": "unit3_y17",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l2",
+      "type": "mcq",
+      "prompt": "In Lesson 2's radio interview, what recent weather event prompted the host to invite Tamer Mansor?",
+      "options": [
+        "Three weeks of freezing winter fog",
+        "A massive snowstorm in Cairo",
+        "The recent scorching heat across Egypt",
+        "A mild cool spring breeze"
+      ],
+      "answer": 2,
+      "explanation": "The host opened: 'With the recent scorching heat across Egypt, one topic everyone's talking about is the weather.'",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y18",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l2",
+      "type": "mcq",
+      "prompt": "Where did the interview questions for Tamer Mansor come from in Lesson 2?",
+      "options": [
+        "They were copied from a history museum",
+        "Radio listeners / the audience had shared their questions earlier",
+        "A computer generated random trivia",
+        "Tamer wrote all the questions himself"
+      ],
+      "answer": 1,
+      "explanation": "The host said: 'Earlier, we asked you to share your questions and now Tamer's here to answer a few.'",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y19",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l2",
+      "type": "mcq",
+      "prompt": "According to Tamer Mansor, how many TV/radio weather presenters are actually trained meteorologists?",
+      "options": [
+        "Some are trained meteorologists, but not many",
+        "None at all anywhere in the world",
+        "Only presenters who work at night",
+        "Every single presenter is a meteorologist"
+      ],
+      "answer": 0,
+      "explanation": "Verbatim line: 'Some presenters are trained meteorologists, but not many.'",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y20",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l2",
+      "type": "mcq",
+      "prompt": "What important qualification did Tamer add after saying weather can be forecast 5 to 7 days ahead?",
+      "options": [
+        "All storms are 100% predictable a month ahead",
+        "Forecasts only work on rainy Tuesdays",
+        "Heatwaves can never be forecast",
+        "Some weather types are easier to predict than others"
+      ],
+      "answer": 3,
+      "explanation": "Verbatim line: 'Usually 5 to 7 days. But some weather types are easier to predict than others.'",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y21",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l2",
+      "type": "mcq",
+      "prompt": "Over what time period did the host ask Tamer if he had noticed changes in Egypt's weather?",
+      "options": [
+        "Over the last decade (10 years)",
+        "Over the last 500 years",
+        "Over the last two hours",
+        "Since yesterday afternoon"
+      ],
+      "answer": 0,
+      "explanation": "The host asked: 'Have you noticed any changes in Egypt's weather over the last decade?'",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y22",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l2",
+      "type": "mcq",
+      "prompt": "What hopeful wish did the radio host express while thanking Tamer at the end of the interview?",
+      "options": [
+        "Even hotter heatwaves next month",
+        "Hopefully cooler weather soon",
+        "Fewer weather forecasts on radio",
+        "Snowfall every summer"
+      ],
+      "answer": 1,
+      "explanation": "Verbatim sign-off: 'Thanks, Tamer. Fascinating insights and hopefully cooler weather soon.'",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y23",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l3",
+      "type": "mcq",
+      "prompt": "In Lesson 3 ('Climate Change and Coastal Cities'), what can even a SMALL rise in sea level cause?",
+      "options": [
+        "Serious flooding in low-lying areas that can stop business for days",
+        "Cleaner streets after every rainstorm",
+        "Lower electricity costs in Alexandria",
+        "Faster fishing boats along the coast"
+      ],
+      "answer": 0,
+      "explanation": "Verbatim line: 'even a small rise in sea level can cause serious flooding in low-lying areas that can stop business for days.'",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y24",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l3",
+      "type": "mcq",
+      "prompt": "Which three essential community buildings does Lesson 3 say are threatened by coastal floods?",
+      "options": [
+        "Airports, deserts, and pyramids",
+        "Only empty warehouses",
+        "Cinemas, zoos, and stadiums",
+        "Homes, schools, and hospitals"
+      ],
+      "answer": 3,
+      "explanation": "Verbatim line: 'This must be one of the greatest threats to homes, schools, and hospitals.'",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y25",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l3",
+      "type": "mcq",
+      "prompt": "In Lesson 3's listening about Alexandria, what did local fishermen observe about the sea?",
+      "options": [
+        "The sea is changing and stronger waves must have been caused by global warming",
+        "Storms never reach Alexandria streets",
+        "The waves have grown calmer every winter",
+        "The sea has moved two kilometers away"
+      ],
+      "answer": 0,
+      "explanation": "Fishermen explained the sea is changing and stronger storms/waves can't have appeared for no reason.",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y26",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l3",
+      "type": "mcq",
+      "prompt": "Despite worrying about stronger waves, what attitude do Alexandria's residents maintain (Lesson 3)?",
+      "options": [
+        "They completely give up and take zero precautions",
+        "They remain hopeful and try to prepare in advance",
+        "They deny the sea is changing",
+        "They ignore all storm awareness campaigns"
+      ],
+      "answer": 1,
+      "explanation": "Verbatim line: 'Still, people remain hopeful and try to prepare in advance.'",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y27",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l3",
+      "type": "mcq",
+      "prompt": "What did officials admit about Alexandria's sea walls and awareness measures in Lesson 3?",
+      "options": [
+        "Without these measures, the losses might have been far greater",
+        "Awareness campaigns were unnecessary",
+        "Alexandria no longer needs renewable energy",
+        "Sea walls had zero effect during storms"
+      ],
+      "answer": 0,
+      "explanation": "Verbatim line: 'Officials admit that without these measures, the losses might have been far greater.'",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y28",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l3",
+      "type": "mcq",
+      "prompt": "What closing regret and responsibility do experts highlight at the end of Lesson 3's listening?",
+      "options": [
+        "Citizens have no role in reducing pollution",
+        "Only fishermen can solve global warming",
+        "Climate change is completely finished now",
+        "We shouldn't have ignored climate change, and citizens should have taken more daily responsibility for reducing pollution"
+      ],
+      "answer": 3,
+      "explanation": "Verbatim ending: 'we shouldn't have ignored the problem... Citizens should have taken more responsibility for reducing pollution.'",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y29",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l3",
+      "type": "tf",
+      "prompt": "True or False (Lesson 3 Listening): Experts warn that coastal flood damage might be worse than many people think.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True! Experts warn damage might be worse than expected and floods could occur more often.",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y30",
+      "topic": "Listening & Climate",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u3_l2",
+      "type": "tf",
+      "prompt": "True or False (Lesson 2 Listening): Tamer Mansor said Egypt's climate certainly seems to be getting cooler.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False! Tamer explicitly said: 'it certainly seems to be getting hotter' and expects more extreme heatwaves.",
+      "category": "listening"
+    },
+    {
+      "id": "unit3_y31",
+      "topic": "Modal Verbs",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Fishermen say the stronger coastal waves __________ caused by global warming.",
+      "options": [
+        "must have been",
+        "shouldn't have been",
+        "mightn't be",
+        "can't be"
+      ],
+      "answer": 0,
+      "explanation": "Passive past deduction from Unit 3 p.31: 'must have been + past participle'.",
+      "category": "grammar"
+    },
+    {
+      "id": "unit3_y32",
+      "topic": "Modal Verbs",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Storms __________ become this violent for no reason — rising ocean heat is clearly behind them.",
+      "options": [
+        "must have",
+        "should have",
+        "could have",
+        "can't have"
+      ],
+      "answer": 3,
+      "explanation": "Directly from Lesson 3 listening: 'storms can't have become stronger for no reason.'",
+      "category": "grammar"
+    },
+    {
+      "id": "unit3_y33",
+      "topic": "Modal Verbs",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Without the new sea walls in Alexandria, storm losses __________ far greater.",
+      "options": [
+        "might have been",
+        "mustn't be",
+        "can't have been",
+        "shouldn't be"
+      ],
+      "answer": 0,
+      "explanation": "Directly from Lesson 3 listening: 'without these measures, the losses might have been far greater.'",
+      "category": "grammar"
+    },
+    {
+      "id": "unit3_y34",
+      "topic": "Modal Verbs",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Nations __________ ignored early climate warnings decades ago.",
+      "options": [
+        "must have",
+        "might have",
+        "shouldn't have",
+        "can't have"
+      ],
+      "answer": 2,
+      "explanation": "'Shouldn't have + p.p.' expresses past blame/regret for ignoring warnings.",
+      "category": "grammar"
+    },
+    {
+      "id": "unit3_y35",
+      "topic": "Modal Verbs",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Look at the dark storm clouds gathering fast over the harbor! It __________ rain heavily soon.",
+      "options": [
+        "may",
+        "should have",
+        "mustn't",
+        "can't have"
+      ],
+      "answer": 0,
+      "explanation": "'May + infinitive' expresses real possibility about an upcoming event.",
+      "category": "grammar"
+    },
+    {
+      "id": "unit3_y36",
+      "topic": "Modal Verbs",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Citizens __________ taken more responsibility for cutting plastic waste years ago.",
+      "options": [
+        "can't have",
+        "mustn't have",
+        "mightn't",
+        "should have"
+      ],
+      "answer": 3,
+      "explanation": "'Should have + p.p.' criticizes failing to take positive action in the past.",
+      "category": "grammar"
+    },
+    {
+      "id": "unit3_y37",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "How many core characteristics of Persuasive Writing are taught in Unit 3 Lesson 5?",
+      "options": [
+        "5 key characteristics",
+        "Only 1 characteristic",
+        "12 unrelated rules",
+        "Zero rules"
+      ],
+      "answer": 0,
+      "explanation": "Unit 3 p.49 teaches 5 pillars: Clear Opinion, Strong Reasons & Evidence, Emotional Appeal, Persuasive Language, Call to Action.",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y38",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which opening sentence states the clearest opinion for a persuasive climate essay?",
+      "options": [
+        "Climate is a topic people sometimes talk about.",
+        "I am not sure whether pollution is good or bad.",
+        "Governments and citizens must act immediately to switch to clean energy before coastal cities drown.",
+        "Yesterday it was warm outside my window."
+      ],
+      "answer": 2,
+      "explanation": "Strong persuasive introductions declare a bold, unambiguous position right away.",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y39",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which emphatic adverb strengthens persuasive language cleanly?",
+      "options": [
+        "obviously / urgently / undoubtedly",
+        "nevertheless / yesterday / inside",
+        "sleepily / slowly / quietly",
+        "barely / seldom / maybe"
+      ],
+      "answer": 0,
+      "explanation": "Confident adverbs like 'obviously' and 'urgently' project conviction and urgency.",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y40",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Why is combining logic (facts/stats) with emotion stronger than using emotion alone?",
+      "options": [
+        "Facts are boring and should be deleted",
+        "Emotion replaces all grammar rules",
+        "Logic makes essays too short",
+        "Emotion inspires people to care, while verified facts prove your argument is trustworthy"
+      ],
+      "answer": 3,
+      "explanation": "Great persuasion appeals to both the head (evidence) and the heart (empathy/hope).",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y41",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which pair of feelings can Emotional Appeal tap into positively to inspire youth climate action?",
+      "options": [
+        "Hope and pride in protecting our shared future",
+        "Boredom and indifference",
+        "Confusion and silence",
+        "Laziness and delay"
+      ],
+      "answer": 0,
+      "explanation": "Lesson 5 notes emotional appeal can use concern/fear of harm OR positive hope and pride.",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y42",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which sentence is a powerful Rhetorical Question about coastal protection?",
+      "options": [
+        "How many millimeters are in one meter?",
+        "What time does the radio show start?",
+        "Can we truly afford to wait until rising waves reach our schools and hospitals?",
+        "Is Alexandria on the Mediterranean Sea?"
+      ],
+      "answer": 2,
+      "explanation": "Its answer ('No, of course not!') is obvious, forcing the reader to agree emotionally.",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y43",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which closing Call to Action is most concrete and motivating for students?",
+      "options": [
+        "Start today: switch off unused lights, cut single-use plastic, and join your school's green club!",
+        "Weather forecasts are interesting to watch.",
+        "That concludes my homework assignment.",
+        "Maybe think about nature someday if you aren't busy."
+      ],
+      "answer": 0,
+      "explanation": "Specific, doable steps empower readers to turn agreement into immediate real-world action.",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y44",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which linking phrase introduces a serious consequence in a persuasive paragraph?",
+      "options": [
+        "For instance, ...",
+        "In addition, ...",
+        "Once upon a time, ...",
+        "As a result, ..."
+      ],
+      "answer": 3,
+      "explanation": "Cause-and-effect linkers ('As a result,...', 'Consequently,...') highlight real climate stakes.",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y45",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "When debating climate justice in class (Unit 3 outcome), what makes a speaker most persuasive?",
+      "options": [
+        "Speaking clearly with respectful tone, solid data, and concrete examples",
+        "Interrupting classmates and raising your voice",
+        "Reading random unrelated words fast",
+        "Refusing to give any reasons for your opinion"
+      ],
+      "answer": 0,
+      "explanation": "Respectful delivery paired with accurate evidence wins audiences in both speeches and essays.",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y46",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which modal verb gives friendly yet firm persuasive advice in a student campaign poster?",
+      "options": [
+        "wouldn't",
+        "should",
+        "mightn't",
+        "couldn't"
+      ],
+      "answer": 1,
+      "explanation": "'Should' ('We should plant more shade trees') encourages positive action clearly.",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y47",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Why is repeating a memorable key slogan once in the introduction and conclusion effective?",
+      "options": [
+        "It reinforces your core message so readers remember it long after reading",
+        "It makes the essay confusing",
+        "It hides your opinion",
+        "It fills space so you don't need evidence"
+      ],
+      "answer": 0,
+      "explanation": "Strategic echoing ('Protect nature today to protect our future') leaves a lasting impression.",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y48",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which title is MOST persuasive for an environmental campaign article?",
+      "options": [
+        "Some Water Facts",
+        "Notes From Class",
+        "Essay Number Three",
+        "Our Coastline Cannot Wait: Why Clean Energy Is Egypt's Brightest Shield"
+      ],
+      "answer": 3,
+      "explanation": "A vivid, urgent title immediately frames the stakes and draws readers in.",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y49",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "tf",
+      "prompt": "True or False: Citing real statistics like '275 million people live in coastal zones' makes persuasive writing far more credible.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True! Concrete statistics ground persuasive claims in indisputable reality.",
+      "category": "writing"
+    },
+    {
+      "id": "unit3_y50",
+      "topic": "Persuasive Writing",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "tf",
+      "prompt": "True or False: A Call to Action should tell the reader clearly what step to take after reading.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 0,
+      "explanation": "True! Turning awareness into action is the signature finish of persuasive writing.",
+      "category": "writing"
     }
   ]
 };
