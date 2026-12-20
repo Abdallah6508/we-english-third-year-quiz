@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WE English — Third Year All-Units Interactive Quiz</title>
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
   <div class="glow-bg" aria-hidden="true">
@@ -31,7 +31,7 @@
       <div class="supervisor-banner">
         Supervised by <strong>Mr. Ahmed Mohamed Abdel Aal</strong>
       </div>
-      <span class="unit-tag">Advanced English — Third Year • Units 1 to 6 • 900 Questions</span>
+      <span class="unit-tag">Advanced English — Third Year • Units 1 to 6 • 870 Questions</span>
       <h1>Choose Your Unit</h1>
 
       <!-- 6 UNIT CARDS (RENDERED BY app.js) -->
@@ -39,7 +39,7 @@
 
       <!-- ALL 6 UNITS MEGA MIX BUTTON (OPENS ALL-UNITS TOPIC PICKER) -->
       <button id="allMixBtn" class="btn btn-primary mix-btn">
-        🌟 All 6 Units Mega Mix — Choose Section or 50-Q Full Mix (900 Bank)
+        🌟 All 6 Units Mega Mix — Choose Section or 50-Q Full Mix (870 Bank)
       </button>
     </div>
   </section>
@@ -56,7 +56,7 @@
         </div>
       </div>
 
-      <span id="selectedUnitTag" class="unit-tag">🩺 Unit 1: Inside The World Of Care • 150 Questions</span>
+      <span id="selectedUnitTag" class="unit-tag">🩺 Unit 1: Inside The World Of Care • 145 Questions</span>
       <h1 id="topicHeading">Choose Your Section</h1>
 
       <!-- 5 SECTION CARDS (VOCAB, GRAMMAR, READING, LISTENING, WRITING) -->
@@ -64,14 +64,14 @@
 
       <!-- ALL TOPICS MIXED BUTTON FOR THE CHOSEN UNIT (OR 50Q FULL MEGA MIX) -->
       <button id="unitMixedBtn" class="btn btn-primary mix-btn">
-        🌟 All Topics Mixed — 20 Fresh Random Questions (150 Bank)
+        🌟 All Topics Mixed — 20 Fresh Random Questions (145 Bank)
       </button>
     </div>
   </section>
 
-  <!-- SCREEN 3: CLEAN ONE-QUESTION-AT-A-TIME QUIZ -->
+  <!-- SCREEN 3: CLEAN ONE-QUESTION-AT-A-TIME QUIZ (WITH SPLIT-SCREEN READING PASSAGE) -->
   <section id="quizScreen" class="screen quiz-screen">
-    <div class="quiz-wrap">
+    <div id="quizWrap" class="quiz-wrap">
       <header class="quiz-header">
         <div class="nav-btns">
           <button id="backTopicsBtn" class="btn btn-icon btn-home" title="Choose Another Section">← Sections</button>
@@ -87,23 +87,45 @@
         </div>
       </header>
 
-      <div class="question-card">
-        <div class="topic-row">
-          <span id="unitPill" class="unit-pill">🩺 Unit 1</span>
-          <span id="topicBadge" class="topic-badge">💬 Vocabulary</span>
-          <button id="watchVideoBtn" class="btn btn-video" style="display: none;">🎬 Watch 3D Video</button>
-        </div>
-        <div id="questionText" class="question-text"></div>
-      </div>
+      <div class="quiz-stage">
+        <!-- LEFT PANE (SHOWN ONLY FOR READING QUESTIONS): FULL READING PASSAGE -->
+        <aside id="passagePane" class="passage-pane" aria-label="Reading Passage">
+          <div class="passage-header">
+            <div class="passage-meta">
+              <span id="passageLessonPill" class="passage-lesson-pill">📖 Lesson 1 Reading</span>
+              <span id="passageOrderPill" class="passage-order-pill" style="display: none;">Passage 1 of 2</span>
+            </div>
+            <div class="passage-tools">
+              <button id="passageFontDown" type="button" class="btn btn-icon passage-tool-btn" title="Smaller Text">A−</button>
+              <button id="passageFontUp" type="button" class="btn btn-icon passage-tool-btn" title="Larger Text">A+</button>
+              <button id="passageCollapseBtn" type="button" class="btn btn-icon passage-tool-btn passage-collapse-btn" title="Hide / Show Passage">▲ Hide</button>
+            </div>
+          </div>
+          <h2 id="passageTitle" class="passage-title"></h2>
+          <div id="passageBody" class="passage-body"></div>
+        </aside>
 
-      <div id="answersGrid" class="answers-grid"></div>
+        <!-- RIGHT COLUMN (OR FULL WIDTH FOR NON-READING): QUESTION + ANSWERS + FEEDBACK -->
+        <div class="question-column">
+          <div class="question-card">
+            <div class="topic-row">
+              <span id="unitPill" class="unit-pill">🩺 Unit 1</span>
+              <span id="topicBadge" class="topic-badge">💬 Vocabulary</span>
+              <button id="watchVideoBtn" class="btn btn-video" style="display: none;">🎬 Watch 3D Video</button>
+            </div>
+            <div id="questionText" class="question-text"></div>
+          </div>
 
-      <div id="feedbackBar" class="feedback-bar">
-        <div class="feedback-copy">
-          <h3 id="feedbackTitle"></h3>
-          <p id="feedbackText"></p>
+          <div id="answersGrid" class="answers-grid"></div>
+
+          <div id="feedbackBar" class="feedback-bar">
+            <div class="feedback-copy">
+              <h3 id="feedbackTitle"></h3>
+              <p id="feedbackText"></p>
+            </div>
+            <button id="nextBtn" class="btn btn-primary">Next Question →</button>
+          </div>
         </div>
-        <button id="nextBtn" class="btn btn-primary">Next Question →</button>
       </div>
     </div>
   </section>
@@ -139,13 +161,13 @@
     </div>
   </div>
 
-  <!-- ALL 6 UNITS QUESTION BANKS (900 UNIQUE QUESTIONS — 30 PER SECTION × 5 SECTIONS × 6 UNITS) -->
-  <script src="data/unit1.js?v=5"></script>
-  <script src="data/unit2.js?v=5"></script>
-  <script src="data/unit3.js?v=5"></script>
-  <script src="data/unit4.js?v=5"></script>
-  <script src="data/unit5.js?v=5"></script>
-  <script src="data/unit6.js?v=5"></script>
-  <script src="app.js?v=5"></script>
+  <!-- ALL 6 UNITS QUESTION BANKS (870 UNIQUE QUESTIONS + 11 READING PASSAGES) -->
+  <script src="data/unit1.js?v=6"></script>
+  <script src="data/unit2.js?v=6"></script>
+  <script src="data/unit3.js?v=6"></script>
+  <script src="data/unit4.js?v=6"></script>
+  <script src="data/unit5.js?v=6"></script>
+  <script src="data/unit6.js?v=6"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>

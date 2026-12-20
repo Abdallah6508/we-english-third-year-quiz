@@ -1,5 +1,6 @@
-/* Unit 2: The Power of Machines — 150 Unique Verified Questions (30 per Section × 5 Sections) */
 window.QUIZ_UNITS = window.QUIZ_UNITS || {};
+window.UNIT_PASSAGES = window.UNIT_PASSAGES || {};
+
 window.QUIZ_UNITS.unit2 = {
   "key": "unit2",
   "number": 2,
@@ -7,13 +8,33 @@ window.QUIZ_UNITS.unit2 = {
   "title": "The Power of Machines",
   "emoji": "⚙️",
   "accent": "#8b5cf6",
-  "topics": [
-    "💬 Vocabulary & Idioms",
-    "📖 Reading",
-    "🎧 Listening & Tech Support",
-    "⚙️ Reported Speech",
-    "✍️ Writing Skills"
-  ],
+  "hasVideos": false,
+  "passages": {
+    "u2_l1": {
+      "id": "u2_l1",
+      "lesson": "Lesson 1 Reading",
+      "title": "Machines in Egypt: Past and Present",
+      "paragraphs": [
+        "Egypt, a nation celebrated for its ancient **wonders**, shares a remarkable and long-standing relationship with machines. From the simple wooden tools of the earliest **dynasties** to today's highly **sophisticated** digital systems, mechanical ingenuity has continuously helped shape the country.",
+        "In ancient times, Egyptian builders relied brilliantly on basic machines such as **levers** and **ramps** to transport and lift massive stone blocks for their **monumental** pyramids and temples. Historians agree that those early **innovations** **laid the groundwork** for centuries of engineering **marvels**, earning Ancient Egyptians lasting praise as true **masters of mechanics** long before the modern era.",
+        "During the **Industrial Revolution**, Egypt began importing advanced industrial machinery from Europe. Inventions such as **cotton gins** and steam engines rapidly **revolutionized** local agriculture and transportation. However, the transition was not entirely **smooth**: as powered machinery spread, several traditional handmade **crafts** gradually faded away.",
+        "Today, Egypt continues to **adopt** cutting-edge technology across **computerized** factories, renewable energy plants, artificial intelligence, and robotics. Backed by government **initiatives** and **private-sector partnerships**, the nation is advancing smart **infrastructure** and charging **full steam ahead** into the digital age. While some worry automation may replace human labor, engineers remind us that \"**machines are tools, not replacements for human skills**.\"",
+        "Even while embracing the future, Egypt stays closely tied to its heritage: modern museums now rely on **3D scanning** to preserve fragile ancient **artifacts** digitally without touching or damaging them, proving how machines can bridge history and modern life."
+      ]
+    },
+    "u2_l4": {
+      "id": "u2_l4",
+      "lesson": "Lesson 4 Reading",
+      "title": "Our Machine-Driven World",
+      "paragraphs": [
+        "In modern life, machines guide our daily routines from the very first minute we wake up. An **alarm clock** rings beside the bed, an electric **kettle** boils water for morning tea, and a bus or metro carries us to school or work—all powered by engineering. It has become nearly impossible to picture a normal day without them.",
+        "Inside our homes, we rely heavily on **household appliances** such as washing machines, microwaves, and vacuum cleaners to save precious hours and lighten everyday **chores**. A recent study found that most people interact with **over five machines every single day**. Even our leisure time revolves around technology, as smartphones, laptops, and smart TVs keep us entertained and connected with loved ones.",
+        "At work, machines boost both speed and precision. Office staff depend on computers to draft emails, prepare reports, and attend online meetings, while industrial robots assemble cars, pack goods, and lift heavy loads. As one factory manager observed, \"Our production has **doubled** since we introduced **automated** systems.\"",
+        "Machines also play a growing role in protecting our health. Wearable **smartwatches** monitor our heart rate, daily steps, and sleep quality, while hospitals use advanced medical scanners to detect illnesses early and plan accurate treatments.",
+        "Yet growing reliance brings real concerns. Many fear that a major technological failure could bring modern life to a complete **standstill**, and teachers warn that some students already struggle to write accurately whenever **spellcheck** and grammar tools are switched off. While machines bring comfort and **efficiency**, we must remain **in charge** of our own choices and abilities—because **technology should serve us, not rule us**."
+      ]
+    }
+  },
   "questions": [
     {
       "id": "unit2_v01",
@@ -220,302 +241,650 @@ window.QUIZ_UNITS.unit2 = {
       "category": "vocabulary"
     },
     {
-      "id": "unit2_r01",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
+      "id": "unit2_x01",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "Which simple machines did Ancient Egyptians use to move massive stones for pyramids and temples?",
+      "prompt": "The invention of steam engines helped __________ agriculture and transportation across Egypt.",
       "options": [
-        "Cotton gins and turbines",
-        "Microwaves and cables",
-        "Steam engines and robots",
-        "Levers and ramps"
+        "overlook",
+        "unpack",
+        "weaken",
+        "revolutionize"
       ],
       "answer": 3,
-      "explanation": "Lesson 1 explains that Ancient Egyptians were 'masters of mechanics' who used levers and ramps.",
-      "category": "reading"
+      "explanation": "'Revolutionize' (official Unit 2 p.16 MCQ) means to completely transform how something is done.",
+      "category": "vocabulary"
     },
     {
-      "id": "unit2_r02",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
+      "id": "unit2_x02",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "What happened to some traditional Egyptian crafts during the Industrial Revolution?",
+      "prompt": "Although automation boosts output, experts agree machines will never fully __________ human labor.",
       "options": [
-        "Some traditional crafts disappeared as machinery spread",
-        "Manual crafts replaced steam engines",
-        "Egypt stopped using any imported machines",
-        "All factories closed down permanently"
+        "replace",
+        "enhance",
+        "track",
+        "adopt"
       ],
       "answer": 0,
-      "explanation": "While cotton gins and steam engines revolutionized agriculture and transport, some traditional crafts disappeared.",
-      "category": "reading"
+      "explanation": "Unit 2 p.16 emphasizes that machines assist people but never fully replace human skill and creativity.",
+      "category": "vocabulary"
     },
     {
-      "id": "unit2_r03",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
+      "id": "unit2_x03",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "How do Egyptian museums use modern technology today according to Lesson 1?",
+      "prompt": "Strong international __________ between engineering firms helped Egypt build modern solar parks.",
       "options": [
-        "They replace all tour guides with steam engines",
-        "They ban visitors from using digital cameras",
-        "They use 3D scanning to preserve ancient artifacts",
-        "They build new pyramids using cotton gins"
+        "standstill",
+        "partnership",
+        "rivalry",
+        "passivity"
       ],
-      "answer": 2,
-      "explanation": "Lesson 1 notes that museums use 3D scanning technology to digitally preserve ancient artifacts.",
-      "category": "reading"
+      "answer": 1,
+      "explanation": "'Partnership' means cooperation or alliance between groups (its antonym is 'rivalry').",
+      "category": "vocabulary"
     },
     {
-      "id": "unit2_r04",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
+      "id": "unit2_x04",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "What key message does Lesson 1 give about the relationship between machines and humans?",
+      "prompt": "What is the closest synonym of the verb 'adopt' when talking about new technology?",
       "options": [
-        "Only ancient machines were truly reliable",
-        "Machines will soon make human skills useless",
-        "Machines are tools, not replacements for human skills",
-        "Humans should avoid computerized factories"
+        "embrace",
+        "delay",
+        "reject",
+        "ignore"
       ],
-      "answer": 2,
-      "explanation": "The reading concludes that machines are powerful tools, not replacements for human skills.",
-      "category": "reading"
+      "answer": 0,
+      "explanation": "'Adopt' and 'embrace' both mean to accept and start using a new idea or technology (antonym: reject).",
+      "category": "vocabulary"
     },
     {
-      "id": "unit2_r05",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
+      "id": "unit2_x05",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "According to the study in Lesson 4, how many machines do most people use every single day?",
+      "prompt": "A rigid bar resting on a pivot used to lift or move heavy loads is a __________.",
       "options": [
-        "Exactly two machines",
-        "None at all",
-        "Only one machine",
-        "Over five machines"
+        "driver",
+        "chore",
+        "cable",
+        "lever"
       ],
       "answer": 3,
-      "explanation": "A recent study mentioned in Lesson 4 shows most people use over five machines daily.",
-      "category": "reading"
+      "explanation": "A 'lever' is one of the classic simple machines used by Ancient Egyptians to lift giant blocks.",
+      "category": "vocabulary"
     },
     {
-      "id": "unit2_r06",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
+      "id": "unit2_x06",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "What did the factory manager say happened after they introduced automated systems?",
+      "prompt": "Doing a task well without wasting time, effort, or electricity is known as __________.",
       "options": [
-        "Their production doubled",
-        "Their efficiency dropped by half",
-        "They stopped packing products",
-        "Their machines came to a standstill"
+        "efficiency",
+        "urgency",
+        "passivity",
+        "wastefulness"
       ],
       "answer": 0,
-      "explanation": "The factory manager stated: 'Our production has doubled since we started using automated systems.'",
-      "category": "reading"
+      "explanation": "'Efficiency' means achieving maximum productivity with minimum wasted energy (antonym: inefficiency).",
+      "category": "vocabulary"
     },
     {
-      "id": "unit2_r07",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
+      "id": "unit2_x07",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "Washing machines, microwaves, and vacuum cleaners are examples of __________ that ease daily chores.",
+      "prompt": "Everyday tasks around the house like washing dishes and vacuuming are called __________.",
       "options": [
-        "steam engines",
+        "drivers",
+        "chores",
+        "artifacts",
+        "dynasties"
+      ],
+      "answer": 1,
+      "explanation": "'Chores' are routine household jobs made much faster by modern appliances.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit2_x08",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "A device that is currently disconnected from the internet or office network is __________.",
+      "options": [
+        "offline",
+        "automated",
+        "sophisticated",
+        "manual"
+      ],
+      "answer": 0,
+      "explanation": "'Offline' means not connected to a computer network or the internet.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit2_x09",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "The importance of a technical issue that requires fast action is called __________.",
+      "options": [
+        "indifference",
+        "rivalry",
+        "delay",
+        "urgency"
+      ],
+      "answer": 3,
+      "explanation": "'Urgency' means requiring swift, immediate attention (its antonyms are delay and indifference).",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit2_x10",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "What is the antonym of the adjective 'automated' in a factory setting?",
+      "options": [
+        "manual",
+        "robotic",
+        "digital",
+        "computerized"
+      ],
+      "answer": 0,
+      "explanation": "'Automated' means run automatically by machines; its direct antonym is 'manual' (done by hand).",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit2_x11",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Fitness bands and smartwatches __________ your steps and sleep patterns throughout the day.",
+      "options": [
+        "unpack",
+        "track",
+        "reject",
+        "overlook"
+      ],
+      "answer": 1,
+      "explanation": "'Track' means to monitor, follow, and record progress or measurements over time.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit2_x12",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Before calling tech support, always check that all power and USB __________ are firmly plugged in.",
+      "options": [
+        "cables",
+        "levers",
+        "chores",
+        "dynasties"
+      ],
+      "answer": 0,
+      "explanation": "'Cables' are insulated wires connecting electrical or digital devices.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit2_y01",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "To put separate parts together in a factory to build a finished machine is to __________.",
+      "options": [
+        "overlook",
+        "assemble",
+        "unpack",
+        "troubleshoot"
+      ],
+      "answer": 1,
+      "explanation": "'Assemble' (Unit 2 p.29 listening) means to fit parts together to form a complete product.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit2_y02",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Medical sensors help doctors __________ early signs of illness much faster.",
+      "options": [
+        "unpack",
+        "delay",
+        "detect",
+        "reject"
+      ],
+      "answer": 2,
+      "explanation": "'Detect' (Unit 2 p.29) means to discover, spot, or notice something hidden or early.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit2_y03",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Factory robots work at a precision and speed that no human hand can __________.",
+      "options": [
+        "weaken",
+        "ignore",
+        "delay",
+        "match"
+      ],
+      "answer": 3,
+      "explanation": "'Match' (Unit 2 p.29) means to equal or be comparable to something in quality or speed.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit2_y04",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Keeping computer software updated to the newest __________ helps prevent security bugs.",
+      "options": [
+        "dynasty",
+        "chore",
+        "version",
+        "lever"
+      ],
+      "answer": 2,
+      "explanation": "A 'version' (Unit 2 p.22) is a newer or slightly different release of a software program or device.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit2_y05",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "When a technical support agent asks you to 'right-click', you should __________.",
+      "options": [
+        "type your password in capital letters",
+        "press the right button on your computer mouse",
+        "unplug the power cable immediately",
+        "restart the printer five times"
+      ],
+      "answer": 1,
+      "explanation": "'Right-click' opens the context menu on an icon (such as selecting 'Use Printer Online').",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit2_y06",
+      "topic": "Vocabulary & Idioms",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "A sloping surface used alongside levers to lift massive pyramid stones upward is a __________.",
+      "options": [
+        "cable",
+        "appliance",
+        "ramp",
+        "driver"
+      ],
+      "answer": 2,
+      "explanation": "Ancient Egyptians combined inclined planes ('ramps') and 'levers' to move colossal stone blocks.",
+      "category": "vocabulary"
+    },
+    {
+      "id": "unit2_v31",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Ancient Egyptian pyramids are truly __________ structures — huge, impressive, and lasting for millennia.",
+      "options": [
+        "monumental",
+        "offline",
+        "manual",
+        "basic"
+      ],
+      "answer": 0,
+      "explanation": "'Monumental' means extremely large, grand, and historically significant."
+    },
+    {
+      "id": "unit2_v32",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "The Great Pyramid and Karnak Temple are considered timeless engineering __________.",
+      "options": [
+        "marvels",
+        "chores",
+        "cables",
+        "glitches"
+      ],
+      "answer": 0,
+      "explanation": "'Marvels' are wonderful, astonishing achievements that inspire awe."
+    },
+    {
+      "id": "unit2_v33",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "The science of how forces, energy, and moving parts operate inside machines is called __________.",
+      "options": [
+        "mechanics",
+        "chores",
+        "dynasties",
+        "crafts"
+      ],
+      "answer": 0,
+      "explanation": "'Mechanics' is the branch of physics and engineering dealing with motion and machines."
+    },
+    {
+      "id": "unit2_v34",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Not every transition to factory machines was __________; some handmade industries struggled to survive.",
+      "options": [
+        "smooth",
+        "automated",
+        "offline",
+        "wearable"
+      ],
+      "answer": 0,
+      "explanation": "'Smooth' in this context means happening easily without major problems or disruptions."
+    },
+    {
+      "id": "unit2_v35",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Skilled handmade occupations like hand-weaving and pottery are known as traditional __________.",
+      "options": [
+        "crafts",
+        "appliances",
+        "levers",
+        "versions"
+      ],
+      "answer": 0,
+      "explanation": "'Crafts' are skilled activities involving making things by hand."
+    },
+    {
+      "id": "unit2_v36",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Factories controlled by digital software rather than manual switches are called __________ factories.",
+      "options": [
+        "computerized",
+        "monumental",
+        "ancient",
+        "standstill"
+      ],
+      "answer": 0,
+      "explanation": "'Computerized' means operated, controlled, or stored using computer systems."
+    },
+    {
+      "id": "unit2_v37",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Museums use 3D scanning to __________ old heritage with cutting-edge digital preservation.",
+      "options": [
+        "blend",
+        "replace",
+        "halt",
+        "disconnect"
+      ],
+      "answer": 0,
+      "explanation": "'Blend' means to combine two different things harmoniously into one."
+    },
+    {
+      "id": "unit2_v38",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Every morning, the electric __________ boils water for tea in less than two minutes.",
+      "options": [
+        "kettle",
+        "lever",
+        "cotton gin",
+        "ramp"
+      ],
+      "answer": 0,
+      "explanation": "An electric 'kettle' is a household appliance used to boil water quickly."
+    },
+    {
+      "id": "unit2_v39",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Modern precision robots can cut and assemble car parts far more __________ than human hands alone.",
+      "options": [
+        "accurately",
+        "offline",
+        "manually",
+        "carelessly"
+      ],
+      "answer": 0,
+      "explanation": "'Accurately' means with exact precision and almost zero mistakes."
+    },
+    {
+      "id": "unit2_v40",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "A __________ is a small digital software tool that automatically checks your spelling while you type.",
+      "options": [
+        "spellcheck",
+        "cotton gin",
+        "dynasty",
+        "vacuum cleaner"
+      ],
+      "answer": 0,
+      "explanation": "'Spellcheck' is a software feature that highlights and corrects spelling errors."
+    },
+    {
+      "id": "unit2_v41",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Although technology makes life easier, humans must stay __________ of their own choices and skills.",
+      "options": [
+        "in charge",
+        "at a standstill",
+        "offline",
+        "out of order"
+      ],
+      "answer": 0,
+      "explanation": "'In charge of' means having control and responsibility over something."
+    },
+    {
+      "id": "unit2_v42",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "To protect priceless museum treasures from decay or damage for centuries is to __________ them.",
+      "options": [
+        "preserve",
+        "assemble",
+        "import",
+        "boil"
+      ],
+      "answer": 0,
+      "explanation": "'Preserve' means to keep something valuable safe from damage, loss, or decay."
+    },
+    {
+      "id": "unit2_v43",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "To bring machinery or goods into your country from abroad is to __________ them.",
+      "options": [
+        "import",
+        "export",
+        "preserve",
+        "troubleshoot"
+      ],
+      "answer": 0,
+      "explanation": "'Import' means to bring products or equipment into a country from another nation."
+    },
+    {
+      "id": "unit2_v44",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "A __________ is a small picture on a computer screen that you click to open a program or printer.",
+      "options": [
+        "icon",
+        "cable",
+        "lever",
+        "marvel"
+      ],
+      "answer": 0,
+      "explanation": "An 'icon' is a small graphical symbol on a screen representing a file, app, or device."
+    },
+    {
+      "id": "unit2_v45",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Smartwatches and fitness trackers are examples of __________ technology worn on the wrist.",
+      "options": [
+        "wearable",
+        "monumental",
+        "industrial",
+        "manual"
+      ],
+      "answer": 0,
+      "explanation": "'Wearable' devices are smart electronics designed to be worn comfortably on the body."
+    },
+    {
+      "id": "unit2_v46",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "After fixing the printer settings, the technician asked the user to print a __________ to confirm it works.",
+      "options": [
+        "test page",
+        "cotton gin",
+        "dynasty",
+        "blueprint"
+      ],
+      "answer": 0,
+      "explanation": "A 'test page' is a sample sheet printed to verify that a printer is functioning properly."
+    },
+    {
+      "id": "unit2_v47",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "A sudden minor fault or error in a computer or electronic device is called a __________.",
+      "options": [
+        "glitch",
+        "chore",
+        "partnership",
+        "initiative"
+      ],
+      "answer": 0,
+      "explanation": "A 'glitch' is a small, sudden technical malfunction in hardware or software."
+    },
+    {
+      "id": "unit2_v48",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "Factory robots are __________ workers because they can run 24 hours a day without getting exhausted.",
+      "options": [
+        "tireless",
+        "fragile",
+        "panicked",
+        "ancient"
+      ],
+      "answer": 0,
+      "explanation": "'Tireless' means working energetically for a long time without getting tired."
+    },
+    {
+      "id": "unit2_v49",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "What is the closest synonym of the verb 'monitor' when talking about health smartwatches?",
+      "options": [
+        "Track and observe regularly",
+        "Switch off completely",
+        "Build from scratch",
+        "Import from abroad"
+      ],
+      "answer": 0,
+      "explanation": "'Monitor' means to observe, check, and track progress or health data continuously."
+    },
+    {
+      "id": "unit2_v50",
+      "topic": "Vocabulary",
+      "category": "vocabulary",
+      "icon": "💬",
+      "color": "#8b5cf6",
+      "type": "mcq",
+      "prompt": "The phrase 'private-sector partnerships' refers to cooperation between the government and __________.",
+      "options": [
+        "privately owned businesses and companies",
+        "ancient museums only",
         "household appliances",
-        "network drivers",
-        "ancient artifacts"
-      ],
-      "answer": 1,
-      "explanation": "Household appliances are home gadgets and devices that make everyday chores much easier.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_r08",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "How do smartwatches help people in Lesson 4 ('Our Machine-Driven World')?",
-      "options": [
-        "They repair broken office printers",
-        "They automatically cook meals in kitchens",
-        "They track heart rate, steps, and sleep",
-        "They replace school teachers in classrooms"
-      ],
-      "answer": 2,
-      "explanation": "Smartwatches monitor or 'track' personal health metrics like heart rate, daily steps, and sleep.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_r09",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "tf",
-      "prompt": "True or False: Lesson 4 warns that some students struggle to write without spellcheck and grammar tools.",
-      "options": [
-        "True",
-        "False"
+        "primary school students"
       ],
       "answer": 0,
-      "explanation": "True! Overdependence on digital tools can make students struggle when spellcheck is unavailable.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_r10",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "tf",
-      "prompt": "True or False: The main conclusion of Lesson 4 is that technology should rule us instead of serving us.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 1,
-      "explanation": "False! The reading explicitly states the opposite: 'Technology should serve us, not rule us.'",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_l01",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "mcq",
-      "prompt": "In Lesson 2's technical support call, why did Rania urgently need her printer fixed?",
-      "options": [
-        "She wanted to scan museum artifacts",
-        "She had an important presentation the next day",
-        "She needed to update her smartwatch",
-        "She was assembling a factory robot"
-      ],
-      "answer": 1,
-      "explanation": "Rania from Apex Marketing called TechHelp Support because she had an important presentation tomorrow.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_l02",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "mcq",
-      "prompt": "What was actually causing Rania's printer problem even though all cables were secure?",
-      "options": [
-        "The printer was set to 'offline' mode",
-        "The power cable was completely broken",
-        "The computer had no electricity",
-        "The paper tray was missing"
-      ],
-      "answer": 0,
-      "explanation": "Rami helped Rania discover that her printer status was showing 'offline'.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_l03",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "mcq",
-      "prompt": "What step did Rami tell Rania to take to bring the printer back online?",
-      "options": [
-        "Unplug the computer while printing",
-        "Delete all her presentation files",
-        "Buy a brand-new printer immediately",
-        "Right-click the printer icon and select 'Use Printer Online'"
-      ],
-      "answer": 3,
-      "explanation": "Rami instructed her to right-click the printer icon, select 'Use Printer Online', and print a test page.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_l04",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "mcq",
-      "prompt": "To prevent future printer issues, Rami advised keeping printer __________ updated to the latest __________.",
-      "options": [
-        "drivers / versions",
-        "chores / artifacts",
-        "cables / dynasties",
-        "levers / ramps"
-      ],
-      "answer": 0,
-      "explanation": "'Drivers' are software programs that help devices work properly, and updating to the latest 'versions' prevents errors.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_l05",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "mcq",
-      "prompt": "What does the verb 'troubleshoot' mean in technical support?",
-      "options": [
-        "Turn off devices while processing jobs",
-        "Fix technical problems step by step",
-        "Ignore warnings and restart randomly",
-        "Replace every wire without checking"
-      ],
-      "answer": 1,
-      "explanation": "'Troubleshoot' means analyzing and solving technical problems systematically step by step.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_l06",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "mcq",
-      "prompt": "In Lesson 3 ('The Role of Machines'), which two human qualities can machines NEVER replace?",
-      "options": [
-        "Creativity and compassion",
-        "Speed and electricity",
-        "Cutting and packing",
-        "Scanning and printing"
-      ],
-      "answer": 0,
-      "explanation": "Lesson 3 emphasizes that machines need human control and cannot replace creativity or compassion.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_l07",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "tf",
-      "prompt": "True or False: In Lesson 3, doctors and nurses say medical machines detect illnesses faster and reduce mistakes.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "explanation": "True! Doctors use machines to monitor hearts and give accurate diagnoses, and nurses say they reduce mistakes.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_l08",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "tf",
-      "prompt": "True or False: Rami advised Rania to turn off her printer while it is still processing print jobs.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 1,
-      "explanation": "False! Rami specifically warned NOT to turn off the printer while it is processing jobs.",
-      "category": "listening"
+      "explanation": "The 'private sector' consists of businesses and companies owned by individuals rather than the state."
     },
     {
       "id": "unit2_g01",
@@ -722,642 +1091,6 @@ window.QUIZ_UNITS.unit2 = {
       "category": "grammar"
     },
     {
-      "id": "unit2_w01",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "What are the four main parts of a Process Description (Lesson 3)?",
-      "options": [
-        "Plot, Setting, Conflict, Characters",
-        "Greeting, Jokes, Rhymes, Signature",
-        "Introduction, Step-by-step process, Safety considerations, Conclusion",
-        "Headline, Star rating, Cast list, Ticket price"
-      ],
-      "answer": 2,
-      "explanation": "A machine process description covers: Introduction, Step-by-step process, Safety warnings, and Conclusion.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_w02",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "In an Argumentative Essay (Lesson 5), what must you do after introducing the opposite claim?",
-      "options": [
-        "End the essay immediately without a conclusion",
-        "Agree with it and delete your main claim",
-        "Refute it with clear reasons and evidence",
-        "Change the essay topic completely"
-      ],
-      "answer": 2,
-      "explanation": "A strong argumentative essay presents the opposing view and then refutes it using logic and evidence.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_w03",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "Which phrase is best for introducing an opposite claim in an argumentative essay?",
-      "options": [
-        "For example, ...",
-        "Firstly, ...",
-        "In conclusion, ...",
-        "On the other hand, ..."
-      ],
-      "answer": 3,
-      "explanation": "'On the other hand,...' or 'Some people say that...' introduces the opposing point of view.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_w04",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "Which expression is best for refuting an opposing argument?",
-      "options": [
-        "However, I disagree because ...",
-        "Firstly, ...",
-        "Once upon a time, ...",
-        "To sum up, ..."
-      ],
-      "answer": 0,
-      "explanation": "'However, I disagree because...' or 'This may be true, but...' effectively refutes a counter-argument.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_w05",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "Smartphones help students research topics quickly; __________, they can distract learners in class.",
-      "options": [
-        "because",
-        "however",
-        "for example",
-        "firstly"
-      ],
-      "answer": 1,
-      "explanation": "'However' links two contrasting ideas cleanly in an argumentative paragraph.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_w06",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "Which linking phrase signals the final paragraph of an argumentative essay?",
-      "options": [
-        "For instance, ...",
-        "Some people argue ...",
-        "In conclusion, ...",
-        "Secondly, ..."
-      ],
-      "answer": 2,
-      "explanation": "'In conclusion,...' or 'To sum up,...' introduces the closing summary paragraph.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_w07",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "What should the Introduction of a machine Process Description explain?",
-      "options": [
-        "A fictional story about the inventor's childhood",
-        "The weather forecast for next week",
-        "Only the price of the machine in stores",
-        "What the machine is and its main purpose"
-      ],
-      "answer": 3,
-      "explanation": "The introduction briefly identifies the machine and states what task or purpose it serves.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_w08",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "tf",
-      "prompt": "True or False: Including safety considerations and warnings is an essential part of describing how a machine works.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "explanation": "True! Lesson 3 highlights safety considerations/warnings as a core section of a process description.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_x01",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "The invention of steam engines helped __________ agriculture and transportation across Egypt.",
-      "options": [
-        "overlook",
-        "unpack",
-        "weaken",
-        "revolutionize"
-      ],
-      "answer": 3,
-      "explanation": "'Revolutionize' (official Unit 2 p.16 MCQ) means to completely transform how something is done.",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_x02",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "Although automation boosts output, experts agree machines will never fully __________ human labor.",
-      "options": [
-        "replace",
-        "enhance",
-        "track",
-        "adopt"
-      ],
-      "answer": 0,
-      "explanation": "Unit 2 p.16 emphasizes that machines assist people but never fully replace human skill and creativity.",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_x03",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "Strong international __________ between engineering firms helped Egypt build modern solar parks.",
-      "options": [
-        "standstill",
-        "partnership",
-        "rivalry",
-        "passivity"
-      ],
-      "answer": 1,
-      "explanation": "'Partnership' means cooperation or alliance between groups (its antonym is 'rivalry').",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_x04",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "What is the closest synonym of the verb 'adopt' when talking about new technology?",
-      "options": [
-        "embrace",
-        "delay",
-        "reject",
-        "ignore"
-      ],
-      "answer": 0,
-      "explanation": "'Adopt' and 'embrace' both mean to accept and start using a new idea or technology (antonym: reject).",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_x05",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "A rigid bar resting on a pivot used to lift or move heavy loads is a __________.",
-      "options": [
-        "driver",
-        "chore",
-        "cable",
-        "lever"
-      ],
-      "answer": 3,
-      "explanation": "A 'lever' is one of the classic simple machines used by Ancient Egyptians to lift giant blocks.",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_x06",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "Doing a task well without wasting time, effort, or electricity is known as __________.",
-      "options": [
-        "efficiency",
-        "urgency",
-        "passivity",
-        "wastefulness"
-      ],
-      "answer": 0,
-      "explanation": "'Efficiency' means achieving maximum productivity with minimum wasted energy (antonym: inefficiency).",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_x07",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "Everyday tasks around the house like washing dishes and vacuuming are called __________.",
-      "options": [
-        "drivers",
-        "chores",
-        "artifacts",
-        "dynasties"
-      ],
-      "answer": 1,
-      "explanation": "'Chores' are routine household jobs made much faster by modern appliances.",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_x08",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "A device that is currently disconnected from the internet or office network is __________.",
-      "options": [
-        "offline",
-        "automated",
-        "sophisticated",
-        "manual"
-      ],
-      "answer": 0,
-      "explanation": "'Offline' means not connected to a computer network or the internet.",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_x09",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "The importance of a technical issue that requires fast action is called __________.",
-      "options": [
-        "indifference",
-        "rivalry",
-        "delay",
-        "urgency"
-      ],
-      "answer": 3,
-      "explanation": "'Urgency' means requiring swift, immediate attention (its antonyms are delay and indifference).",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_x10",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "What is the antonym of the adjective 'automated' in a factory setting?",
-      "options": [
-        "manual",
-        "robotic",
-        "digital",
-        "computerized"
-      ],
-      "answer": 0,
-      "explanation": "'Automated' means run automatically by machines; its direct antonym is 'manual' (done by hand).",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_x11",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "Fitness bands and smartwatches __________ your steps and sleep patterns throughout the day.",
-      "options": [
-        "unpack",
-        "track",
-        "reject",
-        "overlook"
-      ],
-      "answer": 1,
-      "explanation": "'Track' means to monitor, follow, and record progress or measurements over time.",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_x12",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "Before calling tech support, always check that all power and USB __________ are firmly plugged in.",
-      "options": [
-        "cables",
-        "levers",
-        "chores",
-        "dynasties"
-      ],
-      "answer": 0,
-      "explanation": "'Cables' are insulated wires connecting electrical or digital devices.",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_x13",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "Why does Lesson 1 call Ancient Egyptians 'masters of mechanics'?",
-      "options": [
-        "They invented computerized factory robots",
-        "They imported steam locomotives from Europe",
-        "They created wireless internet networks",
-        "They ingeniously used simple machines like levers and ramps to build monumental structures"
-      ],
-      "answer": 3,
-      "explanation": "Ancient Egyptian builders achieved timeless architectural marvels using pure mechanical ingenuity.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_x14",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "From where did Egypt import advanced industrial machinery during the Industrial Revolution?",
-      "options": [
-        "South America",
-        "Australia",
-        "Europe",
-        "Antarctica"
-      ],
-      "answer": 2,
-      "explanation": "Lesson 1 states that during the Industrial Revolution, Egypt imported advanced machinery from Europe.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_x15",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "Which modern fields are driving Egypt's technological progress today according to Lesson 1?",
-      "options": [
-        "Only wooden sailboats and stone hand-tools",
-        "Steam-powered cotton gins alone",
-        "Computerized factories, renewable energy, AI, robots, and smart infrastructure",
-        "Hand-copied scrolls and horse-drawn carts"
-      ],
-      "answer": 2,
-      "explanation": "Today Egypt charges full steam ahead with AI, robotics, computerized factories, and renewable energy.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_x16",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "Which everyday morning machines are mentioned in Lesson 4 ('Our Machine-Driven World')?",
-      "options": [
-        "Surgical microscopes and steam ships",
-        "3D museum scanners and cotton gins",
-        "Alarm clocks, electric kettles, and buses or metros",
-        "Agricultural plows and wind turbines"
-      ],
-      "answer": 2,
-      "explanation": "Lesson 4 shows our morning routine begins with machines like alarm clocks, kettles, and public transport.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_x17",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "What risk does Lesson 4 warn about if people rely too heavily on digital tools?",
-      "options": [
-        "Household appliances will start cooking too slowly",
-        "Smartwatches will stop counting steps",
-        "Factories will stop producing clothes",
-        "Life could come to a standstill if technology fails, and basic human skills may weaken"
-      ],
-      "answer": 3,
-      "explanation": "Overreliance leaves people helpless during outages and weakens everyday skills like spelling and math.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_x18",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "How have household appliances changed daily family life according to Lesson 4?",
-      "options": [
-        "They save hours of physical effort on everyday chores",
-        "They eliminated the need for electricity at home",
-        "They replaced family conversations completely",
-        "They made cleaning take twice as long"
-      ],
-      "answer": 0,
-      "explanation": "Washing machines, microwaves, and vacuum cleaners save significant time and energy on home chores.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_x19",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "Why do museums value 3D scanning technology so highly?",
-      "options": [
-        "It prints paper presentations for offices",
-        "It preserves delicate historical artifacts digitally without damaging them",
-        "It melts ancient statues into new metal parts",
-        "It closes museums to human visitors"
-      ],
-      "answer": 1,
-      "explanation": "3D scanning captures exact digital records of fragile artifacts for research and preservation.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_x20",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "What balanced attitude toward technology does Unit 2 encourage?",
-      "options": [
-        "Use machines wisely to boost efficiency while keeping human control and skills sharp",
-        "Let machines make every human decision without supervision",
-        "Reject all modern machines and return to ancient tools",
-        "Never update software or check factory equipment"
-      ],
-      "answer": 0,
-      "explanation": "Unit 2 repeats that technology should serve humanity as a tool under responsible human control.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_x21",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "tf",
-      "prompt": "True or False: Steam engines and cotton gins had almost no effect on Egyptian agriculture or transport.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 1,
-      "explanation": "False! They revolutionized both agriculture and transportation in Egypt.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_x22",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "tf",
-      "prompt": "True or False: According to Lesson 4, most people interact with fewer than two machines a day.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 1,
-      "explanation": "False! The study cited in Lesson 4 found most people use OVER five machines every day.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_x23",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "mcq",
-      "prompt": "What were the names of the technician and the customer in Lesson 2's Technical Support Call?",
-      "options": [
-        "Tamer and Eman",
-        "Rami and Rania",
-        "Basem and Noura",
-        "Sami and Amina"
-      ],
-      "answer": 1,
-      "explanation": "Rami (from TechHelp Support) helped customer Rania (from Apex Marketing) fix her printer.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_x24",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "mcq",
-      "prompt": "How did Rami verify that Rania's printer was finally working properly?",
-      "options": [
-        "He asked her to print a test page",
-        "He told her to shake the printer gently",
-        "He drove to her office with a wrench",
-        "He asked her to reinstall Windows"
-      ],
-      "answer": 0,
-      "explanation": "After switching the printer back online, Rami had Rania print a test page to confirm the fix.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_x25",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "mcq",
-      "prompt": "How often did Rami recommend restarting both the computer and printer to prevent glitches?",
-      "options": [
-        "Every five minutes",
-        "Never restart them",
-        "Once a year",
-        "Once a week"
-      ],
-      "answer": 3,
-      "explanation": "Rami advised restarting the computer and printer once a week as simple preventative maintenance.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_x26",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "mcq",
-      "prompt": "In Lesson 3 ('The Role of Machines'), what three tasks do factory machines perform at unmatched speed?",
-      "options": [
-        "Cutting, assembling, and packing products",
-        "Writing essays, singing, and painting",
-        "Forecasting weather, diving, and farming",
-        "Diagnosing patients, teaching, and cooking"
-      ],
-      "answer": 0,
-      "explanation": "Lesson 3 notes that factory machines cut, assemble, and pack products continuously at high speed.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_x27",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "mcq",
-      "prompt": "What warning did the factory manager give about tireless factory machines in Lesson 3?",
-      "options": [
-        "They never need maintenance or electricity",
-        "Humans must still inspect and check them regularly",
-        "They can replace all creative designers",
-        "They should run without any safety officers"
-      ],
-      "answer": 1,
-      "explanation": "Even though machines don't get tired, the factory manager stressed that humans must check them regularly.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_x28",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "mcq",
-      "prompt": "What balanced point did the teacher make about machines in Lesson 3?",
-      "options": [
-        "Machines are smarter and kinder than humans",
-        "Machines are always dangerous and should be banned",
-        "Machines can save lives when used wisely, or cause accidents if used carelessly",
-        "Only hospitals should be allowed to use machines"
-      ],
-      "answer": 2,
-      "explanation": "The teacher highlighted that safe, responsible human control decides whether machines help or harm.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_x29",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "tf",
-      "prompt": "True or False: In Lesson 2, Rania's printer cables were already securely plugged in when she called TechHelp.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "explanation": "True! The cables were secure; the real issue was the printer software being set to 'offline'.",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_x30",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "type": "tf",
-      "prompt": "True or False: In Lesson 3, nurses complained that modern medical machines increase human mistakes.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 1,
-      "explanation": "False! Nurses specifically said machines make their work smoother and REDUCE mistakes.",
-      "category": "listening"
-    },
-    {
       "id": "unit2_x31",
       "topic": "Reported Speech",
       "icon": "⚙️",
@@ -1562,404 +1295,710 @@ window.QUIZ_UNITS.unit2 = {
       "category": "grammar"
     },
     {
-      "id": "unit2_x43",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
+      "id": "unit2_y31",
+      "topic": "Reported Speech",
+      "icon": "⚙️",
+      "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "What is the recommended word length for the machine Process Description task in Unit 2 Lesson 3?",
+      "prompt": "Rami asked Rania __________ if the printer cables were secure.",
       "options": [
-        "20–30 words",
-        "180–200 words",
-        "5–10 words",
-        "1,500–2,000 words"
-      ],
-      "answer": 1,
-      "explanation": "Unit 2 Lesson 3 assigns a concise, well-organized 180–200 word process description.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_x44",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "Which sequence words help make a machine Process Description crystal clear?",
-      "options": [
-        "Once upon a time, Happily ever after",
-        "Maybe, Never, Seldom, Barely",
-        "First, Next, Then, After that, Finally",
-        "Although, Despite, Unless, Whereas"
-      ],
-      "answer": 2,
-      "explanation": "Step-by-step sequence connectors guide the reader cleanly through each stage of operation.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_x45",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "In an argumentative essay, which linking word introduces a concrete illustration of your point?",
-      "options": [
-        "However, ...",
-        "In conclusion, ...",
-        "On the other hand, ...",
-        "For example, ..."
+        "checking",
+        "checked",
+        "check",
+        "to check"
       ],
       "answer": 3,
-      "explanation": "'For example,...' (or 'For instance,...') introduces real evidence supporting your claim.",
-      "category": "writing"
+      "explanation": "Reported requests use: ask + object + 'to' + infinitive ('asked Rania to check').",
+      "category": "grammar"
     },
     {
-      "id": "unit2_x46",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
+      "id": "unit2_y32",
+      "topic": "Reported Speech",
+      "icon": "⚙️",
+      "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Many schools allow tablets __________ they give learners instant access to digital libraries.",
+      "prompt": "The manager explained that the factory robots __________ running all day without stopping.",
       "options": [
-        "firstly",
-        "in conclusion",
-        "because",
-        "however"
+        "were",
+        "are",
+        "will be",
+        "have"
+      ],
+      "answer": 0,
+      "explanation": "Present Continuous ('are running') shifts back to Past Continuous ('were running') after 'explained'.",
+      "category": "grammar"
+    },
+    {
+      "id": "unit2_y33",
+      "topic": "Reported Speech",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The teacher reminded the class that water __________ at 100 degrees Celsius.",
+      "options": [
+        "boiled",
+        "would boil",
+        "boils",
+        "had boiled"
       ],
       "answer": 2,
-      "explanation": "'Because' clearly introduces the reason or cause behind a claim in an argumentative paragraph.",
-      "category": "writing"
+      "explanation": "Scientific facts and universal laws remain in the Present Simple ('boils') in reported speech.",
+      "category": "grammar"
     },
     {
-      "id": "unit2_x47",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
+      "id": "unit2_y34",
+      "topic": "Reported Speech",
+      "icon": "⚙️",
+      "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Why does addressing a counter-argument make an argumentative essay stronger?",
+      "prompt": "My colleague suggested that we __________ the printer drivers before the meeting.",
       "options": [
-        "It confuses the reader about what you believe",
-        "It replaces the need for reasons",
-        "It proves you considered both sides fairly and still have stronger evidence",
-        "It allows you to skip writing an introduction"
+        "update",
+        "updated to",
+        "updating",
+        "to update"
+      ],
+      "answer": 0,
+      "explanation": "'Suggest + that + subject + base verb (or should + verb)' is a key formal pattern ('suggested that we update').",
+      "category": "grammar"
+    },
+    {
+      "id": "unit2_y35",
+      "topic": "Reported Speech",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "He said, 'I saw this robot yesterday.' → He said that he had seen __________ robot __________.",
+      "options": [
+        "this / tomorrow",
+        "these / the next day",
+        "that / now",
+        "that / the day before"
+      ],
+      "answer": 3,
+      "explanation": "In reported speech, 'this' shifts to 'that' and 'yesterday' shifts to 'the day before'.",
+      "category": "grammar"
+    },
+    {
+      "id": "unit2_y36",
+      "topic": "Reported Speech",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The technician advised me __________ the printer while it was still processing a file.",
+      "options": [
+        "not to turn off",
+        "don't turn off",
+        "not turning off",
+        "to not turned off"
+      ],
+      "answer": 0,
+      "explanation": "Negative reported advice: advise + object + 'not to' + infinitive.",
+      "category": "grammar"
+    },
+    {
+      "id": "unit2_g31",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The engineer __________ that the solar turbine was running at peak efficiency.",
+      "options": [
+        "said",
+        "told",
+        "ordered",
+        "warned"
+      ],
+      "answer": 0,
+      "explanation": "Use 'said' (NOT 'told') when there is no personal object immediately after the reporting verb."
+    },
+    {
+      "id": "unit2_g32",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Omar said, 'I am updating the software now.' → Omar said that he __________ the software then.",
+      "options": [
+        "was updating",
+        "is updating",
+        "updates",
+        "has updated"
+      ],
+      "answer": 0,
+      "explanation": "In reported speech after a past reporting verb, Present Continuous shifts back to Past Continuous."
+    },
+    {
+      "id": "unit2_g33",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The lab instructor begged the trainees __________ the glowing laser beam directly.",
+      "options": [
+        "not to touch",
+        "don't touch",
+        "to not touching",
+        "not touching"
+      ],
+      "answer": 0,
+      "explanation": "Negative reported commands/requests use: reporting verb + object + not to + infinitive."
+    },
+    {
+      "id": "unit2_g34",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "She refused __________ the old machine until the safety inspection passed.",
+      "options": [
+        "to operate",
+        "operating",
+        "operated",
+        "operate"
+      ],
+      "answer": 0,
+      "explanation": "'Refuse' is followed directly by 'to + infinitive' ('refused to operate')."
+    },
+    {
+      "id": "unit2_g35",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The supervisor __________ us that the new robot arm had arrived from Germany.",
+      "options": [
+        "informed",
+        "said",
+        "explained to that",
+        "spoke"
+      ],
+      "answer": 0,
+      "explanation": "'Inform' takes a personal object ('informed us that...'), just like 'tell'."
+    },
+    {
+      "id": "unit2_g36",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "In reported speech, 'three days ago' normally changes to __________.",
+      "options": [
+        "three days before",
+        "three days later",
+        "the next three days",
+        "those three days"
+      ],
+      "answer": 0,
+      "explanation": "'Ago' shifts to 'before' (or 'earlier') in reported speech."
+    },
+    {
+      "id": "unit2_g37",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The physics teacher explained that electricity __________ through copper wires easily.",
+      "options": [
+        "flows",
+        "flowed",
+        "was flowing",
+        "had flowed"
+      ],
+      "answer": 0,
+      "explanation": "Scientific facts and permanent truths keep the Present Simple tense in reported speech."
+    },
+    {
+      "id": "unit2_g38",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Karim recommended __________ the backup cable before restarting the server.",
+      "options": [
+        "checking",
+        "to check",
+        "checked",
+        "check"
+      ],
+      "answer": 0,
+      "explanation": "'Recommend' without an object is followed by a gerund (V-ing): 'recommended checking'."
+    },
+    {
+      "id": "unit2_g39",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "He said, 'I have already tested these sensors.' → He said he had already tested __________ sensors.",
+      "options": [
+        "those",
+        "this",
+        "these",
+        "here"
+      ],
+      "answer": 0,
+      "explanation": "In reported speech, plural demonstrative 'these' shifts to 'those'."
+    },
+    {
+      "id": "unit2_g40",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "My mom reminded me __________ my smartwatch before going to bed.",
+      "options": [
+        "to charge",
+        "charging",
+        "charge",
+        "charged"
+      ],
+      "answer": 0,
+      "explanation": "'Remind + object + to + infinitive' is used for reported reminders."
+    },
+    {
+      "id": "unit2_g41",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The factory director says that modern robots __________ safer than ever before.",
+      "options": [
+        "are",
+        "were",
+        "had been",
+        "would be"
+      ],
+      "answer": 0,
+      "explanation": "When the reporting verb is in the present ('says'), we do NOT backshift the verb tense."
+    },
+    {
+      "id": "unit2_g42",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The technician promised __________ our office printer before the presentation started.",
+      "options": [
+        "to fix",
+        "fixing",
+        "fixed",
+        "fix"
+      ],
+      "answer": 0,
+      "explanation": "'Promise' can be followed directly by 'to + infinitive' ('promised to fix')."
+    },
+    {
+      "id": "unit2_g43",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Salma said, 'I may buy a new laptop tomorrow.' → Salma said she __________ buy a new laptop the next day.",
+      "options": [
+        "might",
+        "must",
+        "can",
+        "will"
+      ],
+      "answer": 0,
+      "explanation": "The modal verb 'may' shifts to 'might' in past reported speech."
+    },
+    {
+      "id": "unit2_g44",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The operator instructed the caller __________ the printer icon and select 'Online'.",
+      "options": [
+        "to right-click",
+        "right-clicking",
+        "right-clicked",
+        "right-click"
+      ],
+      "answer": 0,
+      "explanation": "Reported instructions follow: instruct + object + to + infinitive."
+    },
+    {
+      "id": "unit2_g45",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "He apologized for __________ the wrong software version by mistake.",
+      "options": [
+        "installing",
+        "to install",
+        "installed",
+        "install"
+      ],
+      "answer": 0,
+      "explanation": "'Apologize for' is followed by a gerund (V-ing): 'apologized for installing'."
+    },
+    {
+      "id": "unit2_g46",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "They claimed that their new AI system __________ translate fifty languages.",
+      "options": [
+        "could",
+        "can",
+        "will",
+        "may"
+      ],
+      "answer": 0,
+      "explanation": "After a past reporting verb ('claimed'), 'can' backshifts to 'could'."
+    },
+    {
+      "id": "unit2_g47",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The professor encouraged all third-year students __________ their own smart machine.",
+      "options": [
+        "to design",
+        "designing",
+        "design",
+        "designed"
+      ],
+      "answer": 0,
+      "explanation": "'Encourage + object + to + infinitive' reports positive encouragement."
+    },
+    {
+      "id": "unit2_g48",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Youssef agreed __________ the team troubleshoot the broken scanner after class.",
+      "options": [
+        "to help",
+        "helping",
+        "helped",
+        "help"
+      ],
+      "answer": 0,
+      "explanation": "'Agree' takes 'to + infinitive' ('agreed to help')."
+    },
+    {
+      "id": "unit2_g49",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "Huda told me she had just finished her engineering report a moment __________.",
+      "options": [
+        "before",
+        "ago",
+        "now",
+        "tomorrow"
+      ],
+      "answer": 0,
+      "explanation": "'A moment ago' changes to 'a moment before' in reported speech."
+    },
+    {
+      "id": "unit2_g50",
+      "topic": "Grammar",
+      "category": "grammar",
+      "icon": "⚙️",
+      "color": "#f59e0b",
+      "type": "mcq",
+      "prompt": "The safety sign warns visitors __________ any moving conveyor belts.",
+      "options": [
+        "not to touch",
+        "to not touch",
+        "don't touch",
+        "not touching"
+      ],
+      "answer": 0,
+      "explanation": "Standard negative infinitive form is 'not to + verb' ('warns visitors not to touch')."
+    },
+    {
+      "id": "unit2_r01",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Which simple machines did Ancient Egyptians use to move massive stones for pyramids and temples?",
+      "options": [
+        "Cotton gins and turbines",
+        "Microwaves and cables",
+        "Steam engines and robots",
+        "Levers and ramps"
+      ],
+      "answer": 3,
+      "explanation": "Lesson 1 explains that Ancient Egyptians were 'masters of mechanics' who used levers and ramps.",
+      "category": "reading",
+      "passage": "u2_l1"
+    },
+    {
+      "id": "unit2_r02",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "What happened to some traditional Egyptian crafts during the Industrial Revolution?",
+      "options": [
+        "Some traditional crafts disappeared as machinery spread",
+        "Manual crafts replaced steam engines",
+        "Egypt stopped using any imported machines",
+        "All factories closed down permanently"
+      ],
+      "answer": 0,
+      "explanation": "While cotton gins and steam engines revolutionized agriculture and transport, some traditional crafts disappeared.",
+      "category": "reading",
+      "passage": "u2_l1"
+    },
+    {
+      "id": "unit2_r03",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "How do Egyptian museums use modern technology today according to Lesson 1?",
+      "options": [
+        "They replace all tour guides with steam engines",
+        "They ban visitors from using digital cameras",
+        "They use 3D scanning to preserve ancient artifacts",
+        "They build new pyramids using cotton gins"
       ],
       "answer": 2,
-      "explanation": "Acknowledging and refuting the opposing claim builds credibility and logical strength.",
-      "category": "writing"
+      "explanation": "Lesson 1 notes that museums use 3D scanning technology to digitally preserve ancient artifacts.",
+      "category": "reading",
+      "passage": "u2_l1"
     },
     {
-      "id": "unit2_x48",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
+      "id": "unit2_r04",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
       "type": "mcq",
-      "prompt": "Which phrase is best for opening your very first supporting point in an argumentative essay?",
+      "prompt": "What key message does Lesson 1 give about the relationship between machines and humans?",
       "options": [
-        "However, I disagree ...",
-        "To sum up, ...",
-        "Firstly, ...",
-        "In conclusion, ..."
+        "Only ancient machines were truly reliable",
+        "Machines will soon make human skills useless",
+        "Machines are tools, not replacements for human skills",
+        "Humans should avoid computerized factories"
       ],
       "answer": 2,
-      "explanation": "'Firstly,...' cleanly introduces the first main reason supporting your thesis.",
-      "category": "writing"
+      "explanation": "The reading concludes that machines are powerful tools, not replacements for human skills.",
+      "category": "reading",
+      "passage": "u2_l1"
     },
     {
-      "id": "unit2_x49",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
+      "id": "unit2_x13",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Why does Lesson 1 call Ancient Egyptians 'masters of mechanics'?",
+      "options": [
+        "They invented computerized factory robots",
+        "They imported steam locomotives from Europe",
+        "They created wireless internet networks",
+        "They ingeniously used simple machines like levers and ramps to build monumental structures"
+      ],
+      "answer": 3,
+      "explanation": "Ancient Egyptian builders achieved timeless architectural marvels using pure mechanical ingenuity.",
+      "category": "reading",
+      "passage": "u2_l1"
+    },
+    {
+      "id": "unit2_x14",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "From where did Egypt import advanced industrial machinery during the Industrial Revolution?",
+      "options": [
+        "South America",
+        "Australia",
+        "Europe",
+        "Antarctica"
+      ],
+      "answer": 2,
+      "explanation": "Lesson 1 states that during the Industrial Revolution, Egypt imported advanced machinery from Europe.",
+      "category": "reading",
+      "passage": "u2_l1"
+    },
+    {
+      "id": "unit2_x15",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Which modern fields are driving Egypt's technological progress today according to Lesson 1?",
+      "options": [
+        "Only wooden sailboats and stone hand-tools",
+        "Steam-powered cotton gins alone",
+        "Computerized factories, renewable energy, AI, robots, and smart infrastructure",
+        "Hand-copied scrolls and horse-drawn carts"
+      ],
+      "answer": 2,
+      "explanation": "Today Egypt charges full steam ahead with AI, robotics, computerized factories, and renewable energy.",
+      "category": "reading",
+      "passage": "u2_l1"
+    },
+    {
+      "id": "unit2_x21",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
       "type": "tf",
-      "prompt": "True or False: In an argumentative essay, your thesis statement should clearly state your main claim.",
+      "prompt": "True or False: Steam engines and cotton gins had almost no effect on Egyptian agriculture or transport.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False! They revolutionized both agriculture and transportation in Egypt.",
+      "category": "reading",
+      "passage": "u2_l1"
+    },
+    {
+      "id": "unit2_r05",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "According to the study in Lesson 4, how many machines do most people use every single day?",
+      "options": [
+        "Exactly two machines",
+        "None at all",
+        "Only one machine",
+        "Over five machines"
+      ],
+      "answer": 3,
+      "explanation": "A recent study mentioned in Lesson 4 shows most people use over five machines daily.",
+      "category": "reading",
+      "passage": "u2_l4"
+    },
+    {
+      "id": "unit2_r06",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "What did the factory manager say happened after they introduced automated systems?",
+      "options": [
+        "Their production doubled",
+        "Their efficiency dropped by half",
+        "They stopped packing products",
+        "Their machines came to a standstill"
+      ],
+      "answer": 0,
+      "explanation": "The factory manager stated: 'Our production has doubled since we started using automated systems.'",
+      "category": "reading",
+      "passage": "u2_l4"
+    },
+    {
+      "id": "unit2_r07",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Washing machines, microwaves, and vacuum cleaners are examples of __________ that ease daily chores.",
+      "options": [
+        "steam engines",
+        "household appliances",
+        "network drivers",
+        "ancient artifacts"
+      ],
+      "answer": 1,
+      "explanation": "Household appliances are home gadgets and devices that make everyday chores much easier.",
+      "category": "reading",
+      "passage": "u2_l4"
+    },
+    {
+      "id": "unit2_r08",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "How do smartwatches help people in Lesson 4 ('Our Machine-Driven World')?",
+      "options": [
+        "They repair broken office printers",
+        "They automatically cook meals in kitchens",
+        "They track heart rate, steps, and sleep",
+        "They replace school teachers in classrooms"
+      ],
+      "answer": 2,
+      "explanation": "Smartwatches monitor or 'track' personal health metrics like heart rate, daily steps, and sleep.",
+      "category": "reading",
+      "passage": "u2_l4"
+    },
+    {
+      "id": "unit2_r09",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "tf",
+      "prompt": "True or False: Lesson 4 warns that some students struggle to write without spellcheck and grammar tools.",
       "options": [
         "True",
         "False"
       ],
       "answer": 0,
-      "explanation": "True! Every argumentative essay starts with a clear claim supported by reasons, evidence, and refutation.",
-      "category": "writing"
+      "explanation": "True! Overdependence on digital tools can make students struggle when spellcheck is unavailable.",
+      "category": "reading",
+      "passage": "u2_l4"
     },
     {
-      "id": "unit2_x50",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "tf",
-      "prompt": "True or False: Using imperative verbs like 'Plug in', 'Press', and 'Wait' is helpful when giving clear machine instructions.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "explanation": "True! Imperative verbs make step-by-step technical instructions direct and easy to follow.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_y01",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "To put separate parts together in a factory to build a finished machine is to __________.",
-      "options": [
-        "overlook",
-        "assemble",
-        "unpack",
-        "troubleshoot"
-      ],
-      "answer": 1,
-      "explanation": "'Assemble' (Unit 2 p.29 listening) means to fit parts together to form a complete product.",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_y02",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "Medical sensors help doctors __________ early signs of illness much faster.",
-      "options": [
-        "unpack",
-        "delay",
-        "detect",
-        "reject"
-      ],
-      "answer": 2,
-      "explanation": "'Detect' (Unit 2 p.29) means to discover, spot, or notice something hidden or early.",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_y03",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "Factory robots work at a precision and speed that no human hand can __________.",
-      "options": [
-        "weaken",
-        "ignore",
-        "delay",
-        "match"
-      ],
-      "answer": 3,
-      "explanation": "'Match' (Unit 2 p.29) means to equal or be comparable to something in quality or speed.",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_y04",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "Keeping computer software updated to the newest __________ helps prevent security bugs.",
-      "options": [
-        "dynasty",
-        "chore",
-        "version",
-        "lever"
-      ],
-      "answer": 2,
-      "explanation": "A 'version' (Unit 2 p.22) is a newer or slightly different release of a software program or device.",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_y05",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "When a technical support agent asks you to 'right-click', you should __________.",
-      "options": [
-        "type your password in capital letters",
-        "press the right button on your computer mouse",
-        "unplug the power cable immediately",
-        "restart the printer five times"
-      ],
-      "answer": 1,
-      "explanation": "'Right-click' opens the context menu on an icon (such as selecting 'Use Printer Online').",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_y06",
-      "topic": "Vocabulary & Idioms",
-      "icon": "💬",
-      "color": "#8b5cf6",
-      "type": "mcq",
-      "prompt": "A sloping surface used alongside levers to lift massive pyramid stones upward is a __________.",
-      "options": [
-        "cable",
-        "appliance",
-        "ramp",
-        "driver"
-      ],
-      "answer": 2,
-      "explanation": "Ancient Egyptians combined inclined planes ('ramps') and 'levers' to move colossal stone blocks.",
-      "category": "vocabulary"
-    },
-    {
-      "id": "unit2_y07",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "How does Lesson 1 ('Machines in Egypt: Past and Present') organize its historical timeline?",
-      "options": [
-        "Only about futuristic robots on Mars",
-        "From modern smartphones backward to wooden boats only",
-        "Strictly about kitchen microwaves in 2025",
-        "From Ancient Egyptian simple machines → Industrial Revolution imports → Modern AI & smart infrastructure"
-      ],
-      "answer": 3,
-      "explanation": "Lesson 1 traces Egypt's mechanical journey across three eras: ancient, industrial, and modern.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_y08",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "What double impact did European industrial machinery have on Egypt during the Industrial Revolution?",
-      "options": [
-        "It made every traditional craft twice as popular",
-        "It stopped all farming and built pyramids",
-        "It revolutionized agriculture and transport, while causing some traditional crafts to disappear",
-        "It banned steam engines from Egypt"
-      ],
-      "answer": 2,
-      "explanation": "Lesson 1 balances both the massive gains in cotton/transport and the loss of certain handcrafts.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_y09",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "Why does Egypt invest in computerized factories and renewable energy today (Lesson 1)?",
-      "options": [
-        "To stop tourists from visiting museums",
-        "To boost efficiency, modernize infrastructure, and charge full steam ahead sustainably",
-        "To avoid using any electricity",
-        "To replace every teacher with a cotton gin"
-      ],
-      "answer": 1,
-      "explanation": "Modern automation and clean power strengthen Egypt's smart infrastructure and global competitiveness.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_y10",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "In Lesson 4 ('Our Machine-Driven World'), how does a typical person's day begin?",
-      "options": [
-        "Building a steam engine by hand",
-        "Turning off every device for 24 hours",
-        "Waking to an alarm clock, boiling water in an electric kettle, and riding a bus or metro",
-        "Scanning ancient museum statues before breakfast"
-      ],
-      "answer": 2,
-      "explanation": "Lesson 4 illustrates how deeply machines are woven into our routine from the very first minute of the morning.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_y11",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "What happens to students in Lesson 4 when spellcheck and grammar tools are turned off?",
-      "options": [
-        "They immediately write twice as fast with zero mistakes",
-        "Their smartwatches stop working",
-        "They forget how to open a door",
-        "Many struggle to write accurately on their own because of overdependence on digital tools"
-      ],
-      "answer": 3,
-      "explanation": "Lesson 4 warns that relying passively on software can erode core human writing skills.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_y12",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "Which positive health benefit do modern wearable devices like smartwatches offer (Lesson 4)?",
-      "options": [
-        "Replacing doctors completely",
-        "Performing emergency heart surgery automatically",
-        "Tracking daily steps, heart rate, and sleep quality so users manage their health better",
-        "Cooking healthy meals by themselves"
-      ],
-      "answer": 2,
-      "explanation": "Smartwatches empower users to monitor key daily wellness statistics effortlessly.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_y13",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "Why do people fear modern life could 'come to a standstill' during a major tech failure?",
-      "options": [
-        "Because bicycles cannot move without Wi-Fi",
-        "Because transport, banking, hospitals, factories, and homes all depend on interconnected machines",
-        "Because people only use one machine a year",
-        "Because ancient ramps still power modern offices"
-      ],
-      "answer": 1,
-      "explanation": "Deep reliance on automated systems means a power or network outage halts everyday activities.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_y14",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "mcq",
-      "prompt": "What does the phrase 'Machines are tools, not replacements for human skills' remind engineers and students?",
-      "options": [
-        "Factories should throw away all robots",
-        "Only ancient machines had real value",
-        "Human creativity, judgment, and skill must guide every machine we invent",
-        "Students no longer need to study engineering"
-      ],
-      "answer": 2,
-      "explanation": "Technology amplifies human capability best when skilled people remain firmly in charge.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_y15",
+      "id": "unit2_r10",
       "topic": "Reading",
       "icon": "📖",
       "color": "#06b6d4",
       "type": "tf",
-      "prompt": "True or False: In Lesson 1, Ancient Egyptian engineering laid the groundwork for generations of mechanical innovation.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "explanation": "True! Their mastery of levers and ramps laid the groundwork for monumental engineering.",
-      "category": "reading"
-    },
-    {
-      "id": "unit2_y16",
-      "topic": "Reading",
-      "icon": "📖",
-      "color": "#06b6d4",
-      "type": "tf",
-      "prompt": "True or False: According to Lesson 4, automated factory systems reduced production by half.",
+      "prompt": "True or False: The main conclusion of Lesson 4 is that technology should rule us instead of serving us.",
       "options": [
         "True",
         "False"
       ],
       "answer": 1,
-      "explanation": "False! The factory manager proudly reported that production DOUBLED after adopting automation.",
-      "category": "reading"
+      "explanation": "False! The reading explicitly states the opposite: 'Technology should serve us, not rule us.'",
+      "category": "reading",
+      "passage": "u2_l4"
+    },
+    {
+      "id": "unit2_x16",
+      "topic": "Reading",
+      "icon": "📖",
+      "color": "#06b6d4",
+      "type": "mcq",
+      "prompt": "Which everyday morning machines are mentioned in Lesson 4 ('Our Machine-Driven World')?",
+      "options": [
+        "Surgical microscopes and steam ships",
+        "3D museum scanners and cotton gins",
+        "Alarm clocks, electric kettles, and buses or metros",
+        "Agricultural plows and wind turbines"
+      ],
+      "answer": 2,
+      "explanation": "Lesson 4 shows our morning routine begins with machines like alarm clocks, kettles, and public transport.",
+      "category": "reading",
+      "passage": "u2_l4"
     },
     {
       "id": "unit2_y17",
@@ -2070,6 +2109,58 @@ window.QUIZ_UNITS.unit2 = {
       "category": "listening"
     },
     {
+      "id": "unit2_y28",
+      "topic": "Listening & Tech Support",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u2_l2",
+      "type": "mcq",
+      "prompt": "Which TWO preventative habits did Rami recommend before mentioning driver updates?",
+      "options": [
+        "Restart both computer and printer once a week, and don't turn off the printer while processing jobs",
+        "Never turn off the computer and delete printer settings weekly",
+        "Leave the printer unplugged every day and shake the ink cartridge",
+        "Print 100 test pages every morning"
+      ],
+      "answer": 0,
+      "explanation": "Rami recommended weekly restarts and never powering off mid-job, followed by keeping drivers updated.",
+      "category": "listening"
+    },
+    {
+      "id": "unit2_y30",
+      "topic": "Listening & Tech Support",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "video": "u2_l2",
+      "type": "tf",
+      "prompt": "True or False (Lesson 2 Listening): Rania asked Rami to help with anything else after the driver tip.",
+      "options": [
+        "True",
+        "False"
+      ],
+      "answer": 1,
+      "explanation": "False! She replied: 'No, that's perfect. Thanks again!'",
+      "category": "listening"
+    },
+    {
+      "id": "unit2_l06",
+      "topic": "Listening & Tech Support",
+      "icon": "🎧",
+      "color": "#ec4899",
+      "type": "mcq",
+      "prompt": "In Lesson 3 ('The Role of Machines'), which two human qualities can machines NEVER replace?",
+      "options": [
+        "Creativity and compassion",
+        "Speed and electricity",
+        "Cutting and packing",
+        "Scanning and printing"
+      ],
+      "answer": 0,
+      "explanation": "Lesson 3 emphasizes that machines need human control and cannot replace creativity or compassion.",
+      "category": "listening",
+      "video": "u2_l3"
+    },
+    {
       "id": "unit2_y23",
       "topic": "Listening & Tech Support",
       "icon": "🎧",
@@ -2160,24 +2251,6 @@ window.QUIZ_UNITS.unit2 = {
       "category": "listening"
     },
     {
-      "id": "unit2_y28",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "video": "u2_l2",
-      "type": "mcq",
-      "prompt": "Which TWO preventative habits did Rami recommend before mentioning driver updates?",
-      "options": [
-        "Restart both computer and printer once a week, and don't turn off the printer while processing jobs",
-        "Never turn off the computer and delete printer settings weekly",
-        "Leave the printer unplugged every day and shake the ink cartridge",
-        "Print 100 test pages every morning"
-      ],
-      "answer": 0,
-      "explanation": "Rami recommended weekly restarts and never powering off mid-job, followed by keeping drivers updated.",
-      "category": "listening"
-    },
-    {
       "id": "unit2_y29",
       "topic": "Listening & Tech Support",
       "icon": "🎧",
@@ -2194,122 +2267,189 @@ window.QUIZ_UNITS.unit2 = {
       "category": "listening"
     },
     {
-      "id": "unit2_y30",
-      "topic": "Listening & Tech Support",
-      "icon": "🎧",
-      "color": "#ec4899",
-      "video": "u2_l2",
+      "id": "unit2_w01",
+      "topic": "Writing Skills",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "What are the four main parts of a Process Description (Lesson 3)?",
+      "options": [
+        "Plot, Setting, Conflict, Characters",
+        "Greeting, Jokes, Rhymes, Signature",
+        "Introduction, Step-by-step process, Safety considerations, Conclusion",
+        "Headline, Star rating, Cast list, Ticket price"
+      ],
+      "answer": 2,
+      "explanation": "A machine process description covers: Introduction, Step-by-step process, Safety warnings, and Conclusion.",
+      "category": "writing"
+    },
+    {
+      "id": "unit2_w02",
+      "topic": "Writing Skills",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "In an Argumentative Essay (Lesson 5), what must you do after introducing the opposite claim?",
+      "options": [
+        "End the essay immediately without a conclusion",
+        "Agree with it and delete your main claim",
+        "Refute it with clear reasons and evidence",
+        "Change the essay topic completely"
+      ],
+      "answer": 2,
+      "explanation": "A strong argumentative essay presents the opposing view and then refutes it using logic and evidence.",
+      "category": "writing"
+    },
+    {
+      "id": "unit2_w03",
+      "topic": "Writing Skills",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which phrase is best for introducing an opposite claim in an argumentative essay?",
+      "options": [
+        "For example, ...",
+        "Firstly, ...",
+        "In conclusion, ...",
+        "On the other hand, ..."
+      ],
+      "answer": 3,
+      "explanation": "'On the other hand,...' or 'Some people say that...' introduces the opposing point of view.",
+      "category": "writing"
+    },
+    {
+      "id": "unit2_w04",
+      "topic": "Writing Skills",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which expression is best for refuting an opposing argument?",
+      "options": [
+        "However, I disagree because ...",
+        "Firstly, ...",
+        "Once upon a time, ...",
+        "To sum up, ..."
+      ],
+      "answer": 0,
+      "explanation": "'However, I disagree because...' or 'This may be true, but...' effectively refutes a counter-argument.",
+      "category": "writing"
+    },
+    {
+      "id": "unit2_w05",
+      "topic": "Writing Skills",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Smartphones help students research topics quickly; __________, they can distract learners in class.",
+      "options": [
+        "because",
+        "however",
+        "for example",
+        "firstly"
+      ],
+      "answer": 1,
+      "explanation": "'However' links two contrasting ideas cleanly in an argumentative paragraph.",
+      "category": "writing"
+    },
+    {
+      "id": "unit2_w06",
+      "topic": "Writing Skills",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which linking phrase signals the final paragraph of an argumentative essay?",
+      "options": [
+        "For instance, ...",
+        "Some people argue ...",
+        "In conclusion, ...",
+        "Secondly, ..."
+      ],
+      "answer": 2,
+      "explanation": "'In conclusion,...' or 'To sum up,...' introduces the closing summary paragraph.",
+      "category": "writing"
+    },
+    {
+      "id": "unit2_w07",
+      "topic": "Writing Skills",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "What should the Introduction of a machine Process Description explain?",
+      "options": [
+        "A fictional story about the inventor's childhood",
+        "The weather forecast for next week",
+        "Only the price of the machine in stores",
+        "What the machine is and its main purpose"
+      ],
+      "answer": 3,
+      "explanation": "The introduction briefly identifies the machine and states what task or purpose it serves.",
+      "category": "writing"
+    },
+    {
+      "id": "unit2_w08",
+      "topic": "Writing Skills",
+      "icon": "✍️",
+      "color": "#10b981",
       "type": "tf",
-      "prompt": "True or False (Lesson 2 Listening): Rania asked Rami to help with anything else after the driver tip.",
+      "prompt": "True or False: Including safety considerations and warnings is an essential part of describing how a machine works.",
       "options": [
         "True",
         "False"
       ],
-      "answer": 1,
-      "explanation": "False! She replied: 'No, that's perfect. Thanks again!'",
-      "category": "listening"
-    },
-    {
-      "id": "unit2_y31",
-      "topic": "Reported Speech",
-      "icon": "⚙️",
-      "color": "#f59e0b",
-      "type": "mcq",
-      "prompt": "Rami asked Rania __________ if the printer cables were secure.",
-      "options": [
-        "checking",
-        "checked",
-        "check",
-        "to check"
-      ],
-      "answer": 3,
-      "explanation": "Reported requests use: ask + object + 'to' + infinitive ('asked Rania to check').",
-      "category": "grammar"
-    },
-    {
-      "id": "unit2_y32",
-      "topic": "Reported Speech",
-      "icon": "⚙️",
-      "color": "#f59e0b",
-      "type": "mcq",
-      "prompt": "The manager explained that the factory robots __________ running all day without stopping.",
-      "options": [
-        "were",
-        "are",
-        "will be",
-        "have"
-      ],
       "answer": 0,
-      "explanation": "Present Continuous ('are running') shifts back to Past Continuous ('were running') after 'explained'.",
-      "category": "grammar"
+      "explanation": "True! Lesson 3 highlights safety considerations/warnings as a core section of a process description.",
+      "category": "writing"
     },
     {
-      "id": "unit2_y33",
-      "topic": "Reported Speech",
-      "icon": "⚙️",
-      "color": "#f59e0b",
+      "id": "unit2_x43",
+      "topic": "Writing Skills",
+      "icon": "✍️",
+      "color": "#10b981",
       "type": "mcq",
-      "prompt": "The teacher reminded the class that water __________ at 100 degrees Celsius.",
+      "prompt": "What is the recommended word length for the machine Process Description task in Unit 2 Lesson 3?",
       "options": [
-        "boiled",
-        "would boil",
-        "boils",
-        "had boiled"
+        "20–30 words",
+        "180–200 words",
+        "5–10 words",
+        "1,500–2,000 words"
+      ],
+      "answer": 1,
+      "explanation": "Unit 2 Lesson 3 assigns a concise, well-organized 180–200 word process description.",
+      "category": "writing"
+    },
+    {
+      "id": "unit2_x44",
+      "topic": "Writing Skills",
+      "icon": "✍️",
+      "color": "#10b981",
+      "type": "mcq",
+      "prompt": "Which sequence words help make a machine Process Description crystal clear?",
+      "options": [
+        "Once upon a time, Happily ever after",
+        "Maybe, Never, Seldom, Barely",
+        "First, Next, Then, After that, Finally",
+        "Although, Despite, Unless, Whereas"
       ],
       "answer": 2,
-      "explanation": "Scientific facts and universal laws remain in the Present Simple ('boils') in reported speech.",
-      "category": "grammar"
+      "explanation": "Step-by-step sequence connectors guide the reader cleanly through each stage of operation.",
+      "category": "writing"
     },
     {
-      "id": "unit2_y34",
-      "topic": "Reported Speech",
-      "icon": "⚙️",
-      "color": "#f59e0b",
+      "id": "unit2_x47",
+      "topic": "Writing Skills",
+      "icon": "✍️",
+      "color": "#10b981",
       "type": "mcq",
-      "prompt": "My colleague suggested that we __________ the printer drivers before the meeting.",
+      "prompt": "Why does addressing a counter-argument make an argumentative essay stronger?",
       "options": [
-        "update",
-        "updated to",
-        "updating",
-        "to update"
+        "It confuses the reader about what you believe",
+        "It replaces the need for reasons",
+        "It proves you considered both sides fairly and still have stronger evidence",
+        "It allows you to skip writing an introduction"
       ],
-      "answer": 0,
-      "explanation": "'Suggest + that + subject + base verb (or should + verb)' is a key formal pattern ('suggested that we update').",
-      "category": "grammar"
-    },
-    {
-      "id": "unit2_y35",
-      "topic": "Reported Speech",
-      "icon": "⚙️",
-      "color": "#f59e0b",
-      "type": "mcq",
-      "prompt": "He said, 'I saw this robot yesterday.' → He said that he had seen __________ robot __________.",
-      "options": [
-        "this / tomorrow",
-        "these / the next day",
-        "that / now",
-        "that / the day before"
-      ],
-      "answer": 3,
-      "explanation": "In reported speech, 'this' shifts to 'that' and 'yesterday' shifts to 'the day before'.",
-      "category": "grammar"
-    },
-    {
-      "id": "unit2_y36",
-      "topic": "Reported Speech",
-      "icon": "⚙️",
-      "color": "#f59e0b",
-      "type": "mcq",
-      "prompt": "The technician advised me __________ the printer while it was still processing a file.",
-      "options": [
-        "not to turn off",
-        "don't turn off",
-        "not turning off",
-        "to not turned off"
-      ],
-      "answer": 0,
-      "explanation": "Negative reported advice: advise + object + 'not to' + infinitive.",
-      "category": "grammar"
+      "answer": 2,
+      "explanation": "Acknowledging and refuting the opposing claim builds credibility and logical strength.",
+      "category": "writing"
     },
     {
       "id": "unit2_y37",
@@ -2326,23 +2466,6 @@ window.QUIZ_UNITS.unit2 = {
       ],
       "answer": 2,
       "explanation": "A strong argumentative thesis takes a clear, defensible stance while acknowledging nuance.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_y38",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "Which phrase smoothly introduces a counter-argument (opposite claim) in an essay?",
-      "options": [
-        "Some critics argue that ...",
-        "As a result, ...",
-        "Firstly, ...",
-        "To sum up, ..."
-      ],
-      "answer": 0,
-      "explanation": "'Some critics argue that...' or 'Some people say that...' signals the opposing viewpoint fairly.",
       "category": "writing"
     },
     {
@@ -2363,23 +2486,6 @@ window.QUIZ_UNITS.unit2 = {
       "category": "writing"
     },
     {
-      "id": "unit2_y40",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "Where should the 'Step-by-Step Process' appear in a technical Process Description?",
-      "options": [
-        "In the main body right after the Introduction and before Safety Considerations",
-        "After the Conclusion as a footnote",
-        "Inside the title only",
-        "It should be skipped completely"
-      ],
-      "answer": 0,
-      "explanation": "Standard order: Introduction → Step-by-Step Process → Safety Considerations → Conclusion.",
-      "category": "writing"
-    },
-    {
       "id": "unit2_y41",
       "topic": "Writing Skills",
       "icon": "✍️",
@@ -2394,57 +2500,6 @@ window.QUIZ_UNITS.unit2 = {
       ],
       "answer": 1,
       "explanation": "Safety considerations highlight specific hazards and protective precautions users must follow.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_y42",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "Which linking phrase adds a SECOND supporting argument in an essay?",
-      "options": [
-        "Furthermore, ...",
-        "On the other hand, ...",
-        "In conclusion, ...",
-        "However, ..."
-      ],
-      "answer": 0,
-      "explanation": "'Furthermore,...' / 'Moreover,...' / 'Secondly,...' smoothly adds another reason supporting your side.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_y43",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "In the Conclusion of an Argumentative Essay, what should you avoid doing?",
-      "options": [
-        "Summarizing your strongest supporting points",
-        "Ending with a thoughtful final takeaway",
-        "Restating your thesis in fresh words",
-        "Introducing a completely new, unrelated argument for the first time"
-      ],
-      "answer": 3,
-      "explanation": "Conclusions synthesize and reinforce what you already proved — never drop brand-new arguments there.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_y44",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "When presenting an invented machine to your class (Unit 2 outcome), which structure works best?",
-      "options": [
-        "Machine name & problem it solves → How it works step-by-step → Key benefits & safety features",
-        "Reading random numbers without explaining the machine",
-        "Speaking only about ancient dynasties",
-        "Skipping what the machine actually does"
-      ],
-      "answer": 0,
-      "explanation": "Audiences grasp a new invention fastest when you present problem, mechanism, benefits, and safety clearly.",
       "category": "writing"
     },
     {
@@ -2463,87 +2518,7 @@ window.QUIZ_UNITS.unit2 = {
       "answer": 1,
       "explanation": "Present Simple Passive ('is fed', 'are separated') keeps technical process writing objective and smooth.",
       "category": "writing"
-    },
-    {
-      "id": "unit2_y46",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "Which phrase summarizes your closing verdict in an Argumentative Essay?",
-      "options": [
-        "To sum up, ...",
-        "For example, ...",
-        "Firstly, ...",
-        "Some people claim ..."
-      ],
-      "answer": 0,
-      "explanation": "'To sum up,...' and 'In conclusion,...' clearly signal the closing summary.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_y47",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "Automated machines boost speed; __________, companies must train workers so jobs stay safe.",
-      "options": [
-        "for example",
-        "firstly",
-        "because",
-        "nevertheless"
-      ],
-      "answer": 3,
-      "explanation": "'Nevertheless' (like 'however') bridges two contrasting ideas cleanly.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_y48",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "mcq",
-      "prompt": "What makes evidence convincing inside an Argumentative Essay?",
-      "options": [
-        "Real studies, expert quotes, and specific real-world examples",
-        "Exaggerated rumors with no source",
-        "Repeating the exact same sentence five times",
-        "Using slang and all-caps shouting"
-      ],
-      "answer": 0,
-      "explanation": "Credible studies, data, and clear examples make argumentative claims persuasive and academic.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_y49",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "tf",
-      "prompt": "True or False: In a technical Process Description, putting steps in logical sequential order is essential.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 0,
-      "explanation": "True! Out-of-order instructions confuse users and can even cause safety accidents.",
-      "category": "writing"
-    },
-    {
-      "id": "unit2_y50",
-      "topic": "Writing Skills",
-      "icon": "✍️",
-      "color": "#10b981",
-      "type": "tf",
-      "prompt": "True or False: An Argumentative Essay should completely ignore the opposing point of view.",
-      "options": [
-        "True",
-        "False"
-      ],
-      "answer": 1,
-      "explanation": "False! Unit 2 Lesson 5 explicitly requires stating the opposite claim and refuting it logically.",
-      "category": "writing"
     }
   ]
 };
+Object.assign(window.UNIT_PASSAGES, window.QUIZ_UNITS.unit2.passages);

@@ -1,10 +1,10 @@
 /* ============================================================================
    WE English Third Year — Unified 6-Unit & 5-Section Anti-Repeat Quiz Engine
-   900-Question Bank (6 Units × 5 Sections × 30 Qs)
-   - Single Section in a Unit:   15 Fresh Random Qs (2 full zero-repeat rounds!)
-   - All Topics Mixed in a Unit: 20 Fresh Random Qs (from 150 Qs)
-   - Single Section All Units:   20 Fresh Random Qs (from 180 Qs)
-   - Full Mega Mix (All 6 Units):50 Fresh Random Qs (from 900 Qs)
+   870-Question Bank (6 Units × [50 Vocab, 50 Grammar, 15 Reading, 15 Listening, 15 Writing])
+   + 11 Built-in Curriculum Reading Passages (Split-Screen + Grouped Passage Order)
+   - Any Individual Section:     15 Fresh Random Qs / Round
+   - All Topics Mixed in a Unit: 20 Fresh Random Qs (from 145 Qs)
+   - Full Mega Mix (All 6 Units):50 Fresh Random Qs (from 870 Qs)
    ============================================================================ */
 
 (() => {
@@ -77,10 +77,9 @@
   };
 
   function getRoundSize(modeKey, categoryKey) {
-    if (modeKey === "all") {
-      return categoryKey === "mixed" ? 50 : 20;
-    }
-    return categoryKey === "mixed" ? 20 : 15;
+    if (modeKey === "all" && categoryKey === "mixed") return 50;
+    if (categoryKey === "mixed") return 20;
+    return 15;
   }
 
   // Fisher-Yates unbiased shuffle
@@ -176,12 +175,50 @@
     return picked;
   }
 
+  // Group Reading questions consecutively by passage (shuffled group order + shuffled within each passage)
+  function orderReadingByPassage(questions) {
+    const groups = new Map();
+    shuffle(questions).forEach((q) => {
+      const pk = q.passage || "__none__";
+      if (!groups.has(pk)) groups.set(pk, []);
+      groups.get(pk).push(q);
+    });
+    const orderedKeys = shuffle([...groups.keys()]);
+    const result = [];
+    orderedKeys.forEach((pk, gIdx) => {
+      const list = shuffle(groups.get(pk));
+      list.forEach((q) => {
+        result.push({
+          ...q,
+          passageOrderIndex: orderedKeys.length > 1 ? gIdx + 1 : 0,
+          passageOrderTotal: orderedKeys.length > 1 ? orderedKeys.length : 0
+        });
+      });
+    });
+    return result;
+  }
+
   // Anti-repeat random round builder per (modeKey, categoryKey)
   function buildFreshRound(modeKey, categoryKey = "mixed") {
     const all = getQuestionPool(modeKey, categoryKey);
     const roundSize = Math.min(getRoundSize(modeKey, categoryKey), all.length);
-    const seenKey = `we_quiz_${modeKey}_${categoryKey}_seen_v5`;
-    const lastKey = `we_quiz_${modeKey}_${categoryKey}_last_v5`;
+    const seenKey = `we_quiz_${modeKey}_${categoryKey}_seen_v6`;
+    const lastKey = `we_quiz_${modeKey}_${categoryKey}_last_v6`;
+
+    const finalize = (picked) => {
+      const arranged = categoryKey === "reading" ? orderReadingByPassage(picked) : shuffle(picked);
+      return arranged.map(randomizeChoices);
+    };
+
+    // If the pool size equals the round size (e.g., 15-Q Reading/Listening/Writing in a single unit),
+    // include all questions freshly shuffled (and grouped by passage for Reading) every round.
+    if (all.length <= roundSize) {
+      const picked = shuffle(all);
+      const idSet = new Set(picked.map((q) => q.id));
+      saveIdSet(seenKey, idSet);
+      saveIdSet(lastKey, idSet);
+      return finalize(picked);
+    }
 
     let seen = loadIdSet(seenKey);
     const lastRound = loadIdSet(lastKey);
@@ -194,17 +231,22 @@
       const needed = roundSize - leftover.length;
       const refill = pickBalanced(refillCandidates, needed);
       const picked = [...leftover, ...refill];
+      if (picked.length < roundSize) {
+        const pickedIds = new Set(picked.map((q) => q.id));
+        const fallback = shuffle(all.filter((q) => !pickedIds.has(q.id)));
+        picked.push(...fallback.slice(0, roundSize - picked.length));
+      }
       const newSeen = new Set(picked.map((q) => q.id));
       saveIdSet(seenKey, newSeen);
       saveIdSet(lastKey, newSeen);
-      return shuffle(picked).map(randomizeChoices);
+      return finalize(picked);
     }
 
     const picked = pickBalanced(unseen, roundSize);
     picked.forEach((q) => seen.add(q.id));
     saveIdSet(seenKey, seen);
     saveIdSet(lastKey, new Set(picked.map((q) => q.id)));
-    return shuffle(picked).map(randomizeChoices);
+    return finalize(picked);
   }
 
   window.__buildFreshRound = buildFreshRound;
@@ -303,6 +345,8 @@
   let score = 0;
   let locked = false;
   let summaryStats = {};
+  let activePassageId = null;
+  let passageFontScale = 1.02;
 
   function showScreen(id) {
     document.querySelectorAll(".screen").forEach((s) => s.classList.remove("active"));
@@ -368,6 +412,10 @@
       card.className = "unit-card";
       card.dataset.category = catKey;
       card.style.setProperty("--u-accent", cm.color);
+      const cardMetaText =
+        catKey === "reading"
+          ? `${perSectionRound} Qs • With Passages`
+          : `${perSectionRound} Fresh Qs / Round`;
       card.innerHTML = `
         <div class="unit-card-top">
           <span class="unit-emoji">${icon}</span>
@@ -376,7 +424,7 @@
         <div class="unit-card-title">${escapeHtml(title)}</div>
         <div class="unit-card-sub">${escapeHtml(subs[catKey] || "")}</div>
         <div class="unit-card-meta">
-          <span>${perSectionRound} Fresh Qs / Round</span>
+          <span>${cardMetaText}</span>
           <span class="unit-card-cta">Start →</span>
         </div>
       `;
@@ -401,6 +449,9 @@
     score = 0;
     locked = false;
     summaryStats = {};
+    activePassageId = null;
+    $("passagePane").classList.remove("collapsed");
+    $("passageCollapseBtn").textContent = "▲ Hide";
     SFX.click();
     showScreen("quizScreen");
     renderQuestion();
@@ -416,9 +467,52 @@
     openTopicSelector(currentMode);
   }
 
+  function formatPassageParagraph(raw) {
+    return escapeHtml(raw).replace(/\*\*(.+?)\*\*/g, '<strong class="p-kw">$1</strong>');
+  }
+
+  function renderPassagePane(q) {
+    const wrap = $("quizWrap");
+    const pane = $("passagePane");
+    const passageBank = window.UNIT_PASSAGES || {};
+    const passage = q.passage ? passageBank[q.passage] : null;
+
+    if (!passage) {
+      wrap.classList.remove("has-passage");
+      activePassageId = null;
+      return;
+    }
+
+    wrap.classList.add("has-passage");
+    const orderPill = $("passageOrderPill");
+    if (q.passageOrderTotal && q.passageOrderTotal > 1) {
+      orderPill.textContent = `Passage ${q.passageOrderIndex} of ${q.passageOrderTotal}`;
+      orderPill.style.display = "inline-flex";
+    } else {
+      orderPill.style.display = "none";
+    }
+
+    if (activePassageId !== passage.id) {
+      activePassageId = passage.id;
+      $("passageLessonPill").textContent = `📖 ${passage.lesson}`;
+      $("passageTitle").textContent = passage.title;
+      const body = $("passageBody");
+      body.innerHTML = passage.paragraphs.map((p) => `<p>${formatPassageParagraph(p)}</p>`).join("");
+      body.scrollTop = 0;
+      pane.classList.remove("swap-anim");
+      void pane.offsetWidth;
+      pane.classList.add("swap-anim");
+      // On mobile, expand automatically when switching to a brand-new passage
+      pane.classList.remove("collapsed");
+      $("passageCollapseBtn").textContent = "▲ Hide";
+    }
+  }
+
   function renderQuestion() {
     const q = roundQuestions[index];
     locked = false;
+
+    renderPassagePane(q);
 
     $("qCounter").textContent = `Question ${index + 1} / ${roundQuestions.length}`;
     $("progressFill").style.width = `${(index / roundQuestions.length) * 100}%`;
@@ -601,6 +695,27 @@
 
   $("closeVideoBtn").addEventListener("click", closeVideo);
   $("videoFullBtn").addEventListener("click", () => $("videoPlayer").requestFullscreen?.().catch(() => {}));
+
+  // Reading Passage Controls (Font Size + Mobile Collapse)
+  function applyPassageFont() {
+    $("passageBody").style.setProperty("--passage-fs", `${passageFontScale.toFixed(2)}rem`);
+  }
+  $("passageFontUp").addEventListener("click", () => {
+    passageFontScale = Math.min(1.42, passageFontScale + 0.1);
+    applyPassageFont();
+    SFX.click();
+  });
+  $("passageFontDown").addEventListener("click", () => {
+    passageFontScale = Math.max(0.84, passageFontScale - 0.1);
+    applyPassageFont();
+    SFX.click();
+  });
+  $("passageCollapseBtn").addEventListener("click", () => {
+    const pane = $("passagePane");
+    const isCollapsed = pane.classList.toggle("collapsed");
+    $("passageCollapseBtn").textContent = isCollapsed ? "▼ Read Passage" : "▲ Hide";
+    SFX.click();
+  });
 
   document.querySelectorAll(".theme-toggle, .theme-toggle-short").forEach((b) => b.addEventListener("click", toggleTheme));
   document.querySelectorAll(".sound-toggle").forEach((b) => b.addEventListener("click", toggleSound));
