@@ -1,5 +1,18 @@
 window.QUIZ_UNITS = window.QUIZ_UNITS || {};
 window.UNIT_PASSAGES = window.UNIT_PASSAGES || {};
+window.UNIT_VIDEOS = window.UNIT_VIDEOS || {};
+Object.assign(window.UNIT_VIDEOS, {
+  "u2_l2": {
+    "title": "Unit 2 • Lesson 2 — Technical Support Call",
+    "src": "media/u2_l2_tech_support.mp4",
+    "aspect": "wide"
+  },
+  "u2_l3": {
+    "title": "Unit 2 • Lesson 3 — The Role of Machines",
+    "src": "media/u2_l3_role_of_machines.mp4",
+    "aspect": "wide"
+  }
+});
 
 window.QUIZ_UNITS.unit2 = {
   "key": "unit2",
@@ -8,7 +21,7 @@ window.QUIZ_UNITS.unit2 = {
   "title": "The Power of Machines",
   "emoji": "⚙️",
   "accent": "#8b5cf6",
-  "hasVideos": false,
+  "hasVideos": true,
   "passages": {
     "u2_l1": {
       "id": "u2_l1",
