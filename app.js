@@ -71,7 +71,7 @@
       vocabulary: "All 6 Units Vocabulary & Idioms",
       grammar:    "All 6 Units Grammar Rules Combined",
       reading:    "All 6 Units Reading Passages Combined",
-      listening:  "All 6 Units Listening & 3D Videos",
+      listening:  "All 6 Units Listening & 10 3D Videos",
       writing:    "All 6 Units Essay & Writing Skills"
     }
   };
@@ -116,7 +116,8 @@
         shortTitle: "All 6 Units",
         title: "Units 1–6 Mega Mix",
         emoji: "🌟",
-        accent: "#8b5cf6"
+        accent: "#8b5cf6",
+        hasVideos: true
       };
     }
     return window.QUIZ_UNITS[modeKey];
@@ -405,7 +406,9 @@
       const pool = getQuestionPool(modeKey, catKey);
       const hasUnitVideos = Boolean(meta.hasVideos) && catKey === "listening";
       const icon = hasUnitVideos ? "🎬" : cm.icon;
-      const title = hasUnitVideos ? "Listening 3D" : (modeKey === "all" ? `All ${cm.label}` : cm.label);
+      const title = hasUnitVideos
+        ? (modeKey === "all" ? "All Listening 3D" : "Listening 3D")
+        : (modeKey === "all" ? `All ${cm.label}` : cm.label);
 
       const card = document.createElement("button");
       card.type = "button";
@@ -509,6 +512,7 @@
   }
 
   function renderQuestion() {
+    closeVideoSilent();
     const q = roundQuestions[index];
     locked = false;
 
@@ -613,18 +617,23 @@
   }
 
   function showResults() {
+    closeVideoSilent();
     const total = roundQuestions.length;
     const ratio = score / total;
     const stars = ratio >= 0.9 ? 5 : ratio >= 0.75 ? 4 : ratio >= 0.55 ? 3 : ratio >= 0.35 ? 2 : 1;
     const meta = getUnitMeta(currentMode);
     const catLabel = currentCategory === "mixed" ? "All Topics Mixed" : CATEGORY_META[currentCategory].label;
+    const poolSize = getQuestionPool(currentMode, currentCategory).length;
 
     $("starsRow").textContent = "⭐".repeat(stars) + "☆".repeat(5 - stars);
     $("resultHeadline").textContent =
       ratio >= 0.85 ? "Outstanding Work!" : ratio >= 0.6 ? "Great Job, Class!" : "Nice Effort — Let's Try Again!";
     $("bigScore").textContent = `${score} / ${total}`;
     $("resultSub").textContent = `WE Secondary School • ${meta.shortTitle} • ${catLabel}`;
-    $("playAgainBtn").textContent = `🔄 Play Again (${getRoundSize(currentMode, currentCategory)} New Qs)`;
+    $("playAgainBtn").textContent =
+      poolSize <= total
+        ? `🔄 Play Again (Reshuffle ${total} Qs)`
+        : `🔄 Play Again (${total} New Qs)`;
 
     const summary = $("summaryGrid");
     summary.innerHTML = "";
@@ -644,26 +653,63 @@
     Confetti.burst(160);
   }
 
-  // Video Popup
+  // On-Demand Video Popup (zero preload — only downloads when user explicitly clicks Watch 3D Video,
+  // and immediately cancels any in-flight download + frees memory when closed)
+  function setVideoStatus(text, isError = false) {
+    const el = $("videoStatus");
+    if (!el) return;
+    if (!text) {
+      el.textContent = "";
+      el.className = "video-status";
+      el.style.display = "none";
+      return;
+    }
+    el.textContent = text;
+    el.className = isError ? "video-status is-error" : "video-status";
+    el.style.display = "inline-block";
+  }
+
   function openVideo(vid) {
     SFX.click();
     const player = $("videoPlayer");
     const box = $("videoModal").querySelector(".video-box");
     if (box) box.classList.toggle("wide", vid.aspect === "wide");
     $("videoTitle").textContent = vid.title;
-    if (player.getAttribute("src") !== vid.src) player.setAttribute("src", vid.src);
-    player.currentTime = 0;
+    setVideoStatus("⏳ Loading 3D video...");
+    player.setAttribute("src", vid.src);
     $("videoModal").classList.add("open");
     player.play().catch(() => {});
   }
   function closeVideoSilent() {
-    $("videoPlayer").pause();
+    const player = $("videoPlayer");
+    if (player) {
+      player.pause();
+      if (player.hasAttribute("src")) {
+        player.removeAttribute("src");
+        player.load(); // Halts any active network download immediately
+      }
+    }
+    setVideoStatus("");
     $("videoModal").classList.remove("open");
   }
   function closeVideo() {
     closeVideoSilent();
     SFX.click();
   }
+
+  // Video loading state feedback
+  $("videoPlayer").addEventListener("canplay", () => setVideoStatus(""));
+  $("videoPlayer").addEventListener("playing", () => setVideoStatus(""));
+  $("videoPlayer").addEventListener("waiting", () => {
+    if ($("videoModal").classList.contains("open") && $("videoPlayer").getAttribute("src")) {
+      setVideoStatus("⏳ Buffering 3D video...");
+    }
+  });
+  $("videoPlayer").addEventListener("error", () => {
+    if ($("videoModal").classList.contains("open") && $("videoPlayer").getAttribute("src")) {
+      setVideoStatus("⚠️ Could not load video — check connection and try again.", true);
+    }
+  });
 
   // Utility Toggles (synced across all screens)
   function toggleTheme() {
@@ -696,7 +742,20 @@
   $("chooseAnotherBtn").addEventListener("click", goHome);
 
   $("closeVideoBtn").addEventListener("click", closeVideo);
-  $("videoFullBtn").addEventListener("click", () => $("videoPlayer").requestFullscreen?.().catch(() => {}));
+  $("videoModal").addEventListener("click", (e) => {
+    if (e.target === $("videoModal")) closeVideo();
+  });
+  $("videoFullBtn").addEventListener("click", () => {
+    const player = $("videoPlayer");
+    SFX.click();
+    if (document.fullscreenElement) {
+      document.exitFullscreen?.().catch(() => {});
+    } else if (player.requestFullscreen) {
+      player.requestFullscreen().catch(() => {});
+    } else if (player.webkitEnterFullscreen) {
+      player.webkitEnterFullscreen();
+    }
+  });
 
   // Reading Passage Controls (Font Size + Mobile Collapse)
   function applyPassageFont() {
@@ -730,9 +789,14 @@
       return;
     }
     if (!$("quizScreen").classList.contains("active")) return;
-    if (locked && e.key === "Enter") { nextQuestion(); return; }
+    if (locked && e.key === "Enter") {
+      e.preventDefault();
+      nextQuestion();
+      return;
+    }
     const idx = { "1": 0, "2": 1, "3": 2, "4": 3 }[e.key];
-    if (idx !== undefined && idx < roundQuestions[index].options.length) chooseAnswer(idx);
+    const currentQ = roundQuestions[index];
+    if (idx !== undefined && currentQ && idx < currentQ.options.length) chooseAnswer(idx);
   });
 
   function escapeHtml(s) {
