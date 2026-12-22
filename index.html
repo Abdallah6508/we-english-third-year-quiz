@@ -1,174 +1,250 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>WE English — Third Year All-Units Interactive Quiz</title>
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <title>WE English — Third Year Curriculum Assessment</title>
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
-  <div class="glow-bg" aria-hidden="true">
-    <div class="orb a"></div>
-    <div class="orb b"></div>
-  </div>
-  <canvas id="confetti"></canvas>
+  <canvas id="confetti" aria-hidden="true"></canvas>
 
-  <!-- SCREEN 1: UNIFIED UNIT SELECTOR HOME SCREEN -->
-  <section id="welcomeScreen" class="screen active">
-    <div class="welcome-card">
-      <div class="welcome-top">
-        <div class="school-chip">
-          <div class="we-badge">WE</div>
-          <span>WE Secondary School of Applied Technology</span>
-        </div>
-        <div class="utility-btns">
-          <button id="themeBtn1" class="btn btn-icon theme-toggle" title="Light / Dark Mode">☀️ Daylight</button>
-          <button id="soundBtn1" class="btn btn-icon sound-toggle" title="Sound On / Off">🔊</button>
-          <button id="fullBtn1" class="btn btn-icon full-toggle" title="Fullscreen">⛶</button>
-        </div>
-      </div>
-
-      <div class="supervisor-banner">
-        Supervised by <strong>Mr. Ahmed Mohamed Abdel Aal</strong>
-      </div>
-      <span class="unit-tag">Advanced English — Third Year • Units 1 to 6 • 870 Questions • 10 3D Videos</span>
-      <h1>Choose Your Unit</h1>
-
-      <!-- 6 UNIT CARDS (RENDERED BY app.js) -->
-      <div id="unitGrid" class="unit-grid"></div>
-
-      <!-- ALL 6 UNITS MEGA MIX BUTTON (OPENS ALL-UNITS TOPIC PICKER) -->
-      <button id="allMixBtn" class="btn btn-primary mix-btn">
-        🌟 All 6 Units Mega Mix — Choose Section or 50-Q Full Mix (870 Bank)
+  <!-- PERSISTENT INSTITUTIONAL TOP NAVIGATION BAR -->
+  <header class="app-bar">
+    <div class="app-bar-inner">
+      <button id="brandHomeBtn" type="button" class="brand-lockup" title="Return to Units">
+        <span class="we-mark" aria-hidden="true">WE</span>
+        <span class="brand-text">
+          <span class="brand-title">WE Secondary School</span>
+          <span class="brand-sub">of Applied Technology</span>
+        </span>
       </button>
-    </div>
-  </section>
 
-  <!-- SCREEN 2: TOPIC / SECTION SELECTOR SCREEN -->
-  <section id="topicScreen" class="screen">
-    <div class="welcome-card topic-card">
-      <div class="welcome-top">
-        <button id="backToUnitsFromTopics" class="btn btn-icon btn-home">← All Units</button>
-        <div class="utility-btns">
-          <button id="themeBtnT" class="btn btn-icon theme-toggle" title="Light / Dark Mode">☀️ Daylight</button>
-          <button id="soundBtnT" class="btn btn-icon sound-toggle" title="Sound On / Off">🔊</button>
-          <button id="fullBtnT" class="btn btn-icon full-toggle" title="Fullscreen">⛶</button>
+      <div class="app-bar-right">
+        <div class="supervisor-chip">
+          <span class="sup-label">Supervised by</span>
+          <strong class="sup-name">Mr. Ahmed Mohamed Abdel Aal</strong>
         </div>
-      </div>
 
-      <span id="selectedUnitTag" class="unit-tag">🩺 Unit 1: Inside The World Of Care • 145 Questions</span>
-      <h1 id="topicHeading">Choose Your Section</h1>
-
-      <!-- 5 SECTION CARDS (VOCAB, GRAMMAR, READING, LISTENING, WRITING) -->
-      <div id="topicGrid" class="topic-grid"></div>
-
-      <!-- ALL TOPICS MIXED BUTTON FOR THE CHOSEN UNIT (OR 50Q FULL MEGA MIX) -->
-      <button id="unitMixedBtn" class="btn btn-primary mix-btn">
-        🌟 All Topics Mixed — 20 Fresh Random Questions (145 Bank)
-      </button>
-    </div>
-  </section>
-
-  <!-- SCREEN 3: CLEAN ONE-QUESTION-AT-A-TIME QUIZ (WITH SPLIT-SCREEN READING PASSAGE) -->
-  <section id="quizScreen" class="screen quiz-screen">
-    <div id="quizWrap" class="quiz-wrap">
-      <header class="quiz-header">
-        <div class="nav-btns">
-          <button id="backTopicsBtn" class="btn btn-icon btn-home" title="Choose Another Section">← Sections</button>
-          <button id="backUnitsBtn" class="btn btn-icon btn-home" title="Choose Another Unit">🏠 Units</button>
-        </div>
-        <div id="qCounter" class="q-counter">Question 1 / 15</div>
-        <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
-        <div id="scorePill" class="score-pill">⭐ Score: 0</div>
-        <div class="utility-btns">
-          <button id="themeBtn2" class="btn btn-icon theme-toggle-short" title="Light / Dark Mode">☀️</button>
-          <button id="soundBtn2" class="btn btn-icon sound-toggle" title="Sound On / Off">🔊</button>
-          <button id="fullBtn2" class="btn btn-icon full-toggle" title="Fullscreen">⛶</button>
-        </div>
-      </header>
-
-      <div class="quiz-stage">
-        <!-- LEFT PANE (SHOWN ONLY FOR READING QUESTIONS): FULL READING PASSAGE -->
-        <aside id="passagePane" class="passage-pane" aria-label="Reading Passage">
-          <div class="passage-header">
-            <div class="passage-meta">
-              <span id="passageLessonPill" class="passage-lesson-pill">📖 Lesson 1 Reading</span>
-              <span id="passageOrderPill" class="passage-order-pill" style="display: none;">Passage 1 of 2</span>
-            </div>
-            <div class="passage-tools">
-              <button id="passageFontDown" type="button" class="btn btn-icon passage-tool-btn" title="Smaller Text">A−</button>
-              <button id="passageFontUp" type="button" class="btn btn-icon passage-tool-btn" title="Larger Text">A+</button>
-              <button id="passageCollapseBtn" type="button" class="btn btn-icon passage-tool-btn passage-collapse-btn" title="Hide / Show Passage">▲ Hide</button>
-            </div>
-          </div>
-          <h2 id="passageTitle" class="passage-title"></h2>
-          <div id="passageBody" class="passage-body"></div>
-        </aside>
-
-        <!-- RIGHT COLUMN (OR FULL WIDTH FOR NON-READING): QUESTION + ANSWERS + FEEDBACK -->
-        <div class="question-column">
-          <div class="question-card">
-            <div class="topic-row">
-              <span id="unitPill" class="unit-pill">🩺 Unit 1</span>
-              <span id="topicBadge" class="topic-badge">💬 Vocabulary</span>
-              <button id="watchVideoBtn" type="button" class="btn btn-video" style="display: none;" title="Loads on demand only when clicked">🎬 Watch 3D Video</button>
-            </div>
-            <div id="questionText" class="question-text"></div>
-          </div>
-
-          <div id="answersGrid" class="answers-grid"></div>
-
-          <div id="feedbackBar" class="feedback-bar">
-            <div class="feedback-copy">
-              <h3 id="feedbackTitle"></h3>
-              <p id="feedbackText"></p>
-            </div>
-            <button id="nextBtn" class="btn btn-primary">Next Question →</button>
-          </div>
+        <div class="utility-group" role="group" aria-label="Display Controls">
+          <button id="themeBtn" type="button" class="icon-btn theme-toggle" title="Switch Dark / Light Theme" aria-label="Switch Theme"></button>
+          <button id="soundBtn" type="button" class="icon-btn sound-toggle" title="Toggle Sound Effects" aria-label="Toggle Sound"></button>
+          <button id="fullBtn" type="button" class="icon-btn full-toggle" title="Toggle Fullscreen" aria-label="Toggle Fullscreen"></button>
         </div>
       </div>
     </div>
-  </section>
+  </header>
 
-  <!-- SCREEN 4: CELEBRATION RESULTS -->
-  <section id="resultScreen" class="screen">
-    <div class="result-card">
-      <div class="trophy-icon">🏆</div>
-      <div id="starsRow" class="stars-row">⭐⭐⭐⭐⭐</div>
-      <h1 id="resultHeadline">Outstanding Work!</h1>
-      <div id="bigScore" class="big-score">15 / 15</div>
-      <p id="resultSub" class="result-sub">WE Secondary School of Applied Technology</p>
+  <main class="app-main">
+    <!-- SCREEN 1: INSTITUTIONAL HOME DASHBOARD -->
+    <section id="welcomeScreen" class="screen active">
+      <div class="container">
+        <div class="hero-band">
+          <div class="hero-copy">
+            <div class="eyebrow">Advanced English &middot; Third Year Curriculum</div>
+            <h1>Select a Curriculum Unit</h1>
+            <p class="hero-desc">Interactive assessment bank aligned strictly with the WE Third Year textbooks, featuring split-screen reading passages and on-demand 3D listening videos.</p>
+          </div>
+          <dl class="hero-metrics" aria-label="Curriculum Bank Summary">
+            <div class="metric-item">
+              <dt>Units</dt>
+              <dd>06</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Questions</dt>
+              <dd>870</dd>
+            </div>
+            <div class="metric-item">
+              <dt>Passages</dt>
+              <dd>12</dd>
+            </div>
+            <div class="metric-item">
+              <dt>3D Videos</dt>
+              <dd>10</dd>
+            </div>
+          </dl>
+        </div>
 
-      <div id="summaryGrid" class="summary-grid"></div>
+        <!-- 3x2 STRUCTURED UNIT CARDS GRID (RENDERED BY app.js) -->
+        <div id="unitGrid" class="unit-grid"></div>
 
-      <div class="result-actions">
-        <button id="playAgainBtn" class="btn btn-primary">🔄 Play Again (15 New Qs)</button>
-        <button id="changeTopicBtn" class="btn btn-secondary">📂 Change Section</button>
-        <button id="chooseAnotherBtn" class="btn btn-secondary">🏠 All Units</button>
+        <!-- ALL 6 UNITS COMPREHENSIVE ASSESSMENT CALLOUT -->
+        <button id="allMixBtn" type="button" class="mega-callout">
+          <span class="mega-callout-left">
+            <span class="mega-icon-box" id="megaIconSlot" aria-hidden="true"></span>
+            <span class="mega-copy">
+              <span class="mega-kicker">Comprehensive Review</span>
+              <span class="mega-title">All 6 Units Mega Assessment</span>
+              <span class="mega-sub">Practice by individual skill across all units or launch a 50-question comprehensive mix from the 870-question bank.</span>
+            </span>
+          </span>
+          <span class="mega-cta">
+            <span>Open Assessment</span>
+            <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </span>
+        </button>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ON-DEMAND 3D VIDEO POPUP (ZERO PRELOAD — LOADS ONLY WHEN CLICKED) -->
+    <!-- SCREEN 2: UNIT / SECTION SELECTOR -->
+    <section id="topicScreen" class="screen">
+      <div class="container">
+        <div class="breadcrumb-row">
+          <button id="backToUnitsFromTopics" type="button" class="btn-ghost">
+            <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            <span>All Units</span>
+          </button>
+          <span id="selectedUnitTag" class="status-pill">Unit 01 &middot; 145 Questions</span>
+        </div>
+
+        <div class="section-hero">
+          <h1 id="topicHeading">Choose a Section</h1>
+          <p id="topicSubtitle" class="hero-desc">Select a specific skill focus or launch a mixed round across all topics in this unit.</p>
+        </div>
+
+        <!-- 5 SKILL SECTION CARDS -->
+        <div id="topicGrid" class="topic-grid"></div>
+
+        <!-- MIXED ROUND BAR FOR SELECTED UNIT OR ALL 6 UNITS -->
+        <button id="unitMixedBtn" type="button" class="mega-callout compact-callout">
+          <span class="mega-callout-left">
+            <span class="mega-icon-box" id="unitMixedIconSlot" aria-hidden="true"></span>
+            <span class="mega-copy">
+              <span id="unitMixedTitle" class="mega-title">All Topics Mixed</span>
+              <span id="unitMixedSub" class="mega-sub">20 fresh randomized questions drawn across all 5 skills</span>
+            </span>
+          </span>
+          <span class="mega-cta">
+            <span>Start Mixed Round</span>
+            <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: FOCUSED QUIZ WORKSPACE (WITH SPLIT-SCREEN READING BOOKLET) -->
+    <section id="quizScreen" class="screen quiz-screen">
+      <div id="quizWrap" class="quiz-wrap">
+        <div class="quiz-subbar">
+          <div class="nav-btns">
+            <button id="backTopicsBtn" type="button" class="btn-ghost" title="Choose Another Section">
+              <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+              <span>Sections</span>
+            </button>
+            <button id="backUnitsBtn" type="button" class="btn-ghost" title="Choose Another Unit">
+              <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              <span>Units</span>
+            </button>
+          </div>
+
+          <div class="progress-group">
+            <div class="progress-labels">
+              <span id="qCounter" class="q-counter">Question 1 of 15</span>
+              <span id="scorePill" class="score-pill">Score: 0</span>
+            </div>
+            <div class="progress-track"><div id="progressFill" class="progress-fill"></div></div>
+          </div>
+        </div>
+
+        <div class="quiz-stage">
+          <!-- LEFT PANE (READING QUESTIONS ONLY): EDITORIAL READING BOOKLET -->
+          <aside id="passagePane" class="passage-pane" aria-label="Reading Passage">
+            <div class="passage-header">
+              <div class="passage-meta">
+                <span id="passageLessonPill" class="passage-lesson-pill">Lesson 1 Reading</span>
+                <span id="passageOrderPill" class="passage-order-pill" style="display: none;">Passage 1 of 2</span>
+              </div>
+              <div class="passage-tools">
+                <button id="passageFontDown" type="button" class="tool-btn" title="Decrease text size">A&minus;</button>
+                <button id="passageFontUp" type="button" class="tool-btn" title="Increase text size">A+</button>
+                <button id="passageCollapseBtn" type="button" class="tool-btn passage-collapse-btn" title="Hide / Show Passage">Hide</button>
+              </div>
+            </div>
+            <h2 id="passageTitle" class="passage-title"></h2>
+            <div id="passageBody" class="passage-body"></div>
+          </aside>
+
+          <!-- RIGHT COLUMN (OR CENTERED WORKSPACE): QUESTION + TACTILE CHOICES + FEEDBACK -->
+          <div class="question-column">
+            <div class="question-card">
+              <div class="topic-row">
+                <div class="pill-pair">
+                  <span id="unitPill" class="unit-pill">Unit 1</span>
+                  <span id="topicBadge" class="topic-badge">Vocabulary</span>
+                </div>
+                <button id="watchVideoBtn" type="button" class="btn-video" style="display: none;" title="Loads on demand only when clicked">
+                  <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                  <span>Watch 3D Video</span>
+                </button>
+              </div>
+              <div id="questionText" class="question-text"></div>
+            </div>
+
+            <div id="answersGrid" class="answers-grid"></div>
+
+            <div id="feedbackBar" class="feedback-bar" aria-live="polite">
+              <div class="feedback-copy">
+                <h3 id="feedbackTitle"></h3>
+                <p id="feedbackText"></p>
+              </div>
+              <button id="nextBtn" type="button" class="btn-primary">
+                <span id="nextBtnLabel">Next Question</span>
+                <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: EDITORIAL ASSESSMENT SUMMARY / RESULTS -->
+    <section id="resultScreen" class="screen">
+      <div class="result-card">
+        <div class="result-emblem" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+        </div>
+        <div id="starsRow" class="stars-row" aria-label="Rating"></div>
+        <h1 id="resultHeadline">Outstanding Work</h1>
+        <p id="resultSub" class="result-sub">WE Secondary School &middot; Unit 1 &middot; Vocabulary</p>
+
+        <div class="score-display">
+          <div id="bigScore" class="big-score">15 / 15</div>
+          <div id="scorePercent" class="score-percent">100% Accuracy</div>
+        </div>
+
+        <div id="summaryGrid" class="summary-grid"></div>
+
+        <div class="result-actions">
+          <button id="playAgainBtn" type="button" class="btn-primary">Play Again</button>
+          <button id="changeTopicBtn" type="button" class="btn-secondary">Change Section</button>
+          <button id="chooseAnotherBtn" type="button" class="btn-secondary">All Units</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ON-DEMAND 3D VIDEO THEATER MODAL (ZERO PRELOAD — LOADS ONLY WHEN CLICKED) -->
   <div id="videoModal" class="video-modal" role="dialog" aria-modal="true" aria-labelledby="videoTitle">
     <div class="video-box">
-      <h3 id="videoTitle">3D Listening Video</h3>
-      <div id="videoStatus" class="video-status" aria-live="polite" style="display: none;"></div>
+      <div class="video-head">
+        <h3 id="videoTitle">3D Listening Video</h3>
+        <div id="videoStatus" class="video-status" aria-live="polite" style="display: none;"></div>
+      </div>
       <video id="videoPlayer" controls playsinline preload="none"></video>
       <div class="video-actions">
-        <button id="videoFullBtn" type="button" class="btn">⛶ Fullscreen</button>
-        <button id="closeVideoBtn" type="button" class="btn btn-primary" style="font-size:1rem; padding:12px 24px;">✓ Back to Question</button>
+        <button id="videoFullBtn" type="button" class="btn-secondary">Fullscreen</button>
+        <button id="closeVideoBtn" type="button" class="btn-primary">Back to Question</button>
       </div>
     </div>
   </div>
 
-  <!-- ALL 6 UNITS QUESTION BANKS (870 UNIQUE QUESTIONS + 12 READING PASSAGES + 10 3D VIDEOS) -->
-  <script src="data/unit1.js?v=10"></script>
-  <script src="data/unit2.js?v=10"></script>
-  <script src="data/unit3.js?v=10"></script>
-  <script src="data/unit4.js?v=10"></script>
-  <script src="data/unit5.js?v=10"></script>
-  <script src="data/unit6.js?v=10"></script>
-  <script src="app.js?v=10"></script>
+  <!-- ALL 6 UNITS QUESTION BANKS (870 TEXTBOOK-VERIFIED QUESTIONS + 12 READING PASSAGES + 10 3D VIDEOS) -->
+  <script src="data/unit1.js?v=11"></script>
+  <script src="data/unit2.js?v=11"></script>
+  <script src="data/unit3.js?v=11"></script>
+  <script src="data/unit4.js?v=11"></script>
+  <script src="data/unit5.js?v=11"></script>
+  <script src="data/unit6.js?v=11"></script>
+  <script src="app.js?v=11"></script>
 </body>
 </html>

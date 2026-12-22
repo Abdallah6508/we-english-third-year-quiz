@@ -1,7 +1,8 @@
 /* ============================================================================
    WE English Third Year — Unified 6-Unit & 5-Section Anti-Repeat Quiz Engine
-   870-Question Bank (6 Units × [50 Vocab, 50 Grammar, 15 Reading, 15 Listening, 15 Writing])
+   870-Question Textbook-Verified Bank (6 Units × [50 Vocab, 50 Grammar, 15 Reading, 15 Listening, 15 Writing])
    + 12 Built-in Curriculum Reading Passages (Split-Screen + Grouped Passage Order)
+   + 10 On-Demand 3D Listening Videos (Zero Preload)
    - Any Individual Section:     15 Fresh Random Qs / Round
    - All Topics Mixed in a Unit: 20 Fresh Random Qs (from 145 Qs)
    - Full Mega Mix (All 6 Units):50 Fresh Random Qs (from 870 Qs)
@@ -11,26 +12,51 @@
   "use strict";
 
   const $ = (id) => document.getElementById(id);
-  const SHAPES = ["▲", "◆", "●", "■"];
+  const LETTERS = ["A", "B", "C", "D"];
   const UNIT_ORDER = ["unit1", "unit2", "unit3", "unit4", "unit5", "unit6"];
-
   const CATEGORY_ORDER = ["vocabulary", "grammar", "reading", "listening", "writing"];
-  const CATEGORY_META = {
-    vocabulary: { key: "vocabulary", label: "Vocabulary & Idioms", icon: "💬", color: "#8b5cf6" },
-    grammar:    { key: "grammar",    label: "Grammar",             icon: "⚙️", color: "#f59e0b" },
-    reading:    { key: "reading",    label: "Reading",             icon: "📖", color: "#06b6d4" },
-    listening:  { key: "listening",  label: "Listening",           icon: "🎧", color: "#ec4899" },
-    writing:    { key: "writing",    label: "Writing & Skills",    icon: "✍️", color: "#10b981" }
+
+  // Crisp 1.75px stroke inline SVG icon library (100% offline, zero emoji clutter)
+  const SVG_ATTR = 'class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"';
+  const ICONS = {
+    unit1:      `<svg ${SVG_ATTR}><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/><path d="M3.22 12H9.5l.5-1 2 4.5 2-7 1.5 3.5h5.27"/></svg>`,
+    unit2:      `<svg ${SVG_ATTR}><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>`,
+    unit3:      `<svg ${SVG_ATTR}><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>`,
+    unit4:      `<svg ${SVG_ATTR}><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>`,
+    unit5:      `<svg ${SVG_ATTR}><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>`,
+    unit6:      `<svg ${SVG_ATTR}><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`,
+    vocabulary: `<svg ${SVG_ATTR}><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>`,
+    grammar:    `<svg ${SVG_ATTR}><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>`,
+    reading:    `<svg ${SVG_ATTR}><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>`,
+    listening:  `<svg ${SVG_ATTR}><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></svg>`,
+    video:      `<svg ${SVG_ATTR}><rect x="2" y="4" width="20" height="16" rx="2"/><polygon points="10 9 15 12 10 15 10 9"/></svg>`,
+    writing:    `<svg ${SVG_ATTR}><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>`,
+    layers:     `<svg ${SVG_ATTR}><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>`,
+    arrowRight: `<svg ${SVG_ATTR}><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>`,
+    sun:        `<svg ${SVG_ATTR}><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>`,
+    moon:       `<svg ${SVG_ATTR}><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>`,
+    volOn:      `<svg ${SVG_ATTR}><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`,
+    volOff:     `<svg ${SVG_ATTR}><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>`,
+    fullscreen: `<svg ${SVG_ATTR}><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>`,
+    star:       `<svg class="star-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`,
+    starFilled: `<svg class="star-ico filled" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`
   };
 
-  // Specific curriculum subtitles per unit so each section card feels tailored
+  const CATEGORY_META = {
+    vocabulary: { key: "vocabulary", label: "Vocabulary & Idioms" },
+    grammar:    { key: "grammar",    label: "Grammar" },
+    reading:    { key: "reading",    label: "Reading" },
+    listening:  { key: "listening",  label: "Listening" },
+    writing:    { key: "writing",    label: "Writing & Skills" }
+  };
+
   const UNIT_SECTION_SUBS = {
     unit1: {
       vocabulary: "Medical terms & hard-work idioms",
       grammar:    "Present Perfect Simple & Continuous",
       reading:    "Hospital Nurse & Beyond the White Coat",
       listening:  "3D Videos: Emergency Call (123) & Caring Hearts",
-      writing:    "Personal Blog Post & Shift Reports"
+      writing:    "Personal Blog Post & Shift Notes"
     },
     unit2: {
       vocabulary: "Machines, automation & idioms",
@@ -82,7 +108,6 @@
     return 15;
   }
 
-  // Fisher-Yates unbiased shuffle
   function shuffle(arr) {
     const a = arr.slice();
     for (let i = a.length - 1; i > 0; i--) {
@@ -113,10 +138,9 @@
     if (modeKey === "all") {
       return {
         key: "all",
+        number: 0,
         shortTitle: "All 6 Units",
-        title: "Units 1–6 Mega Mix",
-        emoji: "🌟",
-        accent: "#8b5cf6",
+        title: "Comprehensive Curriculum Review",
         hasVideos: true
       };
     }
@@ -134,7 +158,7 @@
         combined.push({
           ...q,
           unitKey: u.key,
-          unitBadge: modeKey === "all" ? `${u.emoji} ${u.shortTitle}` : `${u.emoji} ${u.shortTitle}: ${u.title}`,
+          unitBadge: modeKey === "all" ? u.shortTitle : `${u.shortTitle}: ${u.title}`,
           groupKey: modeKey === "all" ? u.shortTitle : q.topic
         });
       });
@@ -176,7 +200,6 @@
     return picked;
   }
 
-  // Group Reading questions consecutively by passage (shuffled group order + shuffled within each passage)
   function orderReadingByPassage(questions) {
     const groups = new Map();
     shuffle(questions).forEach((q) => {
@@ -199,7 +222,6 @@
     return result;
   }
 
-  // Anti-repeat random round builder per (modeKey, categoryKey)
   function buildFreshRound(modeKey, categoryKey = "mixed") {
     const all = getQuestionPool(modeKey, categoryKey);
     const roundSize = Math.min(getRoundSize(modeKey, categoryKey), all.length);
@@ -211,8 +233,6 @@
       return arranged.map(randomizeChoices);
     };
 
-    // If the pool size equals the round size (e.g., 15-Q Reading/Listening/Writing in a single unit),
-    // include all questions freshly shuffled (and grouped by passage for Reading) every round.
     if (all.length <= roundSize) {
       const picked = shuffle(all);
       const idSet = new Set(picked.map((q) => q.id));
@@ -252,11 +272,11 @@
 
   window.__buildFreshRound = buildFreshRound;
 
-  // Offline Web Audio API gentle sounds
+  // Offline Web Audio API refined tones
   const SFX = (() => {
     let ctx = null;
     let on = true;
-    function playTone(freq, dur, type = "triangle", vol = 0.14, delay = 0) {
+    function playTone(freq, dur, type = "triangle", vol = 0.12, delay = 0) {
       if (!on) return;
       if (!ctx) {
         const AC = window.AudioContext || window.webkitAudioContext;
@@ -278,24 +298,25 @@
       o.stop(t + dur + 0.02);
     }
     return {
+      isOn() { return on; },
       toggle() { on = !on; return on; },
-      click() { playTone(520, 0.06, "triangle", 0.08); },
+      click() { playTone(520, 0.05, "triangle", 0.06); },
       correct() {
-        playTone(523.25, 0.11, "triangle", 0.15, 0);
-        playTone(659.25, 0.11, "triangle", 0.15, 0.09);
-        playTone(783.99, 0.25, "triangle", 0.16, 0.18);
+        playTone(523.25, 0.10, "triangle", 0.12, 0);
+        playTone(659.25, 0.10, "triangle", 0.12, 0.08);
+        playTone(783.99, 0.22, "triangle", 0.13, 0.16);
       },
       wrong() {
-        playTone(250, 0.16, "sawtooth", 0.1, 0);
-        playTone(190, 0.26, "sawtooth", 0.1, 0.14);
+        playTone(240, 0.14, "sine", 0.09, 0);
+        playTone(195, 0.22, "sine", 0.09, 0.12);
       },
       win() {
-        [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, 0.22, "triangle", 0.16, i * 0.11));
+        [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, 0.2, "triangle", 0.13, i * 0.1));
       }
     };
   })();
 
-  // Confetti burst
+  // Restrained Institutional Confetti (Royal Purple, Antique Gold, Emerald, Slate)
   const Confetti = (() => {
     const canvas = $("confetti");
     const ctx = canvas.getContext("2d");
@@ -304,33 +325,33 @@
     function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
     window.addEventListener("resize", resize);
     resize();
-    function burst(n = 80) {
-      const cols = ["#8b5cf6", "#06b6d4", "#fbbf24", "#ec4899", "#10b981", "#ffffff"];
+    function burst(n = 60) {
+      const cols = ["#4f1d7a", "#c88a12", "#15803d", "#7b52ab", "#d6b15e"];
       for (let i = 0; i < n; i++) {
         parts.push({
           x: Math.random() * canvas.width,
-          y: -20 - Math.random() * 100,
-          vx: (Math.random() - 0.5) * 6,
-          vy: 3 + Math.random() * 5,
-          size: 7 + Math.random() * 6,
+          y: -16 - Math.random() * 80,
+          vx: (Math.random() - 0.5) * 4.5,
+          vy: 2.6 + Math.random() * 4.2,
+          size: 6 + Math.random() * 5,
           rot: Math.random() * 360,
-          vrot: (Math.random() - 0.5) * 10,
+          vrot: (Math.random() - 0.5) * 8,
           color: cols[i % cols.length],
-          life: 140 + Math.random() * 60
+          life: 120 + Math.random() * 50
         });
       }
       if (!raf) tick();
     }
     function tick() {
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-      parts = parts.filter((p) => p.life > 0 && p.y < canvas.height + 30);
+      parts = parts.filter((p) => p.life > 0 && p.y < canvas.height + 24);
       for (const p of parts) {
-        p.x += p.vx; p.y += p.vy; p.vy += 0.06; p.rot += p.vrot; p.life--;
+        p.x += p.vx; p.y += p.vy; p.vy += 0.05; p.rot += p.vrot; p.life--;
         ctx.save();
         ctx.translate(p.x, p.y);
         ctx.rotate((p.rot * Math.PI) / 180);
         ctx.fillStyle = p.color;
-        ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.55);
+        ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.5);
         ctx.restore();
       }
       raf = parts.length ? requestAnimationFrame(tick) : null;
@@ -347,7 +368,7 @@
   let locked = false;
   let summaryStats = {};
   let activePassageId = null;
-  let passageFontScale = 1.02;
+  let passageFontScale = 0.98;
 
   function showScreen(id) {
     document.querySelectorAll(".screen").forEach((s) => s.classList.remove("active"));
@@ -355,36 +376,63 @@
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 
-  // Screen 1: Render 6 Unit Cards
+  function syncUtilityButtons() {
+    const isDark = document.documentElement.getAttribute("data-theme") === "dark";
+    const themeBtn = $("themeBtn");
+    if (themeBtn) {
+      themeBtn.innerHTML = `${isDark ? ICONS.sun : ICONS.moon}<span>${isDark ? "Light" : "Dark"}</span>`;
+    }
+    const soundBtn = $("soundBtn");
+    if (soundBtn) {
+      soundBtn.innerHTML = SFX.isOn() ? ICONS.volOn : ICONS.volOff;
+    }
+    const fullBtn = $("fullBtn");
+    if (fullBtn) {
+      fullBtn.innerHTML = ICONS.fullscreen;
+    }
+  }
+
+  // Screen 1: Render 6 Clean Institutional Unit Cards
   function renderUnitSelector() {
     const grid = $("unitGrid");
     grid.innerHTML = "";
     UNIT_ORDER.forEach((uk) => {
       const u = window.QUIZ_UNITS[uk];
       if (!u) return;
+      const numStr = String(u.number).padStart(2, "0");
       const card = document.createElement("button");
       card.type = "button";
       card.className = "unit-card";
       card.dataset.unit = u.key;
-      card.style.setProperty("--u-accent", u.accent);
-      const videoTag = u.hasVideos ? " • 🎬 3D Videos" : "";
+      const videoBadgeHtml = u.hasVideos
+        ? `<span class="video-badge">${ICONS.video}<span>3D Video</span></span>`
+        : "";
       card.innerHTML = `
         <div class="unit-card-top">
-          <span class="unit-emoji">${u.emoji}</span>
-          <span class="unit-num-pill">${escapeHtml(u.shortTitle)}</span>
+          <div class="unit-index">
+            <span class="card-icon-wrap">${ICONS[uk] || ICONS.layers}</span>
+            <span class="unit-num-label">Unit ${numStr}</span>
+          </div>
+          <span class="count-tag">${u.questions.length} Qs</span>
         </div>
         <div class="unit-card-title">${escapeHtml(u.title)}</div>
-        <div class="unit-card-meta">
-          <span>${u.questions.length} Qs • 5 Sections${videoTag}</span>
-          <span class="unit-card-cta">Open →</span>
+        <div class="unit-card-footer">
+          <div class="card-badges">
+            <span class="meta-note">5 Sections</span>
+            ${videoBadgeHtml}
+          </div>
+          <span class="card-cta"><span>Open</span>${ICONS.arrowRight}</span>
         </div>
       `;
       card.addEventListener("click", () => openTopicSelector(u.key));
       grid.appendChild(card);
     });
+
+    $("megaIconSlot").innerHTML = ICONS.layers;
+    $("unitMixedIconSlot").innerHTML = ICONS.layers;
   }
 
-  // Screen 2: Render the 5 Sections + All Mixed Button for the Selected Unit (or All 6 Units)
+  // Screen 2: Render the 5 Skill Sections + Mixed Button
   function openTopicSelector(modeKey) {
     currentMode = modeKey;
     SFX.click();
@@ -392,8 +440,13 @@
 
     const meta = getUnitMeta(modeKey);
     const totalCount = getQuestionPool(modeKey, "mixed").length;
-    $("selectedUnitTag").textContent = `${meta.emoji} ${meta.shortTitle}: ${meta.title} • ${totalCount} Questions`;
-    $("topicHeading").textContent = modeKey === "all" ? "Choose Section (All 6 Units)" : "Choose Your Section";
+    const tagPrefix = modeKey === "all" ? "All 6 Units" : `Unit ${String(meta.number).padStart(2, "0")}`;
+    $("selectedUnitTag").textContent = `${tagPrefix} \u00B7 ${totalCount} Questions`;
+    $("topicHeading").textContent = modeKey === "all" ? "All 6 Units Assessment" : meta.title;
+    $("topicSubtitle").textContent =
+      modeKey === "all"
+        ? "Choose a skill area across the entire third-year curriculum or launch a 50-question comprehensive mix."
+        : "Choose one of the five curriculum skill sections below, or start a 20-question mixed round.";
 
     const grid = $("topicGrid");
     grid.innerHTML = "";
@@ -405,7 +458,7 @@
       const cm = CATEGORY_META[catKey];
       const pool = getQuestionPool(modeKey, catKey);
       const hasUnitVideos = Boolean(meta.hasVideos) && catKey === "listening";
-      const icon = hasUnitVideos ? "🎬" : cm.icon;
+      const iconSvg = hasUnitVideos ? ICONS.video : ICONS[catKey];
       const title = hasUnitVideos
         ? (modeKey === "all" ? "All Listening 3D" : "Listening 3D")
         : (modeKey === "all" ? `All ${cm.label}` : cm.label);
@@ -414,21 +467,32 @@
       card.type = "button";
       card.className = "unit-card";
       card.dataset.category = catKey;
-      card.style.setProperty("--u-accent", cm.color);
-      const cardMetaText =
+
+      const footerNote =
         catKey === "reading"
-          ? `${perSectionRound} Qs • With Passages`
-          : `${perSectionRound} Fresh Qs / Round`;
+          ? `${perSectionRound} Qs \u00B7 Split Passages`
+          : `${perSectionRound} Qs per round`;
+
+      const videoChip = hasUnitVideos
+        ? `<span class="video-badge">${ICONS.video}<span>On-Demand</span></span>`
+        : "";
+
       card.innerHTML = `
         <div class="unit-card-top">
-          <span class="unit-emoji">${icon}</span>
-          <span class="unit-num-pill">${pool.length} Qs</span>
+          <div class="unit-index">
+            <span class="card-icon-wrap">${iconSvg}</span>
+            <span class="unit-num-label">${escapeHtml(cm.key)}</span>
+          </div>
+          <span class="count-tag">${pool.length} Qs</span>
         </div>
         <div class="unit-card-title">${escapeHtml(title)}</div>
         <div class="unit-card-sub">${escapeHtml(subs[catKey] || "")}</div>
-        <div class="unit-card-meta">
-          <span>${cardMetaText}</span>
-          <span class="unit-card-cta">Start →</span>
+        <div class="unit-card-footer">
+          <div class="card-badges">
+            <span class="meta-note">${footerNote}</span>
+            ${videoChip}
+          </div>
+          <span class="card-cta"><span>Start</span>${ICONS.arrowRight}</span>
         </div>
       `;
       card.addEventListener("click", () => startQuiz(modeKey, catKey));
@@ -436,10 +500,14 @@
     });
 
     const mixedSize = getRoundSize(modeKey, "mixed");
-    $("unitMixedBtn").textContent =
+    $("unitMixedTitle").textContent =
       modeKey === "all"
-        ? `🌟 Full Mega Mix (All Units & Sections) — ${mixedSize} Fresh Random Questions (${totalCount} Bank)`
-        : `🌟 All Topics Mixed (${meta.shortTitle}) — ${mixedSize} Fresh Random Questions (${totalCount} Bank)`;
+        ? `Full Comprehensive Mix (${mixedSize} Questions)`
+        : `All Topics Mixed \u2014 ${meta.shortTitle} (${mixedSize} Questions)`;
+    $("unitMixedSub").textContent =
+      modeKey === "all"
+        ? `Randomly drawn without repeats across all 6 units and 5 skills (${totalCount}-question bank)`
+        : `Balanced mix across Vocabulary, Grammar, Reading, Listening, and Writing (${totalCount}-question bank)`;
 
     showScreen("topicScreen");
   }
@@ -454,7 +522,7 @@
     summaryStats = {};
     activePassageId = null;
     $("passagePane").classList.remove("collapsed");
-    $("passageCollapseBtn").textContent = "▲ Hide";
+    $("passageCollapseBtn").textContent = "Hide";
     SFX.click();
     showScreen("quizScreen");
     renderQuestion();
@@ -497,7 +565,7 @@
 
     if (activePassageId !== passage.id) {
       activePassageId = passage.id;
-      $("passageLessonPill").textContent = `📖 ${passage.lesson}`;
+      $("passageLessonPill").textContent = passage.lesson;
       $("passageTitle").textContent = passage.title;
       const body = $("passageBody");
       body.innerHTML = passage.paragraphs.map((p) => `<p>${formatPassageParagraph(p)}</p>`).join("");
@@ -505,9 +573,8 @@
       pane.classList.remove("swap-anim");
       void pane.offsetWidth;
       pane.classList.add("swap-anim");
-      // On mobile, expand automatically when switching to a brand-new passage
       pane.classList.remove("collapsed");
-      $("passageCollapseBtn").textContent = "▲ Hide";
+      $("passageCollapseBtn").textContent = "Hide";
     }
   }
 
@@ -518,15 +585,12 @@
 
     renderPassagePane(q);
 
-    $("qCounter").textContent = `Question ${index + 1} / ${roundQuestions.length}`;
+    $("qCounter").textContent = `Question ${index + 1} of ${roundQuestions.length}`;
     $("progressFill").style.width = `${(index / roundQuestions.length) * 100}%`;
-    $("scorePill").textContent = `⭐ Score: ${score}`;
+    $("scorePill").textContent = `Score: ${score}`;
 
     $("unitPill").textContent = q.unitBadge;
-
-    const badge = $("topicBadge");
-    badge.textContent = `${q.icon} ${q.topic}`;
-    badge.style.background = q.color;
+    $("topicBadge").textContent = q.topic;
 
     const videoBank = window.UNIT_VIDEOS || window.UNIT6_VIDEOS || {};
     const vidBtn = $("watchVideoBtn");
@@ -549,11 +613,11 @@
       btn.dataset.idx = i;
 
       if (q.type === "tf") {
-        btn.className = `answer-btn ${i === 0 ? "tf-true" : "tf-false"}`;
-        btn.textContent = i === 0 ? "✓ True" : "✕ False";
+        btn.className = "answer-btn tf-choice";
+        btn.innerHTML = `<span class="keycap">${i === 0 ? "T" : "F"}</span><span>${i === 0 ? "True" : "False"}</span>`;
       } else {
-        btn.className = `answer-btn c${i}`;
-        btn.innerHTML = `<span class="shape-badge">${SHAPES[i]}</span><span>${escapeHtml(text)}</span>`;
+        btn.className = "answer-btn";
+        btn.innerHTML = `<span class="keycap">${LETTERS[i]}</span><span>${escapeHtml(text)}</span>`;
       }
       btn.addEventListener("click", () => chooseAnswer(i));
       grid.appendChild(btn);
@@ -568,20 +632,18 @@
     const isCorrect = chosen === q.answer;
 
     const statName = currentMode === "all" ? q.groupKey : q.topic;
-    const statIcon = currentMode === "all" ? (window.QUIZ_UNITS[q.unitKey]?.emoji || "📘") : q.icon;
-    const statColor = currentMode === "all" ? (window.QUIZ_UNITS[q.unitKey]?.accent || q.color) : q.color;
+    const statIcon = currentMode === "all" ? (ICONS[q.unitKey] || ICONS.layers) : (ICONS[q.category] || ICONS.layers);
 
     if (!summaryStats[statName]) {
-      summaryStats[statName] = { icon: statIcon, color: statColor, correct: 0, total: 0 };
+      summaryStats[statName] = { iconSvg: statIcon, correct: 0, total: 0 };
     }
     summaryStats[statName].total++;
 
     if (isCorrect) {
       score++;
       summaryStats[statName].correct++;
-      $("scorePill").textContent = `⭐ Score: ${score}`;
+      $("scorePill").textContent = `Score: ${score}`;
       SFX.correct();
-      Confetti.burst(55);
     } else {
       SFX.wrong();
     }
@@ -600,9 +662,9 @@
 
     const bar = $("feedbackBar");
     bar.className = `feedback-bar show ${isCorrect ? "good" : "bad"}`;
-    $("feedbackTitle").textContent = isCorrect ? "🎉 Correct! Well done!" : "💡 Good try! Here's the right answer:";
+    $("feedbackTitle").textContent = isCorrect ? "Correct Answer" : "Review the Correct Answer";
     $("feedbackText").textContent = q.explanation;
-    $("nextBtn").textContent = index === roundQuestions.length - 1 ? "See Final Score 🏆" : "Next Question →";
+    $("nextBtnLabel").textContent = index === roundQuestions.length - 1 ? "View Final Results" : "Next Question";
     $("progressFill").style.width = `${((index + 1) / roundQuestions.length) * 100}%`;
   }
 
@@ -620,20 +682,22 @@
     closeVideoSilent();
     const total = roundQuestions.length;
     const ratio = score / total;
+    const pct = Math.round(ratio * 100);
     const stars = ratio >= 0.9 ? 5 : ratio >= 0.75 ? 4 : ratio >= 0.55 ? 3 : ratio >= 0.35 ? 2 : 1;
     const meta = getUnitMeta(currentMode);
     const catLabel = currentCategory === "mixed" ? "All Topics Mixed" : CATEGORY_META[currentCategory].label;
     const poolSize = getQuestionPool(currentMode, currentCategory).length;
 
-    $("starsRow").textContent = "⭐".repeat(stars) + "☆".repeat(5 - stars);
+    $("starsRow").innerHTML = ICONS.starFilled.repeat(stars) + ICONS.star.repeat(5 - stars);
     $("resultHeadline").textContent =
-      ratio >= 0.85 ? "Outstanding Work!" : ratio >= 0.6 ? "Great Job, Class!" : "Nice Effort — Let's Try Again!";
+      ratio >= 0.85 ? "Outstanding Performance" : ratio >= 0.6 ? "Well Done" : "Good Practice \u2014 Try Another Round";
     $("bigScore").textContent = `${score} / ${total}`;
-    $("resultSub").textContent = `WE Secondary School • ${meta.shortTitle} • ${catLabel}`;
+    $("scorePercent").textContent = `${pct}% Accuracy`;
+    $("resultSub").textContent = `WE Secondary School \u00B7 ${meta.shortTitle} \u00B7 ${catLabel}`;
     $("playAgainBtn").textContent =
       poolSize <= total
-        ? `🔄 Play Again (Reshuffle ${total} Qs)`
-        : `🔄 Play Again (${total} New Qs)`;
+        ? `Reshuffle Round (${total} Qs)`
+        : `Next Fresh Round (${total} New Qs)`;
 
     const summary = $("summaryGrid");
     summary.innerHTML = "";
@@ -641,20 +705,19 @@
       const tile = document.createElement("div");
       tile.className = "sum-tile";
       tile.innerHTML = `
-        <div class="s-icon">${st.icon}</div>
+        <div class="s-icon">${st.iconSvg}</div>
         <div class="s-name">${escapeHtml(name)}</div>
-        <div class="s-val" style="color:${st.color}">${st.correct} / ${st.total}</div>
+        <div class="s-val">${st.correct} / ${st.total}</div>
       `;
       summary.appendChild(tile);
     });
 
     showScreen("resultScreen");
     SFX.win();
-    Confetti.burst(160);
+    if (ratio >= 0.6) Confetti.burst(90);
   }
 
-  // On-Demand Video Popup (zero preload — only downloads when user explicitly clicks Watch 3D Video,
-  // and immediately cancels any in-flight download + frees memory when closed)
+  // On-Demand Video Theater (ZERO preload — loads only on click, immediately aborts & frees on close)
   function setVideoStatus(text, isError = false) {
     const el = $("videoStatus");
     if (!el) return;
@@ -675,53 +738,53 @@
     const box = $("videoModal").querySelector(".video-box");
     if (box) box.classList.toggle("wide", vid.aspect === "wide");
     $("videoTitle").textContent = vid.title;
-    setVideoStatus("⏳ Loading 3D video...");
+    setVideoStatus("Loading 3D video...");
     player.setAttribute("src", vid.src);
     $("videoModal").classList.add("open");
     player.play().catch(() => {});
   }
+
   function closeVideoSilent() {
     const player = $("videoPlayer");
     if (player) {
       player.pause();
       if (player.hasAttribute("src")) {
         player.removeAttribute("src");
-        player.load(); // Halts any active network download immediately
+        player.load();
       }
     }
     setVideoStatus("");
     $("videoModal").classList.remove("open");
   }
+
   function closeVideo() {
     closeVideoSilent();
     SFX.click();
   }
 
-  // Video loading state feedback
   $("videoPlayer").addEventListener("canplay", () => setVideoStatus(""));
   $("videoPlayer").addEventListener("playing", () => setVideoStatus(""));
   $("videoPlayer").addEventListener("waiting", () => {
     if ($("videoModal").classList.contains("open") && $("videoPlayer").getAttribute("src")) {
-      setVideoStatus("⏳ Buffering 3D video...");
+      setVideoStatus("Buffering video...");
     }
   });
   $("videoPlayer").addEventListener("error", () => {
     if ($("videoModal").classList.contains("open") && $("videoPlayer").getAttribute("src")) {
-      setVideoStatus("⚠️ Could not load video — check connection and try again.", true);
+      setVideoStatus("Could not load video — please check connection.", true);
     }
   });
 
-  // Utility Toggles (synced across all screens)
+  // Utility Toggles
   function toggleTheme() {
     const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
     document.documentElement.setAttribute("data-theme", next);
-    document.querySelectorAll(".theme-toggle").forEach((b) => (b.textContent = next === "dark" ? "☀️ Daylight" : "🌙 Dark"));
-    document.querySelectorAll(".theme-toggle-short").forEach((b) => (b.textContent = next === "dark" ? "☀️" : "🌙"));
+    syncUtilityButtons();
     SFX.click();
   }
   function toggleSound() {
-    const on = SFX.toggle();
-    document.querySelectorAll(".sound-toggle").forEach((b) => (b.textContent = on ? "🔊" : "🔇"));
+    SFX.toggle();
+    syncUtilityButtons();
   }
   function toggleFullscreen() {
     if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {});
@@ -730,6 +793,7 @@
   }
 
   // Bind UI Events
+  $("brandHomeBtn").addEventListener("click", goHome);
   $("allMixBtn").addEventListener("click", () => openTopicSelector("all"));
   $("backToUnitsFromTopics").addEventListener("click", goHome);
   $("unitMixedBtn").addEventListener("click", () => startQuiz(currentMode, "mixed"));
@@ -757,32 +821,32 @@
     }
   });
 
-  // Reading Passage Controls (Font Size + Mobile Collapse)
+  // Reading Passage Controls
   function applyPassageFont() {
     $("passageBody").style.setProperty("--passage-fs", `${passageFontScale.toFixed(2)}rem`);
   }
   $("passageFontUp").addEventListener("click", () => {
-    passageFontScale = Math.min(1.42, passageFontScale + 0.1);
+    passageFontScale = Math.min(1.38, passageFontScale + 0.08);
     applyPassageFont();
     SFX.click();
   });
   $("passageFontDown").addEventListener("click", () => {
-    passageFontScale = Math.max(0.84, passageFontScale - 0.1);
+    passageFontScale = Math.max(0.82, passageFontScale - 0.08);
     applyPassageFont();
     SFX.click();
   });
   $("passageCollapseBtn").addEventListener("click", () => {
     const pane = $("passagePane");
     const isCollapsed = pane.classList.toggle("collapsed");
-    $("passageCollapseBtn").textContent = isCollapsed ? "▼ Read Passage" : "▲ Hide";
+    $("passageCollapseBtn").textContent = isCollapsed ? "Show Passage" : "Hide";
     SFX.click();
   });
 
-  document.querySelectorAll(".theme-toggle, .theme-toggle-short").forEach((b) => b.addEventListener("click", toggleTheme));
-  document.querySelectorAll(".sound-toggle").forEach((b) => b.addEventListener("click", toggleSound));
-  document.querySelectorAll(".full-toggle").forEach((b) => b.addEventListener("click", toggleFullscreen));
+  $("themeBtn").addEventListener("click", toggleTheme);
+  $("soundBtn").addEventListener("click", toggleSound);
+  $("fullBtn").addEventListener("click", toggleFullscreen);
 
-  // Keyboard shortcuts (1-4 to pick answer, Enter for Next, Esc to close video)
+  // Keyboard shortcuts (1-4 or A-D to pick answer, Enter for Next, Esc to close video)
   document.addEventListener("keydown", (e) => {
     if ($("videoModal").classList.contains("open")) {
       if (e.key === "Escape") closeVideo();
@@ -794,7 +858,8 @@
       nextQuestion();
       return;
     }
-    const idx = { "1": 0, "2": 1, "3": 2, "4": 3 }[e.key];
+    const key = e.key.toLowerCase();
+    const idx = { "1": 0, "2": 1, "3": 2, "4": 3, "a": 0, "b": 1, "c": 2, "d": 3 }[key];
     const currentQ = roundQuestions[index];
     if (idx !== undefined && currentQ && idx < currentQ.options.length) chooseAnswer(idx);
   });
@@ -803,5 +868,6 @@
     return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
 
+  syncUtilityButtons();
   renderUnitSelector();
 })();
