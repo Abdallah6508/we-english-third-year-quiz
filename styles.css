@@ -143,8 +143,21 @@ button {
   gap: 12px;
   background: transparent;
   border: none;
+  border-radius: var(--radius-sm);
   text-align: left;
-  padding: 2px 0;
+  padding: 4px 6px;
+  margin-left: -6px;
+}
+
+.brand-lockup:focus:not(:focus-visible),
+button:focus:not(:focus-visible) {
+  outline: none;
+}
+
+.brand-lockup:focus-visible,
+button:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
 }
 
 .we-mark {
