@@ -272,47 +272,134 @@
 
   window.__buildFreshRound = buildFreshRound;
 
-  // Offline Web Audio API refined tones
+  // 100% Offline Studio Audio Engine:
+  // Primary: Embedded MP3 Data-URI HTMLAudioElement pool (immune to file:// CORS & AudioContext locks)
+  // Fallback: Unlocked Web Audio API harmonic synthesizer
   const SFX = (() => {
     let ctx = null;
     let on = true;
-    function playTone(freq, dur, type = "triangle", vol = 0.12, delay = 0) {
-      if (!on) return;
-      if (!ctx) {
-        const AC = window.AudioContext || window.webkitAudioContext;
-        if (AC) ctx = new AC();
-      }
-      if (!ctx) return;
-      if (ctx.state === "suspended") ctx.resume();
-      const t = ctx.currentTime + delay;
-      const o = ctx.createOscillator();
-      const g = ctx.createGain();
-      o.type = type;
-      o.frequency.setValueAtTime(freq, t);
-      g.gain.setValueAtTime(0.0001, t);
-      g.gain.exponentialRampToValueAtTime(vol, t + 0.015);
-      g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-      o.connect(g);
-      g.connect(ctx.destination);
-      o.start(t);
-      o.stop(t + dur + 0.02);
+    const VOLS = { click: 0.58, correct: 0.88, wrong: 0.82, win: 0.92 };
+    const pools = {};
+    const cursors = {};
+
+    function initPools() {
+      const bank = window.OFFLINE_SFX_DATA;
+      if (!bank || typeof Audio === "undefined") return;
+      Object.keys(bank).forEach((name) => {
+        const list = [];
+        for (let i = 0; i < 3; i++) {
+          try {
+            const a = new Audio(bank[name]);
+            a.preload = "auto";
+            a.volume = VOLS[name] || 0.8;
+            list.push(a);
+          } catch {
+            // ignore if Audio constructor unavailable (e.g. headless Node test)
+          }
+        }
+        if (list.length) {
+          pools[name] = list;
+          cursors[name] = 0;
+        }
+      });
     }
+    initPools();
+
+    function unlockWebAudio() {
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        if (!ctx) ctx = new AC();
+        if (ctx.state === "suspended") ctx.resume().catch(() => {});
+      } catch {
+        // ignore
+      }
+    }
+    window.addEventListener("pointerdown", unlockWebAudio, { once: true, passive: true });
+    window.addEventListener("keydown", unlockWebAudio, { once: true, passive: true });
+
+    function scheduleTone(freq, dur, type = "triangle", vol = 0.24, delay = 0) {
+      if (!on) return;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return;
+        if (!ctx) ctx = new AC();
+        const run = () => {
+          const t = ctx.currentTime + delay;
+          const o = ctx.createOscillator();
+          const g = ctx.createGain();
+          o.type = type;
+          o.frequency.setValueAtTime(freq, t);
+          g.gain.setValueAtTime(0.0001, t);
+          g.gain.exponentialRampToValueAtTime(vol, t + 0.012);
+          g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+          o.connect(g);
+          g.connect(ctx.destination);
+          o.start(t);
+          o.stop(t + dur + 0.02);
+        };
+        if (ctx.state === "suspended") {
+          ctx.resume().then(run).catch(() => {});
+        } else {
+          run();
+        }
+      } catch {
+        // ignore audio errors in restricted environments
+      }
+    }
+
+    function playSynthFallback(name) {
+      if (name === "click") {
+        scheduleTone(680, 0.06, "triangle", 0.20, 0);
+      } else if (name === "correct") {
+        scheduleTone(523.25, 0.14, "triangle", 0.26, 0);
+        scheduleTone(659.25, 0.14, "triangle", 0.26, 0.08);
+        scheduleTone(783.99, 0.28, "triangle", 0.28, 0.16);
+      } else if (name === "wrong") {
+        scheduleTone(311.13, 0.16, "triangle", 0.24, 0);
+        scheduleTone(246.94, 0.24, "triangle", 0.24, 0.13);
+      } else if (name === "win") {
+        [523.25, 659.25, 783.99, 987.77, 1046.5].forEach((f, i) =>
+          scheduleTone(f, 0.26, "triangle", 0.26, i * 0.09)
+        );
+      }
+    }
+
+    function playClip(name) {
+      if (!on) return;
+      const list = pools[name];
+      if (list && list.length) {
+        const idx = cursors[name] % list.length;
+        cursors[name] = idx + 1;
+        const audio = list[idx];
+        try {
+          audio.pause();
+          audio.currentTime = 0;
+          audio.volume = VOLS[name] || 0.8;
+          const p = audio.play();
+          if (p && typeof p.catch === "function") {
+            p.catch(() => playSynthFallback(name));
+          }
+          return;
+        } catch {
+          playSynthFallback(name);
+          return;
+        }
+      }
+      playSynthFallback(name);
+    }
+
     return {
       isOn() { return on; },
-      toggle() { on = !on; return on; },
-      click() { playTone(520, 0.05, "triangle", 0.06); },
-      correct() {
-        playTone(523.25, 0.10, "triangle", 0.12, 0);
-        playTone(659.25, 0.10, "triangle", 0.12, 0.08);
-        playTone(783.99, 0.22, "triangle", 0.13, 0.16);
+      toggle() {
+        on = !on;
+        if (on) playClip("click");
+        return on;
       },
-      wrong() {
-        playTone(240, 0.14, "sine", 0.09, 0);
-        playTone(195, 0.22, "sine", 0.09, 0.12);
-      },
-      win() {
-        [523.25, 659.25, 783.99, 1046.5].forEach((f, i) => playTone(f, 0.2, "triangle", 0.13, i * 0.1));
-      }
+      click() { playClip("click"); },
+      correct() { playClip("correct"); },
+      wrong() { playClip("wrong"); },
+      win() { playClip("win"); }
     };
   })();
 
@@ -385,6 +472,8 @@
     const soundBtn = $("soundBtn");
     if (soundBtn) {
       soundBtn.innerHTML = SFX.isOn() ? ICONS.volOn : ICONS.volOff;
+      soundBtn.title = SFX.isOn() ? "Sound On (Click to Mute)" : "Sound Muted (Click to Unmute)";
+      soundBtn.setAttribute("aria-label", SFX.isOn() ? "Sound On" : "Sound Muted");
     }
     const fullBtn = $("fullBtn");
     if (fullBtn) {
@@ -739,6 +828,8 @@
     if (box) box.classList.toggle("wide", vid.aspect === "wide");
     $("videoTitle").textContent = vid.title;
     setVideoStatus("Loading 3D video...");
+    player.muted = false;
+    player.volume = 1.0;
     player.setAttribute("src", vid.src);
     $("videoModal").classList.add("open");
     player.play().catch(() => {});
