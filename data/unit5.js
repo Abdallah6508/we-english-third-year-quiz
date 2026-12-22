@@ -1175,15 +1175,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Our coach persuaded the whole team __________ an extra hour before the finals.",
+      "prompt": "Samy let his friends use his bicycle. This means that he __________ them to use it. (Unit 5 p. 38)",
       "options": [
-        "to train",
-        "training",
-        "trained",
-        "train"
+        "made",
+        "allowed",
+        "forced",
+        "suggested"
       ],
-      "answer": 0,
-      "explanation": "'Persuade + person + to + infinitive' (just like 'allow', 'force', and 'enable').",
+      "answer": 1,
+      "explanation": "Official Unit 5 Lesson 3 MCQ (p. 38 Q5): 'let + person + bare inf.' has the same permission meaning as 'allow + person + to + inf.'.",
       "category": "grammar"
     },
     {
@@ -1260,15 +1260,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Successful entrepreneurs stay __________ so they welcome fresh ideas from every teammate.",
+      "prompt": "Modern smartphones are powerful __________ computers that fit easily in your hand. (Unit 5 p. 31)",
       "options": [
-        "old-fashioned",
         "pocket-sized",
-        "open-minded",
+        "old-fashioned",
+        "densely-populated",
         "time-consuming"
       ],
-      "answer": 2,
-      "explanation": "'Open-minded' is a compound adjective meaning willing to consider new perspectives.",
+      "answer": 0,
+      "explanation": "Unit 5 Lesson 3 (pp. 31, 33, 60) describes smartphones as 'pocket-sized computers'.",
       "category": "grammar"
     },
     {
@@ -1277,15 +1277,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Digital platforms enable young designers __________ with clients around the globe.",
+      "prompt": "They got the teacher __________ the instructions one more time. (Unit 5 p. 37)",
       "options": [
-        "collaborating",
-        "collaborate",
-        "to collaborate",
-        "collaborated"
+        "explain",
+        "to explain",
+        "explaining",
+        "explained"
       ],
-      "answer": 2,
-      "explanation": "'Enable + object + to + infinitive' ('enable young designers to collaborate').",
+      "answer": 1,
+      "explanation": "Official Unit 5 Lesson 3 MCQ (p. 37 Q4): active causative 'get + person + to + infinitive'.",
       "category": "grammar"
     },
     {
@@ -1516,15 +1516,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "The heavy power cut forced the remote team __________ their online meeting until evening.",
+      "prompt": "My parents __________ me finish my project before they let me watch a movie. (Unit 5 p. 38)",
       "options": [
-        "to postpone",
-        "postpone",
-        "postponed",
-        "postponing"
+        "make",
+        "get",
+        "allow",
+        "stop"
       ],
       "answer": 0,
-      "explanation": "'Force + object + to + infinitive' ('forced the team to postpone')."
+      "explanation": "Official Unit 5 Lesson 3 MCQ (p. 38 Q2): 'make + person + bare infinitive' ('make me finish')."
     },
     {
       "id": "unit5_g38",
@@ -1584,15 +1584,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "While studying at university, Karim took a __________ job at a local tech café three afternoons a week.",
+      "prompt": "Mr. Ashraf made us __________ the essay again to improve the plot. (Unit 5 p. 38)",
       "options": [
-        "part-time",
-        "part-timed",
-        "parts-time",
-        "partly-time"
+        "write",
+        "to write",
+        "writing",
+        "written"
       ],
       "answer": 0,
-      "explanation": "'Part-time' is a compound adjective describing work done for fewer hours than a standard full week."
+      "explanation": "Official Unit 5 Lesson 3 MCQ (p. 38 Q6): active 'make + object + bare infinitive' (unlike passive 'be made to + inf.')."
     },
     {
       "id": "unit5_g42",
@@ -1601,15 +1601,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "WE schools prepare __________ graduates ready to excel in modern telecommunications and AI.",
+      "prompt": "Can you tell me what has made __________ get so nervous before the workshop? (Unit 5 p. 38)",
       "options": [
-        "well-trained",
-        "good-trained",
-        "well-training",
-        "training-well"
+        "her",
+        "she",
+        "hers",
+        "herself"
       ],
       "answer": 0,
-      "explanation": "'Well-trained' (adverb + past participle) means thoroughly prepared with strong skills."
+      "explanation": "Official Unit 5 Lesson 3 MCQ (p. 38 Q8): 'make' takes an object pronoun ('made her get')."
     },
     {
       "id": "unit5_g43",
@@ -1618,15 +1618,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Companies love hiring __________ teammates who stay focused and reliable under tight deadlines.",
+      "prompt": "She got the curtains __________ yesterday afternoon. (Unit 5 p. 39)",
       "options": [
-        "hard-working",
-        "hard-worked",
-        "hardly-working",
-        "working-hard"
+        "clean",
+        "to clean",
+        "cleaned",
+        "cleaning"
       ],
-      "answer": 0,
-      "explanation": "'Hard-working' is a compound adjective meaning diligent and putting in consistent effort."
+      "answer": 2,
+      "explanation": "Official Unit 5 Lesson 3 MCQ (p. 39 Q2): passive causative 'get + thing + past participle' ('got the curtains cleaned')."
     },
     {
       "id": "unit5_g44",
@@ -1635,15 +1635,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Egypt has invested in __________ solar plants that use cutting-edge automated tracking mirrors.",
+      "prompt": "We __________ our washing machine installed last night, so now we can wash our clothes. (Unit 5 p. 39)",
       "options": [
-        "high-tech",
-        "highly-tech",
-        "high-teched",
-        "tech-high"
+        "got",
+        "made",
+        "let",
+        "allowed"
       ],
       "answer": 0,
-      "explanation": "'High-tech' is a compound adjective meaning utilizing the most advanced technology."
+      "explanation": "Official Unit 5 Lesson 3 MCQ (p. 39 Q4): past passive causative 'got + object + p.p.' ('got our washing machine installed')."
     },
     {
       "id": "unit5_g45",
@@ -1652,15 +1652,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Instead of working for a single company, Lina became a __________ graphic designer serving clients online.",
+      "prompt": "My mother has me __________ the shopping every week. (Unit 5 p. 39)",
       "options": [
-        "self-employed",
-        "self-employing",
-        "myself-employed",
-        "own-employed"
+        "do",
+        "to do",
+        "doing",
+        "done"
       ],
       "answer": 0,
-      "explanation": "'Self-employed' means working independently for yourself rather than for one employer."
+      "explanation": "Official Unit 5 Lesson 3 MCQ (p. 39 Q9): active causative 'have + person + bare infinitive' ('has me do')."
     },
     {
       "id": "unit5_g46",
@@ -1669,15 +1669,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Switching to LED lighting is a __________ upgrade that saves money every single month.",
+      "prompt": "She is getting her eyes __________ at the clinic right now. (Unit 5 p. 35)",
       "options": [
-        "cost-effective",
-        "cost-effecting",
-        "costs-effective",
-        "effective-cost"
+        "check",
+        "to check",
+        "checked",
+        "checking"
       ],
-      "answer": 0,
-      "explanation": "'Cost-effective' means giving strong results or savings relative to the money spent."
+      "answer": 2,
+      "explanation": "Unit 5 Lesson 3 Grammar Example (p. 35): present continuous passive causative 'is getting + object + p.p.'."
     },
     {
       "id": "unit5_g47",
@@ -1686,15 +1686,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "A __________ leader anticipates future trends and prepares the team early.",
+      "prompt": "Mr. Nasser sometimes allows Asmaa __________ for walks in the afternoon. (Unit 5 p. 35)",
       "options": [
-        "forward-thinking",
-        "forward-thought",
-        "forwards-thinking",
-        "thinking-forward"
+        "go",
+        "to go",
+        "going",
+        "gone"
       ],
-      "answer": 0,
-      "explanation": "'Forward-thinking' means planning ahead wisely with modern, progressive ideas."
+      "answer": 1,
+      "explanation": "Unit 5 Lesson 3 Grammar Example (p. 35): 'allow + person + to + infinitive' (compared with 'let + person + bare inf.')."
     },
     {
       "id": "unit5_g48",
@@ -1703,15 +1703,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Many international remote jobs require fluency for communicating with __________ clients.",
+      "prompt": "Many organizations get their teams __________ in problem-solving workshops. (Unit 5 p. 9)",
       "options": [
-        "English-speaking",
-        "English-spoken",
-        "England-speaking",
-        "speaking-English"
+        "participate",
+        "to participate",
+        "participated",
+        "participating"
       ],
-      "answer": 0,
-      "explanation": "'English-speaking' (noun + present participle) describes people or countries that speak English."
+      "answer": 1,
+      "explanation": "Unit 5 Lesson 1 Reading (p. 9): active causative 'get + person/team + to + infinitive' ('get their teams to participate')."
     },
     {
       "id": "unit5_g49",
@@ -1737,15 +1737,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Cloud software enables engineers in Cairo and London __________ on the same blueprint simultaneously.",
+      "prompt": "In the 2045 Cairo story (Unit 5 p. 45), Dr. Sami asked Amina: 'Let my system __________ your storytelling.'",
       "options": [
-        "to work",
-        "work",
-        "worked",
-        "working"
+        "analyze",
+        "to analyze",
+        "analyzing",
+        "analyzed"
       ],
       "answer": 0,
-      "explanation": "'Enable + object + to + infinitive' ('enables engineers to work')."
+      "explanation": "Unit 5 Lesson 4 (p. 45) & Lesson 3 Grammar (p. 35): 'let + object + bare infinitive' ('Let my system analyze')."
     },
     {
       "id": "unit5_r01",
@@ -2368,15 +2368,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Amina spoke in a gentle __________ so the children leaned forward to catch every word.",
+      "prompt": "In Unit 5's 7 Narrative Writing characteristics (p. 54), what is the purpose of 'Emotion and Voice'?",
       "options": [
-        "whisper",
-        "plot",
-        "spark",
-        "creation"
+        "To list technical specs of futuristic robots",
+        "To share the writer's feelings or thoughts so they connect with the reader",
+        "To hide all personal reactions from the audience",
+        "To replace dialogue with silent charts"
       ],
-      "answer": 0,
-      "explanation": "'Whisper' means speaking very softly using breath rather than a loud voice.",
+      "answer": 1,
+      "explanation": "Unit 5 Lesson 5 (p. 54, #7 Emotion and Voice) explains the writer shares feelings or thoughts to connect with the reader.",
       "category": "writing"
     },
     {
@@ -2385,15 +2385,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Even a __________ AI engineer realized that machines can __________ words but not human warmth.",
+      "prompt": "According to Unit 5 Lesson 5 (p. 53), Narrative Writing can be based on either __________.",
       "options": [
-        "curious / diagnose",
-        "basic / react",
-        "lonely / whisper",
-        "leading / imitate"
+        "real personal experience or imagined fiction",
+        "only legal contracts or factory manuals",
+        "only weather forecasts or sea-level charts",
+        "strictly dictionary definitions"
       ],
-      "answer": 3,
-      "explanation": "'Leading' means most important/successful, and 'imitate' means to copy someone's style or actions.",
+      "answer": 0,
+      "explanation": "Unit 5 Lesson 5 Writing Tip (p. 53) states that narrative writing tells a real story (personal experience) or an imagined one (fiction).",
       "category": "writing"
     },
     {
@@ -2519,15 +2519,15 @@ window.QUIZ_UNITS.unit5 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Which part of a narrative plot represents the moment of highest tension or turning point?",
+      "prompt": "According to Unit 5 Lesson 5 (p. 54), how is a narrative 'Plot' structured?",
       "options": [
-        "Setting",
-        "Title",
-        "Glossary",
-        "Climax"
+        "Beginning, middle, and end — often with a problem/conflict and a resolution",
+        "A bulleted list of product prices and warranties",
+        "Only statistical tables with no sequence of events",
+        "Two opposing paragraphs debating mobile phones"
       ],
-      "answer": 3,
-      "explanation": "The 'Climax' is the peak emotional turning point before the resolution.",
+      "answer": 0,
+      "explanation": "Unit 5 Lesson 5 (p. 54, #3 Plot) defines Plot as events in order — beginning, middle, and end, often with a problem/conflict and resolution.",
       "category": "writing"
     }
   ]

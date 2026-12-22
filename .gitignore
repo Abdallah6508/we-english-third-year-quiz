@@ -5,4 +5,5 @@ slide_previews/
 *.bat
 *.png
 pptx_seen_state.json
+video_posters/
 __pycache__/

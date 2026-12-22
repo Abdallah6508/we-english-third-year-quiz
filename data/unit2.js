@@ -43,7 +43,7 @@ window.QUIZ_UNITS.unit2 = {
         "In modern life, machines guide our daily routines from the very first minute we wake up. An **alarm clock** rings beside the bed, an electric **kettle** boils water for morning tea, and a bus or metro carries us to school or work—all powered by engineering. It has become nearly impossible to picture a normal day without them.",
         "Inside our homes, we rely heavily on **household appliances** such as washing machines, microwaves, and vacuum cleaners to save precious hours and lighten everyday **chores**. A recent study found that most people interact with **over five machines every single day**. Even our leisure time revolves around technology, as smartphones, laptops, and smart TVs keep us entertained and connected with loved ones.",
         "At work, machines boost both speed and precision. Office staff depend on computers to draft emails, prepare reports, and attend online meetings, while industrial robots assemble cars, pack goods, and lift heavy loads. As one factory manager observed, \"Our production has **doubled** since we introduced **automated** systems.\"",
-        "Machines also play a growing role in protecting our health. Wearable **smartwatches** monitor our heart rate, daily steps, and sleep quality, while hospitals use advanced medical scanners to detect illnesses early and plan accurate treatments.",
+        "Machines also play a growing role in protecting our health. **Smartwatches** monitor our heart rate, daily steps, and sleep quality, while hospitals use advanced medical scanners to detect illnesses early and plan accurate treatments.",
         "Yet growing reliance brings real concerns. Many fear that a major technological failure could bring modern life to a complete **standstill**, and teachers warn that some students already struggle to write accurately whenever **spellcheck** and grammar tools are switched off. While machines bring comfort and **efficiency**, we must remain **in charge** of our own choices and abilities—because **technology should serve us, not rule us**."
       ]
     }
@@ -106,15 +106,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "Modern hospitals rely on highly __________ machinery; the antonym of 'sophisticated' is __________.",
+      "prompt": "Modern hospitals rely on highly sophisticated machinery; the antonym of 'sophisticated' is __________.",
       "options": [
         "simple",
-        "complex",
         "advanced",
-        "automated"
+        "complex",
+        "modern"
       ],
       "answer": 0,
-      "explanation": "'Sophisticated' means complex and advanced; its direct antonym is 'simple' or 'naive'.",
+      "explanation": "Unit 2 Glossary (p. 50) lists 'simple / primitive / basic' as antonyms of 'sophisticated'.",
       "category": "vocabulary"
     },
     {
@@ -804,15 +804,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "Smartwatches and fitness trackers are examples of __________ technology worn on the wrist.",
+      "prompt": "The computer will not communicate properly with the printer if the correct __________ are not installed.",
       "options": [
-        "wearable",
-        "monumental",
-        "industrial",
-        "manual"
+        "chores",
+        "drivers",
+        "artifacts",
+        "kettles"
       ],
-      "answer": 0,
-      "explanation": "'Wearable' devices are smart electronics designed to be worn comfortably on the body."
+      "answer": 1,
+      "explanation": "Unit 2 Lesson 2 (pp. 23–24) defines 'drivers' as software that helps devices work properly."
     },
     {
       "id": "unit2_v46",
@@ -838,15 +838,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "A sudden minor fault or error in a computer or electronic device is called a __________.",
+      "prompt": "The IT team is working step by step to __________ the network problem before tomorrow's meeting.",
       "options": [
-        "glitch",
-        "chore",
-        "partnership",
-        "initiative"
+        "pack",
+        "troubleshoot",
+        "double",
+        "entertain"
       ],
-      "answer": 0,
-      "explanation": "A 'glitch' is a small, sudden technical malfunction in hardware or software."
+      "answer": 1,
+      "explanation": "Unit 2 Lesson 2 (pp. 23–24) defines 'troubleshoot' as fixing problems step by step."
     },
     {
       "id": "unit2_v48",
@@ -855,15 +855,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "Factory robots are __________ workers because they can run 24 hours a day without getting exhausted.",
+      "prompt": "Soap, vinegar, and cleaning supplies are everyday __________ products used at home.",
       "options": [
-        "tireless",
-        "fragile",
-        "panicked",
-        "ancient"
+        "household",
+        "offline",
+        "monumental",
+        "argumentative"
       ],
       "answer": 0,
-      "explanation": "'Tireless' means working energetically for a long time without getting tired."
+      "explanation": "Unit 2 Lesson 4 (pp. 41–42) defines 'household' as relating to a house or the people living in it ('Soap and vinegar are common household products')."
     },
     {
       "id": "unit2_v49",
@@ -1245,15 +1245,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "The technician offered __________ the broken cable free of charge.",
+      "prompt": "She informed me that my friend Haytham __________ a terrible accident while driving to North Sinai.",
       "options": [
-        "replacing",
-        "to replace",
-        "replace",
-        "replaced"
+        "has",
+        "had",
+        "will have",
+        "is having"
       ],
       "answer": 1,
-      "explanation": "Reporting verbs like 'offer', 'agree', 'refuse', and 'promise' are followed by 'to + infinitive'.",
+      "explanation": "Official Unit 2 Lesson 3 MCQ (p. 32): past reporting verb 'informed' shifts the event into Past Simple ('had').",
       "category": "grammar"
     },
     {
@@ -1262,15 +1262,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "The trainee denied __________ the emergency stop button by mistake.",
+      "prompt": "The teacher __________ the students to stop running in the corridor.",
       "options": [
-        "pressing",
-        "to press",
-        "pressed",
-        "press"
+        "ordered",
+        "said",
+        "explained",
+        "complained"
       ],
       "answer": 0,
-      "explanation": "Reporting verbs like 'deny', 'admit', and 'suggest' take V-ing ('denied pressing').",
+      "explanation": "Official Unit 2 Lesson 3 MCQ (p. 33): 'ordered + object + to + infinitive' reports a direct command.",
       "category": "grammar"
     },
     {
@@ -1364,15 +1364,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "My colleague suggested that we __________ the printer drivers before the meeting.",
+      "prompt": "The tour guide __________ the tourists not to go into the desert on their own.",
       "options": [
-        "update",
-        "updated to",
-        "updating",
-        "to update"
+        "warned",
+        "said",
+        "suggested",
+        "explained"
       ],
       "answer": 0,
-      "explanation": "'Suggest + that + subject + base verb (or should + verb)' is a key formal pattern ('suggested that we update').",
+      "explanation": "Official Unit 2 Lesson 3 MCQ (p. 33): 'warned + object + not to + infinitive' reports a safety warning.",
       "category": "grammar"
     },
     {
@@ -1467,15 +1467,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "She refused __________ the old machine until the safety inspection passed.",
+      "prompt": "In reported speech (Unit 2 p. 52), 'needn't' in a direct statement changes to __________.",
       "options": [
-        "to operate",
-        "operating",
-        "operated",
-        "operate"
+        "mustn't",
+        "didn't have to",
+        "won't have to",
+        "wasn't to"
       ],
-      "answer": 0,
-      "explanation": "'Refuse' is followed directly by 'to + infinitive' ('refused to operate')."
+      "answer": 1,
+      "explanation": "Unit 2 Grammar Table (p. 52) teaches that 'needn't' shifts to 'didn't have to' in reported statements."
     },
     {
       "id": "unit2_g35",
@@ -1603,15 +1603,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "The technician promised __________ our office printer before the presentation started.",
+      "prompt": "She admitted that her brother __________ her with her homework that afternoon.",
       "options": [
-        "to fix",
-        "fixing",
-        "fixed",
-        "fix"
+        "helps",
+        "was helping",
+        "will help",
+        "is helping"
       ],
-      "answer": 0,
-      "explanation": "'Promise' can be followed directly by 'to + infinitive' ('promised to fix')."
+      "answer": 1,
+      "explanation": "Official Unit 2 MCQ (p. 55 Q7): Present Continuous ('is helping') backshifts to Past Continuous ('was helping') with 'that afternoon'."
     },
     {
       "id": "unit2_g43",
@@ -1654,15 +1654,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "He apologized for __________ the wrong software version by mistake.",
+      "prompt": "She __________ that she had waited for more than an hour for her appointment.",
       "options": [
-        "installing",
-        "to install",
-        "installed",
-        "install"
+        "told",
+        "ordered",
+        "complained",
+        "asked"
       ],
-      "answer": 0,
-      "explanation": "'Apologize for' is followed by a gerund (V-ing): 'apologized for installing'."
+      "answer": 2,
+      "explanation": "Official Unit 2 MCQ (p. 55 Q9): 'complained that + clause' reports dissatisfaction without needing a personal object."
     },
     {
       "id": "unit2_g46",
@@ -1705,15 +1705,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Youssef agreed __________ the team troubleshoot the broken scanner after class.",
+      "prompt": "He ordered me to open the door and __________ the window.",
       "options": [
-        "to help",
-        "helping",
-        "helped",
-        "help"
+        "don't close",
+        "not closing",
+        "not to close",
+        "didn't close"
       ],
-      "answer": 0,
-      "explanation": "'Agree' takes 'to + infinitive' ('agreed to help')."
+      "answer": 2,
+      "explanation": "Unit 2 Grammar rule (p. 54): negative reported commands use 'not to + infinitive' ('and not to close the window')."
     },
     {
       "id": "unit2_g49",
@@ -2436,15 +2436,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Which sequence words help make a machine Process Description crystal clear?",
+      "prompt": "In Unit 2's Argumentative Essay guide (p. 43), which phrase is taught to introduce the opposing side?",
       "options": [
-        "Once upon a time, Happily ever after",
-        "Maybe, Never, Seldom, Barely",
-        "First, Next, Then, After that, Finally",
-        "Although, Despite, Unless, Whereas"
+        "Firstly, ...",
+        "Some people say that ...",
+        "To sum up, ...",
+        "For example, ..."
       ],
-      "answer": 2,
-      "explanation": "Step-by-step sequence connectors guide the reader cleanly through each stage of operation.",
+      "answer": 1,
+      "explanation": "Unit 2 Lesson 5 (p. 43) teaches 'Some people say that...' and 'It is argued that...' to introduce the opposite viewpoint.",
       "category": "writing"
     },
     {
@@ -2470,15 +2470,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Which of the following is the strongest thesis statement for an Argumentative Essay about classroom technology?",
+      "prompt": "Which phrase from Unit 2 Lesson 5 (p. 43) is used to state your main claim clearly in an Argumentative Essay?",
       "options": [
-        "Technology is a word in the English dictionary.",
-        "Some people like machines and some do not, maybe.",
-        "While smartphones can distract learners, guided tablet use significantly improves classroom research and collaboration.",
-        "I bought a phone last Friday."
+        "Some people say that phones are noisy.",
+        "I believe that mobile phones can support classroom learning when used responsibly.",
+        "To sum up, let us buy new kettles.",
+        "On the other hand, some students forget chargers."
       ],
-      "answer": 2,
-      "explanation": "A strong argumentative thesis takes a clear, defensible stance while acknowledging nuance.",
+      "answer": 1,
+      "explanation": "Unit 2 Lesson 5 (p. 43) teaches 'I believe that...', 'In my opinion...', and 'I think it is clear that...' to state a clear claim.",
       "category": "writing"
     },
     {
@@ -2521,15 +2521,15 @@ window.QUIZ_UNITS.unit2 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Which sentence uses passive voice cleanly to describe an industrial process?",
+      "prompt": "In the Unit 2 Lesson 5 classroom smartphones paragraph (p. 44), which linking word introduces the negative side?",
       "options": [
-        "Cotton gins are nice, in conclusion.",
-        "First, raw cotton is fed into the gin where the fibers are separated from the seeds.",
-        "Hey cotton, jump into the gin fast!",
-        "Someone maybe did cotton stuff yesterday."
+        "Firstly",
+        "For example",
+        "On the other hand",
+        "Because"
       ],
-      "answer": 1,
-      "explanation": "Present Simple Passive ('is fed', 'are separated') keeps technical process writing objective and smooth.",
+      "answer": 2,
+      "explanation": "Unit 2 p. 44 uses 'On the other hand, smartphones can be a major distraction...' to pivot to the counter-argument.",
       "category": "writing"
     }
   ]

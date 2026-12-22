@@ -835,15 +835,15 @@ window.QUIZ_UNITS.unit3 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "Which weather phrase describes very light, fine rain falling softly?",
+      "prompt": "Which weather expression from Unit 3 Lesson 2 (p. 21) means 'raining heavily'?",
       "options": [
-        "drizzling",
-        "scorching",
-        "freezing",
+        "overcast",
+        "pouring with rain",
+        "chilly",
         "foggy"
       ],
-      "answer": 0,
-      "explanation": "'Drizzling' means raining very lightly in tiny, fine drops."
+      "answer": 1,
+      "explanation": "Unit 3 p. 21 Weather Expressions Tips defines 'pouring with rain' as raining heavily."
     },
     {
       "id": "unit3_v48",
@@ -1174,15 +1174,15 @@ window.QUIZ_UNITS.unit3 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "We bought ten bottles of water, but the host already had plenty. We __________ so many!",
+      "prompt": "The alarm didn't go off last night, so it __________ have been turned off by mistake. I'm sure.",
       "options": [
-        "can't have bought",
-        "must have bought",
-        "needn't have bought",
-        "should buy"
+        "can't",
+        "must",
+        "might",
+        "shouldn't"
       ],
-      "answer": 2,
-      "explanation": "'Needn't have + p.p.' means an action was done in the past even though it turned out to be unnecessary.",
+      "answer": 1,
+      "explanation": "Official Unit 3 Lesson 3 MCQ (p. 33 #3): 'must have been + p.p.' expresses near certainty about a past passive action.",
       "category": "grammar"
     },
     {
@@ -1225,15 +1225,15 @@ window.QUIZ_UNITS.unit3 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "She __________ all morning in the garden — look how muddy her boots are!",
+      "prompt": "The lights are still on even though everyone left. Someone __________ forgotten to switch them off.",
       "options": [
-        "mustn't work",
-        "must have been working",
-        "can't work",
-        "should work"
+        "can't have",
+        "must have",
+        "shouldn't have",
+        "couldn't"
       ],
       "answer": 1,
-      "explanation": "'Must have been + V-ing' deduces a continuous recent past activity from visible evidence.",
+      "explanation": "Official Unit 3 Lesson 3 MCQ (p. 33 #8): 'must have + p.p.' shows strong logical deduction in the past.",
       "category": "grammar"
     },
     {
@@ -1301,7 +1301,7 @@ window.QUIZ_UNITS.unit3 = {
         "can't have gone"
       ],
       "answer": 1,
-      "explanation": "'Could have gone' (official Unit 3 p.34 MCQ) describes a past option that was possible but not chosen.",
+      "explanation": "'Could have + p.p.' (official Unit 3 p. 35 MCQ) expresses a past possibility or option that wasn't taken.",
       "category": "grammar"
     },
     {
@@ -1515,15 +1515,15 @@ window.QUIZ_UNITS.unit3 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "She brought three heavy winter coats to Aswan in July! She __________ them — it was 42°C!",
+      "prompt": "Maha's mother is angry with her; she __________ come home so late last night.",
       "options": [
-        "needn't have brought",
-        "must have brought",
-        "can't have brought",
-        "could have brought"
+        "should have",
+        "shouldn't have",
+        "must have",
+        "can't have"
       ],
-      "answer": 0,
-      "explanation": "'Needn't have + p.p.' means someone did something in the past that turned out to be unnecessary."
+      "answer": 1,
+      "explanation": "Official Unit 3 Lesson 3 MCQ (p. 35): 'shouldn't have + p.p.' expresses blame or regret for a past mistake."
     },
     {
       "id": "unit3_g38",
@@ -1634,15 +1634,15 @@ window.QUIZ_UNITS.unit3 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "He looks completely rested and cheerful; he __________ been staying up late worrying.",
+      "prompt": "John went to the movies last night, but he __________ at home and revised his lessons.",
       "options": [
-        "can't have",
-        "must have",
-        "should have",
-        "might have"
+        "should have stayed",
+        "can't have stayed",
+        "must stay",
+        "shouldn't stay"
       ],
       "answer": 0,
-      "explanation": "'Can't have been + V-ing' expresses logical impossibility about a recent continuous action."
+      "explanation": "Official Unit 3 Lesson 3 MCQ (p. 37 #7): 'should have + p.p.' expresses blame/regret for something that wasn't done."
     },
     {
       "id": "unit3_g45",
@@ -2418,15 +2418,15 @@ window.QUIZ_UNITS.unit3 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Why do persuasive writers often use inclusive pronouns like 'we', 'us', and 'our planet'?",
+      "prompt": "According to Unit 3 Lesson 5 (p. 49), Emotional Appeal in persuasive writing uses words that make the reader feel __________.",
       "options": [
-        "To unite the reader with the writer and create shared responsibility",
-        "To hide who wrote the article",
-        "To sound distant and uninterested",
-        "To avoid giving any statistics"
+        "bored, sleepy, or confused",
+        "fear, hope, guilt, or pride",
+        "only amused by jokes",
+        "neutral and detached"
       ],
-      "answer": 0,
-      "explanation": "Inclusive pronouns make readers feel personally involved in solving climate challenges.",
+      "answer": 1,
+      "explanation": "Unit 3 Lesson 5 (p. 49, #3 Emotional Appeal) lists fear, hope, guilt, and pride as the four target emotions.",
       "category": "writing"
     },
     {
@@ -2452,15 +2452,15 @@ window.QUIZ_UNITS.unit3 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Which persuasive technique is used in: 'Act now, cut waste, and save our children's tomorrow!'?",
+      "prompt": "According to Unit 3 Lesson 5 (p. 49), what is the exact role of a 'Call to Action' in persuasive writing?",
       "options": [
-        "Call to Action with Rule of Three",
-        "Plot Resolution",
-        "Reported Command",
-        "Past Deduction"
+        "It tells the reader what they should do after reading",
+        "It lists dictionary definitions of climate terms",
+        "It summarizes a fictional plot without any opinion",
+        "It asks the reader to ignore the problem"
       ],
       "answer": 0,
-      "explanation": "Three punchy imperative verbs deliver a memorable, motivating Call to Action.",
+      "explanation": "Unit 3 Lesson 5 (p. 49, #5 Call to Action) defines Call to Action as telling the reader what they should do after reading.",
       "category": "writing"
     },
     {

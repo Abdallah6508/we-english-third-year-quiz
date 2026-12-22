@@ -2284,15 +2284,15 @@ window.QUIZ_UNITS.unit1 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "In the Lesson 5 sample blog post 'My Unwelcome Visitor', what is the writer describing?",
+      "prompt": "In the Lesson 4 sample blog post 'My Unwelcome Visitor', what is the writer describing?",
       "options": [
-        "A personal experience recovering from a severe viral cold",
-        "A vacation at a sunny beach resort",
-        "A job interview at a tech company",
-        "A review of a new action movie"
+        "A rude neighbor who knocked loudly at midnight",
+        "A recent severe viral cold that felt like an unwanted visitor",
+        "A stray cat that wandered into the hospital ward",
+        "A surprise inspection by the hospital director"
       ],
-      "answer": 0,
-      "explanation": "'My Unwelcome Visitor' is a personal experience blog post about catching and recovering from a bad cold.",
+      "answer": 1,
+      "explanation": "In Unit 1 Lesson 4 (pp. 43–44), 'The Unwelcome Visitor' refers to a recent severe viral cold that nobody invites.",
       "category": "writing"
     },
     {
@@ -2375,7 +2375,7 @@ window.QUIZ_UNITS.unit1 = {
         "False"
       ],
       "answer": 0,
-      "explanation": "True! Lesson 5 teaches the 6-part blog framework: Title, Intro, Problem, Action, Outcome, and Conclusion.",
+      "explanation": "True! Unit 1 Lesson 4 (pp. 43–44) labels the 6-part blog post framework: Title, Introduction, Problem, Action, Outcome, and Conclusion.",
       "category": "writing"
     },
     {
@@ -2418,15 +2418,15 @@ window.QUIZ_UNITS.unit1 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "What tone is most suitable for a personal experience blog post (Unit 1 Lesson 5)?",
+      "prompt": "In Lesson 4's blog post 'My Unwelcome Visitor', how did the writer's illness first begin about two weeks earlier?",
       "options": [
-        "Rude and dismissive toward the reader",
-        "Strictly legal contract language",
-        "Engaging, personal, and friendly while staying clear and well-structured",
-        "Cold, robotic, and full of unexplained codes"
+        "With a broken arm after falling on wet stairs",
+        "With feeling a little tired and having a small cough",
+        "With a high fever immediately after drinking cold juice",
+        "With severe stomach pain from contaminated food"
       ],
-      "answer": 2,
-      "explanation": "A personal blog post connects with readers using an authentic, engaging, yet organized voice.",
+      "answer": 1,
+      "explanation": "Lesson 4 p. 43 (Introduction) explains it started about two weeks ago with feeling a little tired and a small cough.",
       "category": "writing"
     },
     {
@@ -2435,15 +2435,15 @@ window.QUIZ_UNITS.unit1 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "When writing a hospital shift handover report, why is chronological order important?",
+      "prompt": "In Lesson 3's 'Shift Note' writing task, what personal detail must the morning nurse include alongside patient updates?",
       "options": [
-        "To avoid mentioning patient names",
-        "To lengthen the report unnecessarily",
-        "To make the report sound like a fairy tale",
-        "So the next nurse clearly sees when each symptom, test, and dose occurred"
+        "The exact cost of each medication in the pharmacy",
+        "How the situation made the nurse feel",
+        "A full biography of the hospital director",
+        "The weather forecast for the coming weekend"
       ],
-      "answer": 3,
-      "explanation": "Chronological shift notes prevent medication errors and help incoming staff track patient progress.",
+      "answer": 1,
+      "explanation": "Unit 1 Lesson 3 (p. 34) explicitly requires 5 points in the shift note, ending with 'How the situation made you feel'.",
       "category": "writing"
     },
     {
@@ -2452,15 +2452,15 @@ window.QUIZ_UNITS.unit1 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Which transitional phrase works best to show sequence in a blog post about an emergency?",
+      "prompt": "In the 'Action' paragraph of Lesson 4's sample blog post, what three checks did the doctor perform?",
       "options": [
-        "On the other hand, ...",
-        "Within seconds, ...",
-        "In contrast, ...",
-        "For instance, ..."
+        "Took an X-ray, stitched the forehead, and used a flexible scope",
+        "Checked the throat, listened to the chest with a stethoscope, and took the temperature",
+        "Started CPR, checked the pulse, and called the paramedics",
+        "Ordered blood tests, gave an injection, and scheduled surgery"
       ],
       "answer": 1,
-      "explanation": "Time transitions like 'Within seconds,...', 'Next,...', and 'Finally,...' keep a personal story flowing.",
+      "explanation": "Lesson 4 p. 44 (Main Body 2: Action) states the doctor checked the throat, listened to the chest with a stethoscope, and took the temperature.",
       "category": "writing"
     },
     {
@@ -2503,15 +2503,15 @@ window.QUIZ_UNITS.unit1 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Which sentence is written in the clearest professional shift-report style?",
+      "prompt": "In Lesson 4's blog post ('Outcome' section), how long did it take before the writer started feeling much better?",
       "options": [
-        "Coffee break finished, Room 4 looks sunny today!",
-        "08:15 AM — Administered 500 mg prescribed medication to Mr. Ramy; pulse steady at 76 bpm.",
-        "Sometime in the morning I gave the nice old man a pill and he smiled.",
-        "Mr. Ramy was totally fine maybe, ask the night doctor."
+        "Within ten minutes of leaving the clinic",
+        "Slowly, after about three or four days of medicine, rest, and warm liquids",
+        "Only after spending three full weeks in a hospital bed",
+        "Immediately after drinking iced water at night"
       ],
       "answer": 1,
-      "explanation": "Time-stamped, factual, concise entries with exact dosage and vital signs represent gold-standard reporting.",
+      "explanation": "Lesson 4 p. 44 (Outcome) notes recovery happened slowly after about three or four days with medicine, rest, and warm drinks like tea.",
       "category": "writing"
     },
     {
@@ -2520,15 +2520,15 @@ window.QUIZ_UNITS.unit1 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "What is the main difference in purpose between a Personal Blog Post and a Hospital Shift Report?",
+      "prompt": "In the 'Conclusion' of Lesson 4's blog post, what key reminder did the cold experience leave the writer with?",
       "options": [
-        "There is no difference between them",
-        "A blog shares a personal story to engage public readers, while a shift report records exact clinical facts for medical staff",
-        "Both are written strictly for social media entertainment",
-        "A shift report uses emojis and jokes instead of vital signs"
+        "That people should never visit crowded clinics during winter",
+        "How important our health is, and how good it is to know doctors are there to help",
+        "That coughing at night can always be cured without rest",
+        "That blogging about daily chores is easier than studying"
       ],
       "answer": 1,
-      "explanation": "Matching tone and detail to your audience (general readers vs. clinical team) is a core writing skill.",
+      "explanation": "Lesson 4 p. 44 (Conclusion) closes by reminding the writer how important health is and how reassuring it is that doctors are there to help.",
       "category": "writing"
     }
   ]

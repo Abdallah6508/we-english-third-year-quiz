@@ -15,10 +15,21 @@ window.QUIZ_UNITS.unit4 = {
       "lesson": "Lesson 1 Reading",
       "title": "A Colorful Underwater City — Coral Reefs",
       "paragraphs": [
-        "Hidden beneath the surface of warm, **crystal-clear oceans** lies a **breathtaking** natural world known as the **coral reef**. Often described as a **\"colorful underwater city,\"** a healthy reef bustles with motion and supports thousands of diverse marine **species**, from **graceful sea turtles** gliding overhead to tiny, **brightly-colored fish** darting between coral branches. These rich **ecosystems** provide three life-saving essentials for ocean wildlife: **shelter**, **food**, and **protection** from predators.",
-        "Although coral reefs **grow slowly** over **thousands of years**, they are **surprisingly fragile** and can be damaged rapidly. Three major human-driven dangers **pose serious threats** to these natural wonders today: **pollution** (including discarded plastics), **climate change** (warming seawater), and **destructive fishing practices** such as heavy nets and anchors that crush coral walls and entangle sea turtles. When ocean conditions worsen, **corals bleach**—losing their **vivid** colors and turning stark white and **lifeless**, leaving a sad, **haunting** sight for divers.",
-        "Fortunately, dedicated **marine biologists** work **tirelessly** to protect and restore endangered reefs. Their efforts include using **non-invasive** monitoring tools, **educating local communities**, and **promoting eco-friendly tourism** where visitors admire marine life without touching corals or leaving litter behind. As the wise proverb teaches, **\"a stitch in time saves nine\"**—acting early to curb pollution prevents far greater collapse later, before living reefs become **a thing of the past**.",
-        "Some people **underestimate** the true value of coral reefs, yet they are **priceless** to humans as well as fish. Beyond supporting marine biodiversity, healthy reefs act as natural wave barriers that **protect coastal areas from fierce storms and shoreline erosion**. With **renewed effort** and **widespread awareness**, these underwater cities can recover and **thrive** again—because in the ocean, **everything is connected** and every small action **makes a difference**."
+        "Hidden beneath the surface of warm, **crystal-clear oceans** lies a **breathtaking** natural world known as the **coral reef**. Often described as a \"**colorful underwater city**,\" a healthy reef is home to graceful **sea turtles** and tiny, **brightly-colored fish** darting between coral branches. These rich **ecosystems** provide three life-saving essentials for marine life: **shelter**, **food**, and **protection**.",
+        "Although coral reefs **grow slowly** over **thousands of years**, they are **surprisingly fragile** and can be damaged rapidly. Three major dangers **pose serious threats** to these natural wonders today: **pollution**, **climate change**, and **destructive fishing practices**. When ocean conditions worsen, **corals bleach**—losing their **vivid** colors and turning **lifeless**.",
+        "Fortunately, **dedicated** **marine biologists** work **tirelessly** to protect and restore endangered reefs. Their efforts include **educating local communities** and **promoting eco-friendly tourism** so people care for the ocean responsibly. As the wise proverb teaches, \"**a stitch in time saves nine**\"—fixing a small problem early prevents it from becoming much bigger later, before living reefs become **a thing of the past**.",
+        "Some people **underestimate** the true value of coral reefs, yet they are **priceless** to humans as well as marine life. Beyond supporting ocean biodiversity, healthy reefs **protect coastal areas from storms and erosion**. With **renewed effort** and **widespread awareness**, these underwater cities can recover and **thrive** again—because in the ocean, **everything is connected** and every little action **makes a difference**."
+      ]
+    },
+    "u4_l4": {
+      "id": "u4_l4",
+      "lesson": "Lesson 4 Reading",
+      "title": "Global Climate — Sea Level Rise",
+      "paragraphs": [
+        "Rising sea levels have become one of the most urgent **phenomena** of global climate change. Scientific records show that global sea level in **2016** was approximately **82 millimeters higher** than the **1983 average**, accompanied by a **documented** increase in coastal **flooding** compared with mid-20th-century levels. Current **projections** warn of a **potential** rise between **0.2 and 2 meters by 2100**.",
+        "This rise is driven by two connected **mechanisms**. First, the **accelerated melting of glaciers and ice sheets** has been the dominant contributor over the past decade. Second, as ocean temperatures climb, **thermal expansion** causes warming seawater to take up more volume. Both processes are expected to **intensify** if global warming continues.",
+        "The human impact is **substantial**: an estimated **275 million people** currently live in low-lying coastal zones exposed to regular **inundation**, and the majority of the world's **megacities**—including major European urban centers—sit along coastlines. **Climate migration** models predict large-scale population **displacement** as vulnerable communities face repeated floods.",
+        "Although international **climate agreements** aim to **mitigate** greenhouse gas **emissions**, the pace of slowing sea level rise remains uncertain. Consequently, **adaptation** strategies are critical—including innovative engineering such as **amphibious architecture** and **large-scale coastal defense systems** in **flood-prone** regions. Both **mitigation** and **adaptation** are essential for protecting our shared future."
       ]
     }
   },
@@ -557,15 +568,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "A single healthy reef can support thousands of distinct marine __________, from clownfish to sea turtles.",
+      "prompt": "A scientist who collects and analyzes weather data to predict forecasts is a __________.",
       "options": [
-        "species",
-        "anchors",
-        "storms",
-        "currents"
+        "meteorologist",
+        "activist",
+        "fisherman",
+        "architect"
       ],
       "answer": 0,
-      "explanation": "'Species' refers to distinct groups of living organisms of the same biological kind."
+      "explanation": "Unit 4 Lesson 2 (pp. 21–25) defines a 'meteorologist' as an expert who predicts weather based on scientific data."
     },
     {
       "id": "unit4_v33",
@@ -625,15 +636,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "Catching fish faster than ocean populations can naturally reproduce is called __________.",
+      "prompt": "A group with little power or voice in society is often described in Unit 4 (p. 25) as __________.",
       "options": [
-        "overfishing",
-        "conservation",
-        "bleaching",
-        "adaptation"
+        "magnificent",
+        "marginalized",
+        "optimistic",
+        "amphibious"
       ],
-      "answer": 0,
-      "explanation": "'Overfishing' means catching too many fish, depleting marine populations."
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 2 MCQ (p. 25 Q1): 'marginalized' describes a group with little power or voice in society."
     },
     {
       "id": "unit4_v37",
@@ -642,15 +653,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "The natural underwater home where a coral or sea turtle lives and feeds is its __________.",
+      "prompt": "A person with limited protection from harm or danger is considered __________ (Unit 4 p. 25).",
       "options": [
-        "habitat",
-        "monument",
-        "forecast",
-        "shelterless"
+        "vulnerable",
+        "scorching",
+        "profound",
+        "vivid"
       ],
       "answer": 0,
-      "explanation": "A 'habitat' is the natural environment in which a plant or animal normally lives."
+      "explanation": "Official Unit 4 Lesson 2 MCQ (p. 25 Q3): 'vulnerable' means having limited protection from harm."
     },
     {
       "id": "unit4_v38",
@@ -727,15 +738,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "A shark or barracuda that hunts smaller reef fish for food is an ocean __________.",
+      "prompt": "Losing one's home because of a climate disaster or flooding is known as __________ (Unit 4 p. 47).",
       "options": [
-        "predator",
-        "polyp",
-        "biologist",
-        "plankton"
+        "displacement",
+        "commitment",
+        "entertainment",
+        "expansion"
       ],
       "answer": 0,
-      "explanation": "A 'predator' is an animal that naturally hunts and eats other animals."
+      "explanation": "Official Unit 4 Lesson 4 MCQ (p. 47 Q2): 'displacement' means losing one's home due to conflict or disaster."
     },
     {
       "id": "unit4_v43",
@@ -744,15 +755,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "Tiny microscopic ocean organisms that drift in seawater and form the base of the marine food chain are __________.",
+      "prompt": "When a policy or climate plan has already been put into action, it has been __________ (Unit 4 p. 47).",
       "options": [
-        "plankton",
-        "reefs",
-        "anchors",
-        "currents"
+        "underestimated",
+        "implemented",
+        "bleached",
+        "prolonged"
       ],
-      "answer": 0,
-      "explanation": "'Plankton' are tiny drifting marine organisms essential to ocean food webs and carbon absorption."
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 4 MCQ (p. 47 Q1): 'implemented' means put into action or carried out."
     },
     {
       "id": "unit4_v44",
@@ -761,15 +772,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "The tiny living sea animals that slowly build coral reef skeletons over thousands of years are coral __________.",
+      "prompt": "Something large and important in size, amount, or value is described as __________ (Unit 4 p. 47).",
       "options": [
-        "polyps",
-        "turtles",
-        "whales",
-        "gills"
+        "fragile",
+        "chilly",
+        "substantial",
+        "overcast"
       ],
-      "answer": 0,
-      "explanation": "'Polyps' are the tiny living organisms whose limestone skeletons form coral reefs."
+      "answer": 2,
+      "explanation": "Official Unit 4 Lesson 4 MCQ (p. 47 Q4): 'substantial' describes something large or important in size, amount, or value."
     },
     {
       "id": "unit4_v45",
@@ -795,15 +806,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "A protected marine __________ is a safe reserve where endangered sea turtles and dolphins cannot be hunted.",
+      "prompt": "Someone who expects the worst possible outcome about climate change is __________ (Unit 4 p. 25).",
       "options": [
-        "sanctuary",
-        "erosion",
-        "hazard",
-        "standstill"
+        "pessimistic",
+        "dedicated",
+        "non-invasive",
+        "sustainable"
       ],
       "answer": 0,
-      "explanation": "A 'sanctuary' is a legally protected natural reserve where wildlife is kept safe."
+      "explanation": "Official Unit 4 Lesson 2 MCQ (p. 25 Q2): 'pessimistic' describes someone expecting the worst possible outcome."
     },
     {
       "id": "unit4_v47",
@@ -1049,15 +1060,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "The snorkelers were truly __________ when they saw a giant sea turtle glide past them.",
+      "prompt": "You haven't eaten anything since morning; you __________ be hungry. (Unit 4 p. 32)",
       "options": [
-        "amazing",
-        "amaze",
-        "amazement",
-        "amazed"
+        "must",
+        "can't",
+        "shouldn't",
+        "might not"
       ],
-      "answer": 3,
-      "explanation": "Past-participle adjectives ending in '-ed' ('amazed') describe how a PERSON feels!",
+      "answer": 0,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 32 Q1): 'must + base verb' expresses present logical certainty.",
       "category": "grammar"
     },
     {
@@ -1066,15 +1077,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Watching glowing jellyfish in the deep sea is a truly __________ experience.",
+      "prompt": "There is no food in the fridge. She __________ have gone shopping this morning. (Unit 4 p. 32)",
       "options": [
-        "fascinating",
-        "fascination",
-        "fascinate",
-        "fascinated"
+        "must",
+        "can't",
+        "should",
+        "may"
       ],
-      "answer": 0,
-      "explanation": "Present-participle adjectives ending in '-ing' ('fascinating') describe the THING causing the feeling!",
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 32 Q4): 'can't have + p.p.' expresses certainty that something did NOT happen in the past.",
       "category": "grammar"
     },
     {
@@ -1083,15 +1094,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "After cleaning plastic off the beach for five hours, the volunteers felt completely __________.",
+      "prompt": "The garden looks wet. It __________ have rained last night. (Unit 4 p. 32)",
       "options": [
-        "exhausting",
-        "exhausted",
-        "exhaustion",
-        "exhaust"
+        "can't",
+        "must",
+        "shouldn't",
+        "couldn't"
       ],
       "answer": 1,
-      "explanation": "Use '-ed' ('exhausted') for the volunteers' feeling, and '-ing' ('exhausting') for the work itself.",
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 32 Q5): wet ground gives strong evidence, so 'must have + p.p.' is used.",
       "category": "grammar"
     },
     {
@@ -1100,15 +1111,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Hundreds of __________ fish darted between the purple coral branches.",
+      "prompt": "They __________ left early because their bags are already gone. (Unit 4 p. 32)",
       "options": [
-        "color-brighted",
-        "bright-coloring",
-        "brightly-colored",
-        "brightly-color"
+        "must have",
+        "can't have",
+        "shouldn't have",
+        "might not"
       ],
-      "answer": 2,
-      "explanation": "'Brightly-colored' (adverb + past participle) is an official compound adjective from Unit 4 Lesson 1!",
+      "answer": 0,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 32 Q7): 'must have + p.p.' deduces a near-certain past action.",
       "category": "grammar"
     },
     {
@@ -1117,15 +1128,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Coral reefs flourish in warm, __________ ocean water where sunlight reaches the seabed.",
+      "prompt": "She __________ be at home right now; all her lights are off and the door is locked. (Unit 4 p. 33)",
       "options": [
-        "crystal-cleared",
-        "clearing-crystal",
-        "clear-crystaled",
-        "crystal-clear"
+        "must",
+        "can't",
+        "should",
+        "may"
       ],
-      "answer": 3,
-      "explanation": "'Crystal-clear' (Unit 4 Lesson 1) is a compound adjective meaning completely transparent and pure.",
+      "answer": 1,
+      "explanation": "Unit 4 Lesson 3 (p. 33 Present Deduction): 'can't + base verb' shows certainty that something is NOT true now.",
       "category": "grammar"
     },
     {
@@ -1134,15 +1145,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Scientists launched a __________ submarine to film creatures living 3,000 meters below the surface.",
+      "prompt": "You __________ be exhausted after working outdoors all day in the scorching heat. (Unit 4 p. 33)",
       "options": [
-        "deeply-sea",
-        "deepest-sealing",
-        "deep-sea",
-        "sea-deeped"
+        "can't",
+        "must",
+        "shouldn't",
+        "might not"
       ],
-      "answer": 2,
-      "explanation": "'Deep-sea' is a hyphenated compound adjective modifying 'submarine'.",
+      "answer": 1,
+      "explanation": "Unit 4 Lesson 3 (p. 33 Present Deduction): 'must + base verb' expresses strong present certainty.",
       "category": "grammar"
     },
     {
@@ -1151,15 +1162,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "The documentary about coral bleaching was so __________ that several students nearly cried.",
+      "prompt": "The coastal streets are flooded. There __________ been a heavy storm last night. (Unit 4 p. 33)",
       "options": [
-        "moved",
-        "movement",
-        "moving",
-        "move"
+        "must have",
+        "can't have",
+        "should have",
+        "shouldn't have"
       ],
-      "answer": 2,
-      "explanation": "Use the '-ing' participle ('moving') to describe a film or story that stirs emotions.",
+      "answer": 0,
+      "explanation": "Unit 4 Lesson 3 (p. 33 Past Deduction): flooded streets are clear evidence for 'must have been'.",
       "category": "grammar"
     },
     {
@@ -1168,15 +1179,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "The Red Sea is a __________ diving destination visited by eco-tourists from every continent.",
+      "prompt": "Judy was very lucky. She __________ herself when she fell, but she is completely fine. (Unit 4 p. 34)",
       "options": [
-        "world-faming",
-        "famous-world",
-        "world-famous",
-        "fame-worlded"
+        "must have hurt",
+        "could have hurt",
+        "can't have hurt",
+        "should have hurt"
       ],
-      "answer": 2,
-      "explanation": "'World-famous' is a compound adjective placed before the noun 'diving destination'.",
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 34 Q3): 'could have + p.p.' shows a past possibility that fortunately did not happen.",
       "category": "grammar"
     },
     {
@@ -1253,15 +1264,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "The children looked genuinely __________ as the marine biologist showed them live coral photos.",
+      "prompt": "'I shouldn't have eaten so much.' What does this sentence mean? (Unit 4 p. 34)",
       "options": [
-        "interesting",
-        "interestingly",
-        "interest",
-        "interested"
+        "I didn't eat anything and feel hungry",
+        "I ate too much and I regret it now",
+        "I might eat dinner later tonight",
+        "I wasn't allowed to eat at all"
       ],
-      "answer": 3,
-      "explanation": "Use '-ed' participle adjectives ('interested') to describe a person's feeling.",
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 34 Q4): 'shouldn't have + p.p.' expresses regret about a past action.",
       "category": "grammar"
     },
     {
@@ -1270,15 +1281,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Cleaning up an oil spill in rough ocean waves is an __________ rescue operation.",
+      "prompt": "I regret arriving late for the lecture. I __________ on time. (Unit 4 p. 34)",
       "options": [
-        "exhausting",
-        "exhaust",
-        "exhausted",
-        "exhaustion"
+        "should have come",
+        "can't have come",
+        "shouldn't have come",
+        "must come"
       ],
       "answer": 0,
-      "explanation": "Use '-ing' participle adjectives ('exhausting') to describe an activity or task that causes tiredness.",
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 34 Q6): 'should have + p.p.' expresses regret for failing to do the right thing.",
       "category": "grammar"
     },
     {
@@ -1287,15 +1298,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Coral reefs are __________ structures that take thousands of years to form.",
+      "prompt": "She was very angry with him. He __________ have talked to her in that rude way. (Unit 4 p. 34)",
       "options": [
-        "slowly-grew",
-        "slow-grew",
-        "slow-growing",
-        "growing-slow"
+        "must",
+        "shouldn't",
+        "could",
+        "may"
       ],
-      "answer": 2,
-      "explanation": "'Slow-growing' is a hyphenated compound adjective placed before the noun 'structures'.",
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 34 Q7): 'shouldn't have + p.p.' expresses blame for rude past behavior.",
       "category": "grammar"
     },
     {
@@ -1304,15 +1315,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "The students felt deeply __________ after seeing photos of turtles trapped in plastic nets.",
+      "prompt": "__________ leave matters get worse — we need to act immediately. (Unit 4 p. 34)",
       "options": [
-        "shocked",
-        "shock",
-        "shocks",
-        "shocking"
+        "Let's not",
+        "Mustn't",
+        "Can't have",
+        "Shouldn't have"
       ],
       "answer": 0,
-      "explanation": "'-ed' ('shocked') describes the students' emotional reaction; '-ing' ('shocking') describes the photos.",
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 34 Q8): 'Let's not + base verb' makes a negative suggestion.",
       "category": "grammar"
     },
     {
@@ -1321,15 +1332,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Divers spotted a __________ whale swimming peacefully near the surface of the bay.",
+      "prompt": "I __________ have taken a taxi to the stadium last Friday, but I chose to ride my bike. (Unit 4 p. 34)",
       "options": [
-        "ten-meters",
-        "tens-meter",
-        "meter-ten",
-        "ten-meter"
+        "must",
+        "could",
+        "can't",
+        "shouldn't"
       ],
-      "answer": 3,
-      "explanation": "In number + unit compound adjectives before a noun, the unit stays SINGULAR ('a ten-meter whale').",
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 34 Q5): 'could have + p.p.' expresses an available past option not taken.",
       "category": "grammar"
     },
     {
@@ -1385,207 +1396,207 @@ window.QUIZ_UNITS.unit4 = {
     },
     {
       "id": "unit4_g31",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Swimming beside a giant manta ray for the first time was a truly __________ adventure!",
+      "prompt": "In Unit 4's Grammar Table (p. 31), which modal expresses around 30% (very uncertain) possibility?",
       "options": [
-        "thrilling",
-        "thrilled",
-        "thrill",
-        "thrills"
+        "must",
+        "can't",
+        "might",
+        "should"
       ],
-      "answer": 0,
-      "explanation": "Use an '-ing' participle adjective ('thrilling') to describe the thing/experience causing the feeling."
+      "answer": 2,
+      "explanation": "Unit 4 p. 31 defines 'might' as ~30% possibility (more uncertain than 'may/could' at 50%)."
     },
     {
       "id": "unit4_g32",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "The students were visibly __________ when the reef rescue team freed the baby sea turtle.",
+      "prompt": "In Unit 4's Grammar Table (p. 31), which modal pair expresses around 50% possibility in the present?",
       "options": [
-        "thrilled",
-        "thrilling",
-        "thrill",
-        "thrills"
+        "must / can't",
+        "may / could",
+        "should / shouldn't",
+        "have to / mustn't"
       ],
-      "answer": 0,
-      "explanation": "Use an '-ed' participle adjective ('thrilled') to describe how people feel."
+      "answer": 1,
+      "explanation": "Unit 4 p. 31 lists 'may / could + base verb' for ~50% present possibility."
     },
     {
       "id": "unit4_g33",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "The rapid spread of coral bleaching across tropical oceans is deeply __________ to scientists.",
+      "prompt": "You look very tired today. You __________ gone to bed earlier last night. (Unit 4 p. 35)",
       "options": [
-        "worrying",
-        "worried",
-        "worry",
-        "worries"
+        "should have",
+        "can't have",
+        "shouldn't have",
+        "must"
       ],
       "answer": 0,
-      "explanation": "'Worrying' (-ing) describes the situation that causes worry."
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 35 Q13): 'should have + p.p.' criticizes or advises about a missed past action."
     },
     {
       "id": "unit4_g34",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Many coastal fishermen are increasingly __________ about shrinking fish catches.",
+      "prompt": "You __________ him when he asked for your support yesterday. (Unit 4 p. 35)",
       "options": [
-        "worried",
-        "worrying",
-        "worry",
-        "worries"
+        "can't have helped",
+        "should have helped",
+        "shouldn't help",
+        "must help"
       ],
-      "answer": 0,
-      "explanation": "'Worried' (-ed) describes the emotional state of the fishermen."
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 35 Q14): 'should have helped' expresses blame for not helping."
     },
     {
       "id": "unit4_g35",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Plastic islands floating across the Pacific are a __________ pollution problem rather than a natural one.",
+      "prompt": "It was pouring outside yesterday. You __________ taken an umbrella with you. (Unit 4 p. 35)",
       "options": [
-        "man-made",
-        "man-making",
-        "men-made",
-        "making-man"
+        "should have",
+        "can't have",
+        "mustn't have",
+        "shouldn't"
       ],
       "answer": 0,
-      "explanation": "'Man-made' is a standard hyphenated compound adjective meaning created by humans."
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 35 Q15): 'should have taken' points out what was wiser in the past."
     },
     {
       "id": "unit4_g36",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Our marine science class took a __________ boat trip to Ras Mohammed National Park.",
+      "prompt": "Families in coastal areas __________ take precautions to stay safe during winter storms. (Unit 4 p. 35)",
       "options": [
-        "two-hour",
-        "two-hours",
-        "two hours'",
-        "twice-hour"
+        "should",
+        "can't have",
+        "must have",
+        "shouldn't have"
       ],
       "answer": 0,
-      "explanation": "Number + singular noun compound adjectives before a noun never take '-s': 'a two-hour boat trip'."
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 35 Q17): 'should + base verb' gives present/general safety advice."
     },
     {
       "id": "unit4_g37",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "The documentary showed __________ results: new corals are actually regrowing inside the protected bay!",
+      "prompt": "Authorities __________ continue running awareness campaigns to educate citizens. (Unit 4 p. 35)",
       "options": [
-        "encouraging",
-        "encouraged",
-        "encourage",
-        "encourages"
+        "should",
+        "can't",
+        "shouldn't have",
+        "might have"
       ],
       "answer": 0,
-      "explanation": "'Encouraging' (-ing) describes results that give people hope and encouragement."
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 35 Q18): 'should + base verb' gives a positive recommendation."
     },
     {
       "id": "unit4_g38",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Sharm El-Sheikh is a __________ resort celebrated for its vibrant coral reefs.",
+      "prompt": "People __________ support renewable energy to reduce pollution in their cities. (Unit 4 p. 35)",
       "options": [
-        "well-known",
-        "good-known",
-        "well-knowing",
-        "best-knowing"
+        "can't",
+        "should",
+        "must have",
+        "shouldn't have"
       ],
-      "answer": 0,
-      "explanation": "'Well-known' (adverb + past participle) is a standard compound adjective meaning famous."
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 35 Q19): 'should + base verb' expresses recommended action."
     },
     {
       "id": "unit4_g39",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Destroying coastal reefs has __________ consequences for both marine food webs and shoreline safety.",
+      "prompt": "Fishermen __________ prepared earlier for the rising waves and changes in the sea. (Unit 4 p. 35)",
       "options": [
-        "far-reaching",
-        "far-reached",
-        "further-reach",
-        "reaching-far"
+        "should have",
+        "can't have",
+        "must",
+        "shouldn't"
       ],
       "answer": 0,
-      "explanation": "'Far-reaching' is a compound adjective meaning having wide, long-term effects."
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 35 Q20): 'should have + p.p.' expresses past advice/regret."
     },
     {
       "id": "unit4_g40",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Being caught in a sudden ocean rip current can be a __________ experience for beginner swimmers.",
+      "prompt": "I can't find my textbook anywhere. I __________ it on the bus this morning. (Unit 4 p. 36)",
       "options": [
-        "terrifying",
-        "terrified",
-        "terrify",
-        "terrifies"
+        "can't have left",
+        "may have left",
+        "shouldn't leave",
+        "must leave"
       ],
-      "answer": 0,
-      "explanation": "'Terrifying' (-ing) describes an experience that causes extreme fear."
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 36 Q1): 'may have + p.p.' expresses uncertain past possibility."
     },
     {
       "id": "unit4_g41",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "The little boy felt __________ when he saw a dark shadow pass beneath the glass-bottom boat.",
+      "prompt": "She __________ gone to school today — it is Friday and the school is closed! (Unit 4 p. 36)",
       "options": [
-        "frightened",
-        "frightening",
-        "frighten",
-        "frightens"
+        "must have",
+        "can't have",
+        "should have",
+        "may have"
       ],
-      "answer": 0,
-      "explanation": "'Frightened' (-ed) describes how the boy felt."
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 36 Q2): 'can't have + p.p.' expresses impossibility in the past."
     },
     {
       "id": "unit4_g42",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "We enjoyed a relaxing afternoon along the __________ beaches of Marsa Alam.",
+      "prompt": "Tom __________ written this essay because it is in French and he doesn't speak French. (Unit 4 p. 36)",
       "options": [
-        "sun-drenched",
-        "sun-drenching",
-        "sunny-drench",
-        "drenched-sun"
+        "must have",
+        "can't have",
+        "should have",
+        "might have"
       ],
-      "answer": 0,
-      "explanation": "'Sun-drenched' (noun + past participle) is a vivid compound adjective meaning bathed in warm sunlight."
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 36 Q4): 'can't have + p.p.' states certainty that Tom did not write it."
     },
     {
       "id": "unit4_g43",
@@ -1640,37 +1651,37 @@ window.QUIZ_UNITS.unit4 = {
     },
     {
       "id": "unit4_g46",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "We __________ packed extra snorkel masks because the eco-boat already provided free gear for everyone.",
+      "prompt": "She teaches mathematics at the university. She __________ be stupid! (Unit 4 p. 36)",
       "options": [
-        "needn't have",
-        "must have",
-        "can't have",
-        "should have"
+        "must",
+        "can't",
+        "should",
+        "may"
       ],
-      "answer": 0,
-      "explanation": "'Needn't have + p.p.' shows an action we did in the past turned out to be unnecessary."
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 36 Q8): 'can't + base verb' expresses strong negative deduction in the present."
     },
     {
       "id": "unit4_g47",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Marine conservationists were __________ by how fast the new artificial reef attracted baby fish.",
+      "prompt": "Bob __________ at school today because I haven't seen him in any class. (Unit 4 p. 36)",
       "options": [
-        "surprised",
-        "surprising",
-        "surprise",
-        "surprises"
+        "can't have been",
+        "must have been",
+        "should have been",
+        "may be"
       ],
       "answer": 0,
-      "explanation": "'Surprised' (-ed) describes the conservationists' reaction."
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 36 Q10): 'can't have been' expresses strong negative past deduction."
     },
     {
       "id": "unit4_g48",
@@ -1691,20 +1702,20 @@ window.QUIZ_UNITS.unit4 = {
     },
     {
       "id": "unit4_g49",
-      "topic": "Grammar",
+      "topic": "Modal Verbs",
       "category": "grammar",
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Divers observed a __________ coral colony stretching more than thirty meters along the reef wall.",
+      "prompt": "He __________ be a very clever student; he entered the top university so easily. (Unit 4 p. 36)",
       "options": [
-        "record-breaking",
-        "record-broken",
-        "records-breaking",
-        "breaking-record"
+        "can't",
+        "must",
+        "shouldn't",
+        "might not"
       ],
-      "answer": 0,
-      "explanation": "'Record-breaking' (noun + present participle) is a standard compound adjective."
+      "answer": 1,
+      "explanation": "Official Unit 4 Lesson 3 MCQ (p. 36 Q6): 'must + base verb' expresses strong positive deduction in the present."
     },
     {
       "id": "unit4_g50",
@@ -1851,21 +1862,21 @@ window.QUIZ_UNITS.unit4 = {
     },
     {
       "id": "unit4_r08",
-      "topic": "Coral Reefs Reading",
+      "topic": "Global Climate Reading",
       "icon": "🐠",
       "color": "#06b6d4",
       "type": "mcq",
-      "prompt": "The sight of a once-colorful reef turned completely white is a sad, __________ memory for divers.",
+      "prompt": "In Unit 4 Lesson 4 ('Global Climate'), which innovative adaptation approach is mentioned for flood-prone coastal zones?",
       "options": [
-        "haunting",
-        "vivid",
-        "cheerful",
-        "magnificent"
+        "Closing all seaports permanently",
+        "Amphibious architecture and large-scale coastal defense systems",
+        "Draining the oceans with electric pumps",
+        "Moving every city into underground caves"
       ],
-      "answer": 0,
-      "explanation": "'Haunting' describes a poignant or sad memory that stays strongly in your mind.",
+      "answer": 1,
+      "explanation": "Unit 4 Lesson 4 (p. 42 & p. 43 T/F Q4) highlights amphibious architecture and large-scale coastal defense systems as adaptation strategies.",
       "category": "reading",
-      "passage": "u4_l1"
+      "passage": "u4_l4"
     },
     {
       "id": "unit4_r09",
@@ -1973,21 +1984,21 @@ window.QUIZ_UNITS.unit4 = {
     },
     {
       "id": "unit4_y10",
-      "topic": "Coral Reefs Reading",
+      "topic": "Global Climate Reading",
       "icon": "🐠",
       "color": "#06b6d4",
       "type": "mcq",
-      "prompt": "Why do scientists favor 'non-invasive' underwater cameras and tagging sensors?",
+      "prompt": "According to Unit 4 Lesson 4 ('Global Climate'), how much higher was global sea level in 2016 compared with the 1983 average?",
       "options": [
-        "They break coral branches for souvenirs",
-        "They capture sharks to put in city pools",
-        "They collect accurate marine data without hurting or stressing delicate sea creatures",
-        "They make ocean water warmer"
+        "Approximately 82 millimeters higher",
+        "Approximately 5 meters higher",
+        "Unchanged since 1983",
+        "Lower by 20 millimeters"
       ],
-      "answer": 2,
-      "explanation": "Non-invasive research respects marine life while advancing conservation science.",
+      "answer": 0,
+      "explanation": "Unit 4 Lesson 4 (p. 41 & p. 43 Q2) states that global sea level in 2016 was approximately 82 mm higher than the 1983 average.",
       "category": "reading",
-      "passage": "u4_l1"
+      "passage": "u4_l4"
     },
     {
       "id": "unit4_o01",
@@ -2046,15 +2057,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "🌊",
       "color": "#ec4899",
       "type": "mcq",
-      "prompt": "International ocean agreements aim to __________ carbon emissions and slow sea-level rise.",
+      "prompt": "According to Unit 4 Lesson 4, international climate agreements aim to __________ greenhouse gas emissions.",
       "options": [
-        "disrupt",
         "accelerate",
         "mitigate",
-        "bleach"
+        "disrupt",
+        "underestimate"
       ],
-      "answer": 2,
-      "explanation": "'Mitigate' means to make something harmful less severe, painful, or serious.",
+      "answer": 1,
+      "explanation": "Unit 4 Lesson 4 (p. 42) states that international climate agreements aim to mitigate greenhouse gas emissions.",
       "category": "listening"
     },
     {
@@ -2144,104 +2155,104 @@ window.QUIZ_UNITS.unit4 = {
     },
     {
       "id": "unit4_y16",
-      "topic": "Oceans & Weather",
+      "topic": "Listening & Weather",
       "icon": "🌊",
       "color": "#ec4899",
       "type": "mcq",
-      "prompt": "Why do oceanographers monitor sea surface temperatures continuously via satellites?",
+      "prompt": "In Unit 4 Lesson 2's radio interview, what is the main difference between a meteorologist and a weather presenter?",
       "options": [
-        "Because satellites replace all fish in the sea",
-        "Because ocean temperatures never change",
-        "Sudden ocean warming triggers coral bleaching and accelerates thermal expansion",
-        "To find the warmest spots for dumping plastic"
+        "Only presenters study science at university",
+        "A meteorologist collects and analyzes weather data, while a presenter delivers it on TV or radio",
+        "Presenters control the rain while meteorologists film storms",
+        "There is no difference at all between the two jobs"
       ],
-      "answer": 2,
-      "explanation": "Satellite monitoring detects marine heatwaves early so conservation teams can respond.",
+      "answer": 1,
+      "explanation": "Unit 4 Lesson 2 (pp. 20–21): Tamer Mansor explains that meteorologists collect and analyze data while presenters deliver it on TV or radio.",
       "category": "listening"
     },
     {
       "id": "unit4_y17",
-      "topic": "Oceans & Weather",
+      "topic": "Listening & Weather",
       "icon": "🌊",
       "color": "#ec4899",
       "type": "mcq",
-      "prompt": "In Unit 4's learning outcomes (p.3), which giant ocean mammals are highlighted for marine conservation?",
+      "prompt": "In Unit 4 Lesson 2, how far in advance can meteorologists usually predict the weather accurately?",
       "options": [
-        "Desert foxes",
-        "Farm horses",
-        "Mountain goats",
-        "Whales"
+        "Only 2 hours ahead",
+        "5 to 7 days ahead",
+        "6 full months ahead",
+        "Exactly 10 years ahead"
       ],
-      "answer": 3,
-      "explanation": "Unit 4 p.3 specifically highlights ocean creature conservation including whales and coral reef species.",
+      "answer": 1,
+      "explanation": "Unit 4 Lesson 2 (pp. 20–21): Tamer Mansor notes weather can usually be predicted 5 to 7 days in advance.",
       "category": "listening"
     },
     {
       "id": "unit4_y18",
-      "topic": "Oceans & Weather",
+      "topic": "Listening & Weather",
       "icon": "🌊",
       "color": "#ec4899",
       "type": "mcq",
-      "prompt": "Why are whales essential to healthy ocean ecosystems?",
+      "prompt": "How does meteorologist Tamer Mansor feel about the future of climate change in Egypt (Unit 4 Lesson 2)?",
       "options": [
-        "They eat coral reefs to make water warmer",
-        "They build concrete sea walls along beaches",
-        "They circulate nutrients that help tiny ocean plankton grow and absorb carbon",
-        "They live only in freshwater rivers"
+        "Completely carefree because summers are cooling",
+        "A bit pessimistic, expecting more extreme heat waves",
+        "Certain that snowstorms will replace summer heat",
+        "Uninterested in global weather trends"
       ],
-      "answer": 2,
-      "explanation": "Whales support nutrient cycling across ocean layers, keeping marine food webs thriving.",
+      "answer": 1,
+      "explanation": "Unit 4 Lesson 2 (p. 21): Tamer admits he is a bit pessimistic and expects more extreme heat waves in Egypt.",
       "category": "listening"
     },
     {
       "id": "unit4_y19",
-      "topic": "Oceans & Weather",
+      "topic": "Listening & Weather",
       "icon": "🌊",
       "color": "#ec4899",
       "type": "mcq",
-      "prompt": "What happens when excessive ocean noise from giant ships disturbs whales and dolphins?",
+      "prompt": "In Unit 4 Lesson 3 ('Climate Change and Coastal Cities'), which Egyptian coastal city is highlighted as facing rising sea risks?",
       "options": [
-        "It makes coral reefs grow twice as colorful",
-        "It disrupts their underwater communication, navigation, and feeding",
-        "It lowers coastal humidity",
-        "It helps fish sleep peacefully"
+        "Aswan",
+        "Luxor",
+        "Alexandria",
+        "Siwa"
       ],
-      "answer": 1,
-      "explanation": "Marine mammals rely on sound waves to communicate and navigate; loud shipping noise disrupts them.",
+      "answer": 2,
+      "explanation": "Unit 4 Lesson 3 (pp. 29–30) focuses on coastal cities like Alexandria threatened by melting glaciers and rising sea levels.",
       "category": "listening"
     },
     {
       "id": "unit4_y21",
-      "topic": "Oceans & Weather",
+      "topic": "Listening & Weather",
       "icon": "🌊",
       "color": "#ec4899",
       "type": "mcq",
-      "prompt": "What is the main threat posed by discarded 'ghost nets' drifting through the ocean?",
+      "prompt": "In Unit 4 Lesson 3's listening passage, what two key measures is the state taking to protect coastal cities?",
       "options": [
-        "They dissolve harmlessly in five minutes",
-        "They shield reefs from heatwaves",
-        "They purify seawater automatically",
-        "They keep trapping and entangling turtles, whales, and fish for years"
+        "Building sea walls and investing in renewable energy",
+        "Banning all boats and closing coastal schools",
+        "Moving all shops to the desert immediately",
+        "Stopping weather broadcasts during winter"
       ],
-      "answer": 3,
-      "explanation": "Abandoned fishing nets drift unseen and entangle marine wildlife relentlessly.",
+      "answer": 0,
+      "explanation": "Unit 4 Lesson 3 (p. 30) explains the state is building sea walls and investing in renewable energy, while authorities run awareness campaigns.",
       "category": "listening"
     },
     {
       "id": "unit4_y23",
-      "topic": "Oceans & Weather",
+      "topic": "Listening & Weather",
       "icon": "🌊",
       "color": "#ec4899",
       "type": "mcq",
-      "prompt": "What is a 'marine protected area' (MPA)?",
+      "prompt": "In Unit 4 Lesson 3, what do fishermen conclude about the increasingly strong waves hitting the coast?",
       "options": [
-        "A giant shopping mall built on a beach",
-        "A designated zone of ocean where fishing and pollution are restricted so wildlife can recover",
-        "A weather station on a mountain",
-        "An industrial harbor for oil tankers"
+        "The waves must have been caused by global warming",
+        "The waves are completely unrelated to storms",
+        "Sea levels have been dropping steadily",
+        "Nothing has changed in the sea for decades"
       ],
-      "answer": 1,
-      "explanation": "Marine protected areas act as safe underwater sanctuaries where reefs and fish populations rebound.",
+      "answer": 0,
+      "explanation": "Unit 4 Lesson 3 (p. 30): fishermen explain that the waves 'must have been caused by global warming' since storms 'can't have become stronger for no reason'.",
       "category": "listening"
     },
     {
@@ -2318,15 +2329,15 @@ window.QUIZ_UNITS.unit4 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "A remarkable or observable natural event like glowing plankton is called a natural __________.",
+      "prompt": "A remarkable or observable natural event — such as rising sea levels — is called a natural __________.",
       "options": [
-        "appliance",
-        "dynasty",
         "phenomenon",
-        "megacity"
+        "commitment",
+        "displacement",
+        "precaution"
       ],
-      "answer": 2,
-      "explanation": "A 'phenomenon' is a notable fact, event, or occurrence observed in nature.",
+      "answer": 0,
+      "explanation": "Unit 4 Lesson 4 (pp. 45–46) defines 'phenomenon' as an observable, often remarkable natural fact or event.",
       "category": "writing"
     },
     {
@@ -2380,121 +2391,121 @@ window.QUIZ_UNITS.unit4 = {
     },
     {
       "id": "unit4_x43",
-      "topic": "Writing & Skills",
+      "topic": "Persuasive Writing",
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "According to Unit 4's learning outcomes, what is the classic three-part structure of a short story?",
+      "prompt": "According to Unit 4's Writing Skills guide (p. 48), what are the two main purposes of Persuasive Writing?",
       "options": [
-        "Only Dialogue with no beginning or ending",
-        "Three unrelated weather reports",
-        "Title, Footnote, and Price List",
-        "Beginning (setup), Middle (conflict/climax), and End (resolution)"
+        "To tell a fairy tale and rhyme every line",
+        "To convince the reader to take action and support your opinion with reasons and evidence",
+        "To list random dates without giving any opinion",
+        "To write a private diary nobody else reads"
       ],
-      "answer": 3,
-      "explanation": "A well-paced short story follows a clear three-part arc: Beginning, Middle, and End.",
+      "answer": 1,
+      "explanation": "Unit 4 p. 48 states Persuasive Writing aims to convince the reader to take action and share your opinion supported by reasons and evidence.",
       "category": "writing"
     },
     {
       "id": "unit4_x44",
-      "topic": "Writing & Skills",
+      "topic": "Persuasive Writing",
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "When writing a polite but persuasive complaint about beach pollution to a local council, what should you include?",
+      "prompt": "Which characteristic of Persuasive Writing (Unit 4 p. 48) uses facts, examples, or statistics to back up an opinion?",
       "options": [
-        "Clear facts about the problem, its impact on marine life, and practical proposed solutions",
-        "A fictional story about outer space",
-        "Only one word: 'Bad!'",
-        "Angry insults with no specific location or details"
+        "Strong Reasons and Evidence",
+        "Rhetorical Question only",
+        "Random Opinion",
+        "Silent Ending"
       ],
       "answer": 0,
-      "explanation": "Effective persuasive complaints combine respectful tone, specific evidence, and actionable solutions.",
+      "explanation": "Unit 4 p. 48 (#2 Strong Reasons and Evidence) explains writers support their opinion with reasons, facts, examples, or statistics.",
       "category": "writing"
     },
     {
       "id": "unit4_x45",
-      "topic": "Writing & Skills",
+      "topic": "Persuasive Writing",
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Which phrase is best for opening a formal complaint letter about plastic waste on a beach?",
+      "prompt": "In Unit 4 p. 48, 'Emotional Appeal' in persuasive writing uses words that make the reader feel __________.",
       "options": [
-        "Hey buddy, fix your messy beach right now!",
-        "I am writing to express my deep concern regarding the rising plastic pollution along our coastline.",
-        "Thanks for the awesome party yesterday!",
-        "Once upon a time there was a crab."
+        "fear, hope, guilt, or pride",
+        "sleepy and indifferent",
+        "confused by technical codes",
+        "only amused by jokes"
       ],
-      "answer": 1,
-      "explanation": "Formal complaints open politely and state the exact issue immediately in the first sentence.",
+      "answer": 0,
+      "explanation": "Unit 4 p. 48 (#3 Emotional Appeal) lists fear, hope, guilt, and pride as the emotions persuasive writers evoke.",
       "category": "writing"
     },
     {
       "id": "unit4_x47",
-      "topic": "Writing & Skills",
+      "topic": "Persuasive Writing",
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Which figurative language device calls a coral reef 'a colorful underwater city'?",
+      "prompt": "Which set of words is listed under 'Persuasive Language' on Unit 4 p. 48?",
       "options": [
-        "Reported Question",
-        "Punctuation Mark",
-        "Passive Causative",
-        "Metaphor"
+        "maybe, perhaps, someday, never mind",
+        "must, should, need to, important, urgent, clearly, obviously",
+        "once upon a time, happily ever after",
+        "yesterday, last week, two years ago"
       ],
-      "answer": 3,
-      "explanation": "A metaphor directly compares two different things without using 'like' or 'as'.",
+      "answer": 1,
+      "explanation": "Unit 4 p. 48 (#4 Persuasive Language) explicitly lists 'must, should, need to, important, urgent, we all know, clearly, obviously'.",
       "category": "writing"
     },
     {
       "id": "unit4_y37",
-      "topic": "Writing & Skills",
+      "topic": "Persuasive Writing",
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "In a three-part marine short story, what is the main job of the 'Beginning' section?",
+      "prompt": "Which question from Unit 4 p. 48 is given as an example of a Rhetorical Question in persuasive writing?",
       "options": [
-        "Resolve the final mystery immediately",
-        "List bibliography citations",
-        "Give the reader a final exam",
-        "Introduce the characters, the ocean setting, and the initial situation"
+        "What time does the bus leave tomorrow?",
+        "What will happen if we do nothing?",
+        "Where did you buy your backpack?",
+        "How many pages are in this notebook?"
       ],
-      "answer": 3,
-      "explanation": "The Beginning sets the stage — introducing who, where, and when before the main conflict unfolds.",
+      "answer": 1,
+      "explanation": "Unit 4 p. 48 (#4 Persuasive Language) gives 'What will happen if we do nothing?' as the textbook example of a rhetorical question.",
       "category": "writing"
     },
     {
       "id": "unit4_y38",
-      "topic": "Writing & Skills",
+      "topic": "Persuasive Writing",
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "What is the role of the 'End' (Resolution) in a three-part short story?",
+      "prompt": "In Unit 4 p. 48, what is the exact job of the 'Call to Action' in a persuasive essay?",
       "options": [
-        "Show how the problem was solved and leave the reader with a clear reflection or message",
-        "Forget the main characters completely",
-        "Start a brand-new unrelated adventure",
-        "Repeat the opening paragraph word for word"
+        "To introduce the characters' names",
+        "To tell the reader what they should do after reading",
+        "To hide the writer's point of view",
+        "To repeat the title word for word"
       ],
-      "answer": 0,
-      "explanation": "A satisfying End resolves the conflict and reinforces the story's emotional meaning.",
+      "answer": 1,
+      "explanation": "Unit 4 p. 48 (#5 Call to Action) explains that a Call to Action tells the reader what they should do after reading.",
       "category": "writing"
     },
     {
       "id": "unit4_y41",
-      "topic": "Writing & Skills",
+      "topic": "Persuasive Writing",
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Which sentence uses a Simile (using 'like' or 'as') to describe marine life vividly?",
+      "prompt": "Which characteristic comes FIRST in Unit 4's 5-point Persuasive Writing checklist (p. 48)?",
       "options": [
-        "Coral reefs are underwater cities.",
-        "Pollution harms ocean animals.",
-        "The water temperature was 28 degrees.",
-        "The sea turtle glided through the blue water like a silent bird in flight."
+        "Clear Opinion or Point of View",
+        "Listing five unrelated anecdotes",
+        "Hiding your position until the very end",
+        "Avoiding all facts and statistics"
       ],
-      "answer": 3,
-      "explanation": "A simile compares two things using 'like' or 'as' ('like a silent bird in flight').",
+      "answer": 0,
+      "explanation": "Unit 4 p. 48 (#1 Clear Opinion or Point of View) emphasizes stating the writer's opinion or position clearly.",
       "category": "writing"
     }
   ]

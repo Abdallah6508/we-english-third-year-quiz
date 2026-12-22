@@ -1,7 +1,7 @@
 /* ============================================================================
    WE English Third Year — Unified 6-Unit & 5-Section Anti-Repeat Quiz Engine
    870-Question Bank (6 Units × [50 Vocab, 50 Grammar, 15 Reading, 15 Listening, 15 Writing])
-   + 11 Built-in Curriculum Reading Passages (Split-Screen + Grouped Passage Order)
+   + 12 Built-in Curriculum Reading Passages (Split-Screen + Grouped Passage Order)
    - Any Individual Section:     15 Fresh Random Qs / Round
    - All Topics Mixed in a Unit: 20 Fresh Random Qs (from 145 Qs)
    - Full Mega Mix (All 6 Units):50 Fresh Random Qs (from 870 Qs)
@@ -47,11 +47,11 @@
       writing:    "Persuasive Writing & Call to Action"
     },
     unit4: {
-      vocabulary: "Marine life, reefs & proverbs",
-      grammar:    "Participle / Compound Adj. & Modal Verbs",
-      reading:    "A Colorful Underwater City (Coral Reefs)",
-      listening:  "Oceans, Coasts, Whales & Weather",
-      writing:    "3-Part Short Story & Formal Complaints"
+      vocabulary: "Coral reefs, weather & climate terms",
+      grammar:    "Modal Verbs of Deduction, Blame & Regret",
+      reading:    "Coral Reefs & Global Climate (Sea Level Rise)",
+      listening:  "Meteorologist, Coastal Cities & Weather",
+      writing:    "Persuasive Writing & Call to Action"
     },
     unit5: {
       vocabulary: "Future careers, mindset & idioms",

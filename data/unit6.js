@@ -269,15 +269,15 @@ window.QUIZ_UNITS.unit6 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "She had to politely __________ the dinner invitation because she was studying for her final exam.",
+      "prompt": "Eating more vegetables and staying socially active will __________ your immune system. (Unit 6 p. 17)",
       "options": [
-        "decline",
-        "cheer",
-        "celebrate",
-        "boost"
+        "reassure",
+        "strengthen",
+        "insist",
+        "isolate"
       ],
-      "answer": 0,
-      "explanation": "'Decline' means to politely refuse an offer or invitation.",
+      "answer": 1,
+      "explanation": "Official Unit 6 Lesson 1 MCQ (p. 17 Q3): 'strengthen' means to make stronger or more effective.",
       "category": "vocabulary"
     },
     {
@@ -405,15 +405,15 @@ window.QUIZ_UNITS.unit6 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "Even when things went wrong, Sarah stayed __________ and smiled to make her friend feel better.",
+      "prompt": "At the cool downtown restaurant in Lesson 1, the atmosphere was lively and everyone seemed __________.",
       "options": [
-        "furious",
-        "packed",
         "cheerful",
-        "mortifying"
+        "helpless",
+        "dull",
+        "unbearable"
       ],
-      "answer": 2,
-      "explanation": "'Cheerful' means noticeably happy, upbeat, and optimistic.",
+      "answer": 0,
+      "explanation": "Unit 6 Lesson 1 (p. 8) describes the restaurant's lively, cheerful atmosphere before the spilled-drink accident.",
       "category": "vocabulary"
     },
     {
@@ -541,15 +541,15 @@ window.QUIZ_UNITS.unit6 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "What does the adverb 'significantly' mean when describing how socializing boosts well-being?",
+      "prompt": "After losing his job, he experienced deep sadness and was diagnosed with __________. (Unit 6 p. 28)",
       "options": [
-        "in a large, noticeable, and meaningful way",
-        "accidentally and slightly",
-        "rarely and barely",
-        "only on the outward surface"
+        "depression",
+        "promotion",
+        "glamour",
+        "affection"
       ],
       "answer": 0,
-      "explanation": "'Significantly' means to a great, important, and measurable degree.",
+      "explanation": "Official Unit 6 Lesson 2 MCQ (p. 28 Q5): 'depression' is a medical condition involving persistent deep sadness.",
       "category": "vocabulary"
     },
     {
@@ -644,15 +644,15 @@ window.QUIZ_UNITS.unit6 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "Sarah kindly laughed off the spilled drink, saying that silly __________ happen to everyone.",
+      "prompt": "Seeing how embarrassed I was when she returned, Sarah reassured me that such __________ happen all the time.",
       "options": [
         "incidents",
-        "promotions",
         "hormones",
+        "promotions",
         "schedules"
       ],
       "answer": 0,
-      "explanation": "An 'incident' is a specific event — often unexpected, awkward, or unusual."
+      "explanation": "Unit 6 Lesson 1 (p. 9): after returning from cleaning her dress, Sarah reassured the narrator that such incidents happen all the time."
     },
     {
       "id": "unit6_v37",
@@ -848,15 +848,15 @@ window.QUIZ_UNITS.unit6 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "Someone you know only casually — not a close, trusted friend — is called an __________.",
+      "prompt": "The flood was a terrible __________ for the small village. (Unit 6 p. 13)",
       "options": [
-        "acquaintance",
-        "empathy",
-        "outing",
-        "interaction"
+        "promotion",
+        "disaster",
+        "confidence",
+        "weeknight"
       ],
-      "answer": 0,
-      "explanation": "An 'acquaintance' is someone you know slightly, as opposed to a close friend."
+      "answer": 1,
+      "explanation": "Official Unit 6 Lesson 1 MCQ (p. 13 Q3 / p. 18 Q3): 'disaster' means a sudden catastrophe causing great damage or trouble."
     },
     {
       "id": "unit6_v49",
@@ -865,15 +865,15 @@ window.QUIZ_UNITS.unit6 = {
       "icon": "💬",
       "color": "#8b5cf6",
       "type": "mcq",
-      "prompt": "A short, enjoyable trip outdoors with friends — like Hend's picnic in the park — is an __________.",
+      "prompt": "__________ interaction is particularly powerful for building strong friendships. (Unit 6 p. 19)",
       "options": [
-        "outing",
-        "anxiety",
-        "incident",
-        "schedule"
+        "Face-to-face",
+        "Superficial",
+        "Dull",
+        "Helpless"
       ],
       "answer": 0,
-      "explanation": "An 'outing' is a pleasant short trip or social excursion taken for fun."
+      "explanation": "Official Unit 6 MCQ (p. 19 Q14) & Lesson 2 script (p. 25): 'Face-to-face interaction is particularly powerful.'"
     },
     {
       "id": "unit6_v50",
@@ -1289,15 +1289,15 @@ window.QUIZ_UNITS.unit6 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "My mom asks me every day where I __________ after school.",
+      "prompt": "She asked me why __________ to the party the night before. (Unit 6 p. 39)",
       "options": [
-        "had gone",
-        "would go",
-        "am going",
-        "was going"
+        "hadn't I come",
+        "I hadn't come",
+        "didn't I come",
+        "I haven't come"
       ],
-      "answer": 2,
-      "explanation": "Because the reporting verb 'asks' is in the PRESENT simple, keep the present tense ('am going')!",
+      "answer": 1,
+      "explanation": "Official Unit 6 Lesson 3 MCQ (p. 39 Q4): reported Wh-questions keep statement word order ('I hadn't come') and backshift to Past Perfect.",
       "category": "grammar"
     },
     {
@@ -1528,15 +1528,15 @@ window.QUIZ_UNITS.unit6 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "My dad wants to know what time the movie __________ tonight.",
+      "prompt": "Toka wanted to know __________ I was ready for the trip or not. (Unit 6 p. 40)",
       "options": [
-        "starts",
-        "does it start",
-        "started",
-        "had started"
+        "that",
+        "whether",
+        "what",
+        "who"
       ],
-      "answer": 0,
-      "explanation": "Because the reporting verb 'wants to know' is in the present, keep Present Simple ('starts') with statement order."
+      "answer": 1,
+      "explanation": "Official Unit 6 Lesson 3 MCQ (p. 40 Q6): use 'whether' (not 'if') directly before 'or not' in reported Yes/No questions."
     },
     {
       "id": "unit6_g39",
@@ -1579,15 +1579,15 @@ window.QUIZ_UNITS.unit6 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Which punctuation mark belongs at the end of: 'Could you tell me where the park entrance is___'?",
+      "prompt": "The manager asked why I __________ to change that suit. (Unit 6 p. 40)",
       "options": [
-        "A question mark (?)",
-        "A full stop (.)",
-        "An exclamation mark (!)",
-        "A semicolon (;)"
+        "want",
+        "wanted",
+        "do I want",
+        "did I want"
       ],
-      "answer": 0,
-      "explanation": "Because the main clause ('Could you tell me...') is itself a direct polite question, it ends with '?'."
+      "answer": 1,
+      "explanation": "Official Unit 6 Lesson 3 MCQ (p. 40 Q7): statement order without 'do/did' + backshift to Past Simple ('wanted')."
     },
     {
       "id": "unit6_g42",
@@ -1732,15 +1732,15 @@ window.QUIZ_UNITS.unit6 = {
       "icon": "⚙️",
       "color": "#f59e0b",
       "type": "mcq",
-      "prompt": "Direct: 'Must we book a table tonight?' → Reported: They asked if they __________ book a table that night.",
+      "prompt": "My friend wanted to know how long __________ sleeping in bed. (Unit 6 p. 40)",
       "options": [
-        "had to",
-        "must to",
-        "have to",
-        "should to"
+        "had I been",
+        "I had been",
+        "have I been",
+        "was I"
       ],
-      "answer": 0,
-      "explanation": "In past reported questions, 'must' (obligation) shifts to 'had to', and 'tonight' becomes 'that night'."
+      "answer": 1,
+      "explanation": "Official Unit 6 Lesson 3 MCQ (p. 40 Q9): statement word order + backshift to Past Perfect Continuous ('I had been')."
     },
     {
       "id": "unit6_r01",
@@ -2241,15 +2241,15 @@ window.QUIZ_UNITS.unit6 = {
       "color": "#ec4899",
       "video": "lesson3",
       "type": "mcq",
-      "prompt": "In 'A Beautiful Day with Friends' (3D Video), who is the main narrator describing the park outing?",
+      "prompt": "In 'A Beautiful Day with Friends' (3D Video), who is the main character enjoying the sunny day at the park with her friends?",
       "options": [
-        "Rania",
         "Rawan",
+        "Sarah",
         "Hend",
         "Amina"
       ],
       "answer": 2,
-      "explanation": "Hend narrates the joyful day she spent outdoors in the park with her close friends.",
+      "explanation": "Unit 6 Lesson 3 (p. 36) tells the story in third person about Hend spending a wonderful Saturday at the park with her friends.",
       "category": "listening"
     },
     {
@@ -2444,15 +2444,15 @@ window.QUIZ_UNITS.unit6 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "When reviewing a movie or novel, what golden rule should you follow about the ending?",
+      "prompt": "According to Unit 6's Review Writing guide (p. 55), what type of words should you use in 'Specific Details' to describe plot, acting, or atmosphere?",
       "options": [
-        "Reveal every secret twist in the very first sentence",
-        "Never mention the genre or main characters",
-        "Copy the entire script word for word",
-        "Summarize the plot hook WITHOUT giving away major spoilers"
+        "Descriptive adjectives",
+        "Only numbers and dates",
+        "Imperative warning commands",
+        "Past-tense reporting verbs only"
       ],
-      "answer": 3,
-      "explanation": "Good reviewers describe the premise and acting while keeping major plot twists unspoiled.",
+      "answer": 0,
+      "explanation": "Unit 6 Lesson 4 (p. 55, #2 Specific Details) specifically advises using descriptive adjectives to describe plot, characters, acting, atmosphere, design, or performance.",
       "category": "writing"
     },
     {
@@ -2478,15 +2478,15 @@ window.QUIZ_UNITS.unit6 = {
       "icon": "✍️",
       "color": "#10b981",
       "type": "mcq",
-      "prompt": "Which linking phrase smoothly shifts from Pros to Cons inside a review?",
+      "prompt": "In Unit 6's Review Writing guide (p. 55), how should you strengthen the 'Pros and Cons' section?",
       "options": [
-        "On the downside, ...",
-        "For example, ...",
-        "In conclusion, ...",
-        "First of all, ..."
+        "By giving reasons and supporting them with examples",
+        "By listing only pros and hiding every weakness",
+        "By copying the title three times",
+        "By leaving out any personal opinion"
       ],
       "answer": 0,
-      "explanation": "'On the downside,...' or 'One minor drawback is...' cleanly introduces constructive criticism.",
+      "explanation": "Unit 6 Lesson 4 (p. 55, #3 Pros and Cons) instructs writers to explain what they liked and didn't like, giving reasons and supporting them with examples.",
       "category": "writing"
     },
     {
@@ -2497,13 +2497,13 @@ window.QUIZ_UNITS.unit6 = {
       "type": "mcq",
       "prompt": "In the 4-part Structure of a Review, what goes in Part 2 ('Specific Details')?",
       "options": [
-        "Only a single thumbs-up emoji",
-        "Concrete facts about the setting, service, plot/cast, menu, or features without spoiling endings",
-        "A complaint about unrelated restaurants",
-        "The final star rating alone"
+        "Only the final star rating and ticket price",
+        "Key aspects like plot, characters, acting, atmosphere, design, or performance using descriptive adjectives",
+        "A copy of the author's full home address",
+        "Unrelated jokes to make the essay longer"
       ],
       "answer": 1,
-      "explanation": "Specific Details give readers clear context before you weigh the Pros & Cons.",
+      "explanation": "Unit 6 Lesson 4 (p. 55, Part 2: Specific Details) covers main aspects (plot, characters, acting, atmosphere, design, performance) using descriptive adjectives.",
       "category": "writing"
     },
     {
