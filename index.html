@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WE English — Third Year Curriculum Assessment</title>
-  <link rel="stylesheet" href="styles.css?v=13" />
+  <link rel="stylesheet" href="styles.css?v=14" />
 </head>
 <body>
   <canvas id="confetti" aria-hidden="true"></canvas>
@@ -48,34 +48,53 @@
           <dl class="hero-metrics" aria-label="Curriculum Bank Summary">
             <div class="metric-item">
               <dt>Units</dt>
-              <dd>06</dd>
+              <dd id="metricUnits">12</dd>
             </div>
             <div class="metric-item">
               <dt>Questions</dt>
-              <dd>870</dd>
+              <dd id="metricQuestions">1,740</dd>
             </div>
             <div class="metric-item">
               <dt>Passages</dt>
-              <dd>12</dd>
+              <dd id="metricPassages">24</dd>
             </div>
             <div class="metric-item">
               <dt>3D Videos</dt>
-              <dd>10</dd>
+              <dd id="metricVideos">10</dd>
             </div>
           </dl>
+        </div>
+
+        <!-- TERM SWITCHER BAR (TERM 1 / TERM 2 / ALL 12 UNITS) -->
+        <div class="term-bar">
+          <div class="term-tabs" role="tablist" aria-label="Curriculum Term">
+            <button id="tabTerm1" type="button" role="tab" aria-selected="true" class="term-tab active" data-term="term1">
+              <span>First Term</span>
+              <span class="term-tab-meta">Units 01&ndash;06</span>
+            </button>
+            <button id="tabTerm2" type="button" role="tab" aria-selected="false" class="term-tab" data-term="term2">
+              <span>Second Term</span>
+              <span class="term-tab-meta">Units 07&ndash;12</span>
+            </button>
+            <button id="tabAllTerms" type="button" role="tab" aria-selected="false" class="term-tab" data-term="all">
+              <span>All Units</span>
+              <span class="term-tab-meta">01&ndash;12</span>
+            </button>
+          </div>
+          <div id="termSummaryNote" class="term-summary">Showing Units 01&ndash;06 &middot; 870 Questions &middot; 12 Passages &middot; 10 3D Videos</div>
         </div>
 
         <!-- 3x2 STRUCTURED UNIT CARDS GRID (RENDERED BY app.js) -->
         <div id="unitGrid" class="unit-grid"></div>
 
-        <!-- ALL 6 UNITS COMPREHENSIVE ASSESSMENT CALLOUT -->
+        <!-- COMPREHENSIVE TERM / FULL CURRICULUM ASSESSMENT CALLOUT -->
         <button id="allMixBtn" type="button" class="mega-callout">
           <span class="mega-callout-left">
             <span class="mega-icon-box" id="megaIconSlot" aria-hidden="true"></span>
             <span class="mega-copy">
-              <span class="mega-kicker">Comprehensive Review</span>
-              <span class="mega-title">All 6 Units Mega Assessment</span>
-              <span class="mega-sub">Practice by individual skill across all units or launch a 50-question comprehensive mix from the 870-question bank.</span>
+              <span id="megaKicker" class="mega-kicker">Term 1 Comprehensive Review</span>
+              <span id="megaTitle" class="mega-title">First Term Mega Assessment (Units 1&ndash;6)</span>
+              <span id="megaSub" class="mega-sub">Practice by individual skill across Term 1 or launch a 50-question comprehensive mix from the 870-question bank.</span>
             </span>
           </span>
           <span class="mega-cta">
@@ -238,14 +257,20 @@
     </div>
   </div>
 
-  <!-- ALL 6 UNITS QUESTION BANKS (870 TEXTBOOK-VERIFIED QUESTIONS + 12 READING PASSAGES + 10 3D VIDEOS) -->
-  <script src="data/unit1.js?v=13"></script>
-  <script src="data/unit2.js?v=13"></script>
-  <script src="data/unit3.js?v=13"></script>
-  <script src="data/unit4.js?v=13"></script>
-  <script src="data/unit5.js?v=13"></script>
-  <script src="data/unit6.js?v=13"></script>
-  <script src="data/sfx.js?v=13"></script>
-  <script src="app.js?v=13"></script>
+  <!-- ALL 12 UNITS QUESTION BANKS (1,740 TEXTBOOK-VERIFIED QUESTIONS + 24 READING PASSAGES + 10 3D VIDEOS) -->
+  <script src="data/unit1.js?v=14"></script>
+  <script src="data/unit2.js?v=14"></script>
+  <script src="data/unit3.js?v=14"></script>
+  <script src="data/unit4.js?v=14"></script>
+  <script src="data/unit5.js?v=14"></script>
+  <script src="data/unit6.js?v=14"></script>
+  <script src="data/unit7.js?v=14"></script>
+  <script src="data/unit8.js?v=14"></script>
+  <script src="data/unit9.js?v=14"></script>
+  <script src="data/unit10.js?v=14"></script>
+  <script src="data/unit11.js?v=14"></script>
+  <script src="data/unit12.js?v=14"></script>
+  <script src="data/sfx.js?v=14"></script>
+  <script src="app.js?v=14"></script>
 </body>
 </html>

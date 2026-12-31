@@ -1,11 +1,11 @@
 /* ============================================================================
-   WE English Third Year — Unified 6-Unit & 5-Section Anti-Repeat Quiz Engine
-   870-Question Textbook-Verified Bank (6 Units × [50 Vocab, 50 Grammar, 15 Reading, 15 Listening, 15 Writing])
-   + 12 Built-in Curriculum Reading Passages (Split-Screen + Grouped Passage Order)
+   WE English Third Year — Unified 12-Unit (Term 1 & Term 2) & 5-Section Quiz Engine
+   1,740-Question Textbook-Verified Bank (12 Units × [50 Vocab, 50 Grammar, 15 Reading, 15 Listening, 15 Writing])
+   + 24 Built-in Curriculum Reading Passages (Split-Screen + Grouped Passage Order)
    + 10 On-Demand 3D Listening Videos (Zero Preload)
-   - Any Individual Section:     15 Fresh Random Qs / Round
-   - All Topics Mixed in a Unit: 20 Fresh Random Qs (from 145 Qs)
-   - Full Mega Mix (All 6 Units):50 Fresh Random Qs (from 870 Qs)
+   - Any Individual Section:      15 Fresh Random Qs / Round
+   - All Topics Mixed in a Unit:  20 Fresh Random Qs (from 145 Qs)
+   - Term / Full Mega Mix:        50 Fresh Random Qs (from 870 or 1,740 Qs)
    ============================================================================ */
 
 (() => {
@@ -13,7 +13,14 @@
 
   const $ = (id) => document.getElementById(id);
   const LETTERS = ["A", "B", "C", "D"];
-  const UNIT_ORDER = ["unit1", "unit2", "unit3", "unit4", "unit5", "unit6"];
+  const TERM1_UNITS = ["unit1", "unit2", "unit3", "unit4", "unit5", "unit6"];
+  const TERM2_UNITS = ["unit7", "unit8", "unit9", "unit10", "unit11", "unit12"];
+  const UNIT_ORDER = [...TERM1_UNITS, ...TERM2_UNITS];
+  const TERM_UNITS = {
+    term1: TERM1_UNITS,
+    term2: TERM2_UNITS,
+    all: UNIT_ORDER
+  };
   const CATEGORY_ORDER = ["vocabulary", "grammar", "reading", "listening", "writing"];
 
   // Crisp 1.75px stroke inline SVG icon library (100% offline, zero emoji clutter)
@@ -25,6 +32,12 @@
     unit4:      `<svg ${SVG_ATTR}><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/><path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1"/></svg>`,
     unit5:      `<svg ${SVG_ATTR}><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>`,
     unit6:      `<svg ${SVG_ATTR}><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`,
+    unit7:      `<svg ${SVG_ATTR}><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>`,
+    unit8:      `<svg ${SVG_ATTR}><line x1="3" y1="22" x2="21" y2="22"/><line x1="6" y1="18" x2="6" y2="11"/><line x1="10" y1="18" x2="10" y2="11"/><line x1="14" y1="18" x2="14" y2="11"/><line x1="18" y1="18" x2="18" y2="11"/><polygon points="12 2 20 7 4 7 12 2"/></svg>`,
+    unit9:      `<svg ${SVG_ATTR}><circle cx="12" cy="12" r="5"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-24 12 12)"/></svg>`,
+    unit10:     `<svg ${SVG_ATTR}><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>`,
+    unit11:     `<svg ${SVG_ATTR}><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><line x1="16" y1="8" x2="2" y2="22"/><line x1="17.5" y1="15" x2="9" y2="15"/></svg>`,
+    unit12:     `<svg ${SVG_ATTR}><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>`,
     vocabulary: `<svg ${SVG_ATTR}><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg>`,
     grammar:    `<svg ${SVG_ATTR}><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>`,
     reading:    `<svg ${SVG_ATTR}><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>`,
@@ -93,17 +106,77 @@
       listening:  "3D Videos: Socializing & Day in the Park",
       writing:    "4-Part Review Writing & Pros/Cons"
     },
+    unit7: {
+      vocabulary: "Airport terms, travel & idioms",
+      grammar:    "Past Perfect Simple & Continuous",
+      reading:    "Airport Journey & First Trip to Japan",
+      listening:  "Cairo Airport Advice & Paris or Berlin?",
+      writing:    "Expository Essay & Linking Words"
+    },
+    unit8: {
+      vocabulary: "Ancient civilizations, geography & heritage",
+      grammar:    "Active & Passive Voice (All Tenses)",
+      reading:    "Crossroads of Civilizations & Ancient China",
+      listening:  "Hammurabi of Babylon & A Tourist Diary",
+      writing:    "Descriptive Essay & Sensory Details"
+    },
+    unit9: {
+      vocabulary: "Black holes, astronomy & synonyms/antonyms",
+      grammar:    "Verbs + to-infinitive vs. Gerund (-ing)",
+      reading:    "Journey to a Black Hole & Mystery of Black Holes",
+      listening:  "Mysteries of the Sky, Myth or Fact & Radio Show",
+      writing:    "4-Step Mystery Story & 2019 News Report"
+    },
+    unit10: {
+      vocabulary: "Hospitality, kindness, customs & synonyms",
+      grammar:    "Defining, Non-Defining & Reduced Relative Clauses",
+      reading:    "Expressions of Kindness & Welcoming Strangers",
+      listening:  "Hospitality Radio Show & Magda's Story",
+      writing:    "Diary (Journal) Entry Structure & Feelings"
+    },
+    unit11: {
+      vocabulary: "Genres, poetry terms, synonyms & idioms",
+      grammar:    "Comparatives, Superlatives & Absolute Adjectives",
+      reading:    "Kinds of Literature & The Joy of Poetry",
+      listening:  "Daniel Morris Interview & Comparing Works",
+      writing:    "Poem Structure, Parts & Poetic Imagery"
+    },
+    unit12: {
+      vocabulary: "University life, subjects & synonyms/antonyms",
+      grammar:    "Question Tags & Special Cases",
+      reading:    "Choosing a University & Unusual Degrees",
+      listening:  "Apprenticeships & University vs. School Life",
+      writing:    "Biography Writing (Naguib Mahfouz) & Opinion Essay"
+    },
+    term1: {
+      vocabulary: "Term 1 (Units 1\u20136) Vocabulary & Idioms",
+      grammar:    "Term 1 (Units 1\u20136) Grammar Rules Combined",
+      reading:    "Term 1 (Units 1\u20136) Reading Passages (12 Texts)",
+      listening:  "Term 1 Listening & 10 On-Demand 3D Videos",
+      writing:    "Term 1 Essay & Writing Skills Combined"
+    },
+    term2: {
+      vocabulary: "Term 2 (Units 7\u201312) Vocabulary & Idioms",
+      grammar:    "Term 2 (Units 7\u201312) Grammar Rules Combined",
+      reading:    "Term 2 (Units 7\u201312) Reading Passages (12 Texts)",
+      listening:  "Term 2 Interviews, Radio Shows & Dialogs",
+      writing:    "Term 2 Essays, Diaries, Biographies & Poetry"
+    },
     all: {
-      vocabulary: "All 6 Units Vocabulary & Idioms",
-      grammar:    "All 6 Units Grammar Rules Combined",
-      reading:    "All 6 Units Reading Passages Combined",
-      listening:  "All 6 Units Listening & 10 3D Videos",
-      writing:    "All 6 Units Essay & Writing Skills"
+      vocabulary: "All 12 Units Vocabulary & Idioms Combined",
+      grammar:    "All 12 Units Grammar Rules Combined",
+      reading:    "All 12 Units Reading Passages (24 Texts)",
+      listening:  "All 12 Units Listening & 10 3D Videos",
+      writing:    "All 12 Units Writing & Composition Skills"
     }
   };
 
+  function isMultiUnitMode(modeKey) {
+    return modeKey === "all" || modeKey === "term1" || modeKey === "term2";
+  }
+
   function getRoundSize(modeKey, categoryKey) {
-    if (modeKey === "all" && categoryKey === "mixed") return 50;
+    if (isMultiUnitMode(modeKey) && categoryKey === "mixed") return 50;
     if (categoryKey === "mixed") return 20;
     return 15;
   }
@@ -135,12 +208,30 @@
   }
 
   function getUnitMeta(modeKey) {
+    if (modeKey === "term1") {
+      return {
+        key: "term1",
+        number: 0,
+        shortTitle: "Term 1 (Units 1\u20136)",
+        title: "First Term Assessment (Units 1\u20136)",
+        hasVideos: true
+      };
+    }
+    if (modeKey === "term2") {
+      return {
+        key: "term2",
+        number: 0,
+        shortTitle: "Term 2 (Units 7\u201312)",
+        title: "Second Term Assessment (Units 7\u201312)",
+        hasVideos: false
+      };
+    }
     if (modeKey === "all") {
       return {
         key: "all",
         number: 0,
-        shortTitle: "All 6 Units",
-        title: "Comprehensive Curriculum Review",
+        shortTitle: "All 12 Units",
+        title: "Full Curriculum Assessment (Units 1\u201312)",
         hasVideos: true
       };
     }
@@ -149,7 +240,8 @@
 
   function getQuestionPool(modeKey, categoryKey = "mixed") {
     const combined = [];
-    const targetUnits = modeKey === "all" ? UNIT_ORDER : [modeKey];
+    const targetUnits = TERM_UNITS[modeKey] || [modeKey];
+    const multi = isMultiUnitMode(modeKey);
     for (const uk of targetUnits) {
       const u = window.QUIZ_UNITS[uk];
       if (!u) continue;
@@ -158,8 +250,8 @@
         combined.push({
           ...q,
           unitKey: u.key,
-          unitBadge: modeKey === "all" ? u.shortTitle : `${u.shortTitle}: ${u.title}`,
-          groupKey: modeKey === "all" ? u.shortTitle : q.topic
+          unitBadge: multi ? u.shortTitle : `${u.shortTitle}: ${u.title}`,
+          groupKey: multi ? u.shortTitle : q.topic
         });
       });
     }
@@ -447,6 +539,7 @@
   })();
 
   // App State
+  let currentTerm = "term1";
   let currentMode = "unit1";
   let currentCategory = "mixed";
   let roundQuestions = [];
@@ -481,11 +574,53 @@
     }
   }
 
-  // Screen 1: Render 6 Clean Institutional Unit Cards
+  // Screen 1: Render Institutional Unit Cards for Active Term (Term 1 / Term 2 / All 12)
   function renderUnitSelector() {
     const grid = $("unitGrid");
     grid.innerHTML = "";
-    UNIT_ORDER.forEach((uk) => {
+    const activeUnits = TERM_UNITS[currentTerm] || TERM1_UNITS;
+
+    // Sync tab active state
+    document.querySelectorAll(".term-tab").forEach((tab) => {
+      const isActive = tab.dataset.term === currentTerm;
+      tab.classList.toggle("active", isActive);
+      tab.setAttribute("aria-selected", String(isActive));
+    });
+
+    // Compute live curriculum metrics for hero band
+    const allLoadedUnits = UNIT_ORDER.filter((uk) => window.QUIZ_UNITS && window.QUIZ_UNITS[uk]);
+    const totalAllQs = allLoadedUnits.reduce((sum, uk) => sum + window.QUIZ_UNITS[uk].questions.length, 0);
+    const totalAllPassages = Object.keys(window.UNIT_PASSAGES || {}).length;
+    const totalAllVideos = Object.keys(window.UNIT_VIDEOS || {}).length;
+    if ($("metricUnits")) $("metricUnits").textContent = String(allLoadedUnits.length).padStart(2, "0");
+    if ($("metricQuestions")) $("metricQuestions").textContent = totalAllQs.toLocaleString("en-US");
+    if ($("metricPassages")) $("metricPassages").textContent = String(totalAllPassages);
+    if ($("metricVideos")) $("metricVideos").textContent = String(totalAllVideos);
+
+    // Compute active term summary & update Mega Assessment Callout
+    const termLoadedUnits = activeUnits.filter((uk) => window.QUIZ_UNITS && window.QUIZ_UNITS[uk]);
+    const termQs = termLoadedUnits.reduce((sum, uk) => sum + window.QUIZ_UNITS[uk].questions.length, 0);
+    const termPassages = termLoadedUnits.reduce((sum, uk) => sum + Object.keys(window.QUIZ_UNITS[uk].passages || {}).length, 0);
+    const hasTermVideos = termLoadedUnits.some((uk) => window.QUIZ_UNITS[uk].hasVideos);
+
+    if (currentTerm === "term1") {
+      $("termSummaryNote").textContent = `Showing Units 01\u201306 \u00B7 ${termQs.toLocaleString("en-US")} Questions \u00B7 ${termPassages} Passages \u00B7 ${totalAllVideos} 3D Videos`;
+      $("megaKicker").textContent = "Term 1 Comprehensive Review";
+      $("megaTitle").textContent = "First Term Mega Assessment (Units 1\u20136)";
+      $("megaSub").textContent = `Practice by individual skill across Term 1 or launch a 50-question comprehensive mix from the ${termQs.toLocaleString("en-US")}-question bank.`;
+    } else if (currentTerm === "term2") {
+      $("termSummaryNote").textContent = `Showing Units 07\u201312 \u00B7 ${termQs.toLocaleString("en-US")} Questions \u00B7 ${termPassages} Passages`;
+      $("megaKicker").textContent = "Term 2 Comprehensive Review";
+      $("megaTitle").textContent = "Second Term Mega Assessment (Units 7\u201312)";
+      $("megaSub").textContent = `Practice by individual skill across Term 2 or launch a 50-question comprehensive mix from the ${termQs.toLocaleString("en-US")}-question bank.`;
+    } else {
+      $("termSummaryNote").textContent = `Showing All ${termLoadedUnits.length} Units \u00B7 ${termQs.toLocaleString("en-US")} Questions \u00B7 ${termPassages} Passages${hasTermVideos ? ` \u00B7 ${totalAllVideos} 3D Videos` : ""}`;
+      $("megaKicker").textContent = "Full Year Comprehensive Review";
+      $("megaTitle").textContent = `All ${termLoadedUnits.length} Units Mega Assessment`;
+      $("megaSub").textContent = `Practice by individual skill across both terms or launch a 50-question comprehensive mix from the full ${termQs.toLocaleString("en-US")}-question bank.`;
+    }
+
+    activeUnits.forEach((uk) => {
       const u = window.QUIZ_UNITS[uk];
       if (!u) return;
       const numStr = String(u.number).padStart(2, "0");
@@ -521,6 +656,13 @@
     $("unitMixedIconSlot").innerHTML = ICONS.layers;
   }
 
+  function switchTerm(termKey) {
+    if (!TERM_UNITS[termKey] || termKey === currentTerm) return;
+    currentTerm = termKey;
+    SFX.click();
+    renderUnitSelector();
+  }
+
   // Screen 2: Render the 5 Skill Sections + Mixed Button
   function openTopicSelector(modeKey) {
     currentMode = modeKey;
@@ -528,14 +670,14 @@
     closeVideoSilent();
 
     const meta = getUnitMeta(modeKey);
+    const multi = isMultiUnitMode(modeKey);
     const totalCount = getQuestionPool(modeKey, "mixed").length;
-    const tagPrefix = modeKey === "all" ? "All 6 Units" : `Unit ${String(meta.number).padStart(2, "0")}`;
-    $("selectedUnitTag").textContent = `${tagPrefix} \u00B7 ${totalCount} Questions`;
-    $("topicHeading").textContent = modeKey === "all" ? "All 6 Units Assessment" : meta.title;
-    $("topicSubtitle").textContent =
-      modeKey === "all"
-        ? "Choose a skill area across the entire third-year curriculum or launch a 50-question comprehensive mix."
-        : "Choose one of the five curriculum skill sections below, or start a 20-question mixed round.";
+    const tagPrefix = multi ? meta.shortTitle : `Unit ${String(meta.number).padStart(2, "0")}`;
+    $("selectedUnitTag").textContent = `${tagPrefix} \u00B7 ${totalCount.toLocaleString("en-US")} Questions`;
+    $("topicHeading").textContent = meta.title;
+    $("topicSubtitle").textContent = multi
+      ? `Choose a skill area across ${meta.shortTitle} or launch a 50-question comprehensive mix.`
+      : "Choose one of the five curriculum skill sections below, or start a 20-question mixed round.";
 
     const grid = $("topicGrid");
     grid.innerHTML = "";
@@ -549,8 +691,8 @@
       const hasUnitVideos = Boolean(meta.hasVideos) && catKey === "listening";
       const iconSvg = hasUnitVideos ? ICONS.video : ICONS[catKey];
       const title = hasUnitVideos
-        ? (modeKey === "all" ? "All Listening 3D" : "Listening 3D")
-        : (modeKey === "all" ? `All ${cm.label}` : cm.label);
+        ? (multi ? "All Listening 3D" : "Listening 3D")
+        : (multi ? `All ${cm.label}` : cm.label);
 
       const card = document.createElement("button");
       card.type = "button";
@@ -589,14 +731,12 @@
     });
 
     const mixedSize = getRoundSize(modeKey, "mixed");
-    $("unitMixedTitle").textContent =
-      modeKey === "all"
-        ? `Full Comprehensive Mix (${mixedSize} Questions)`
-        : `All Topics Mixed \u2014 ${meta.shortTitle} (${mixedSize} Questions)`;
-    $("unitMixedSub").textContent =
-      modeKey === "all"
-        ? `Randomly drawn without repeats across all 6 units and 5 skills (${totalCount}-question bank)`
-        : `Balanced mix across Vocabulary, Grammar, Reading, Listening, and Writing (${totalCount}-question bank)`;
+    $("unitMixedTitle").textContent = multi
+      ? `${meta.shortTitle} Comprehensive Mix (${mixedSize} Questions)`
+      : `All Topics Mixed \u2014 ${meta.shortTitle} (${mixedSize} Questions)`;
+    $("unitMixedSub").textContent = multi
+      ? `Randomly drawn without repeats across ${meta.shortTitle} and all 5 skills (${totalCount.toLocaleString("en-US")}-question bank)`
+      : `Balanced mix across Vocabulary, Grammar, Reading, Listening, and Writing (${totalCount}-question bank)`;
 
     showScreen("topicScreen");
   }
@@ -720,8 +860,9 @@
     const q = roundQuestions[index];
     const isCorrect = chosen === q.answer;
 
-    const statName = currentMode === "all" ? q.groupKey : q.topic;
-    const statIcon = currentMode === "all" ? (ICONS[q.unitKey] || ICONS.layers) : (ICONS[q.category] || ICONS.layers);
+    const multi = isMultiUnitMode(currentMode);
+    const statName = multi ? q.groupKey : q.topic;
+    const statIcon = multi ? (ICONS[q.unitKey] || ICONS.layers) : (ICONS[q.category] || ICONS.layers);
 
     if (!summaryStats[statName]) {
       summaryStats[statName] = { iconSvg: statIcon, correct: 0, total: 0 };
@@ -885,7 +1026,10 @@
 
   // Bind UI Events
   $("brandHomeBtn").addEventListener("click", goHome);
-  $("allMixBtn").addEventListener("click", () => openTopicSelector("all"));
+  $("tabTerm1").addEventListener("click", () => switchTerm("term1"));
+  $("tabTerm2").addEventListener("click", () => switchTerm("term2"));
+  $("tabAllTerms").addEventListener("click", () => switchTerm("all"));
+  $("allMixBtn").addEventListener("click", () => openTopicSelector(currentTerm));
   $("backToUnitsFromTopics").addEventListener("click", goHome);
   $("unitMixedBtn").addEventListener("click", () => startQuiz(currentMode, "mixed"));
 

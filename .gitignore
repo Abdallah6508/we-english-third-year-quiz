@@ -4,6 +4,8 @@ slide_previews/
 *.py
 *.bat
 *.png
+*.pdf
+الترم التاني/
 pptx_seen_state.json
 video_posters/
 __pycache__/
