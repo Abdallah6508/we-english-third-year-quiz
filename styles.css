@@ -85,6 +85,36 @@
   padding: 0;
 }
 
+[hidden] {
+  display: none !important;
+}
+
+.skip-link {
+  position: absolute;
+  inset-inline-start: 16px;
+  top: -64px;
+  z-index: 120;
+  padding: 10px 16px;
+  border-radius: var(--radius-sm);
+  background: #4f1d7a;
+  color: #ffffff;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: var(--shadow-md);
+  transition: top 0.14s ease;
+}
+
+.skip-link:focus {
+  top: 12px;
+  outline: 2px solid #f3d285;
+  outline-offset: 2px;
+}
+
+.app-main:focus {
+  outline: none;
+}
+
 html, body {
   width: 100%;
   min-height: 100vh;
@@ -514,6 +544,13 @@ h1 {
   color: #ffffff;
 }
 
+.term-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
 .term-summary {
   font-size: 0.82rem;
   font-weight: 600;
@@ -521,7 +558,24 @@ h1 {
   font-variant-numeric: tabular-nums;
 }
 
-/* 3x2 Unit Cards Grid */
+.btn-reset-progress {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--ink-secondary);
+  background: var(--surface);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  padding: 5px 11px;
+  transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+}
+
+.btn-reset-progress:hover {
+  border-color: var(--err);
+  color: var(--err);
+  background: var(--err-bg);
+}
+
+/* Unit Cards Grid — Editorial Typographic Index */
 .unit-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -533,18 +587,20 @@ h1 {
   position: relative;
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  padding: 22px 22px 20px;
+  gap: 10px;
+  padding: 22px 22px 18px;
   border-radius: var(--radius-md);
   background: var(--surface);
   border: 1px solid var(--border);
+  border-top: 3px solid transparent;
   box-shadow: var(--shadow-xs);
-  text-align: left;
+  text-align: start;
   transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease;
 }
 
 .unit-card:hover {
   border-color: var(--brand);
+  border-top-color: var(--brand);
   box-shadow: var(--shadow-md);
   transform: translateY(-2px);
 }
@@ -556,15 +612,54 @@ h1 {
 
 .unit-card-top {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   justify-content: space-between;
   gap: 10px;
 }
 
 .unit-index {
   display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.unit-numeral {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--brand);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.unit-card-focus {
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--ink-secondary);
+}
+
+.progress-chip {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--ok);
+  background: var(--ok-bg);
+  border: 1px solid var(--ok-border);
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-variant-numeric: tabular-nums;
+}
+
+.topic-card .unit-card-top {
   align-items: center;
-  gap: 10px;
+}
+
+.topic-card.is-core {
+  border-top-color: var(--brand-border);
+}
+
+.topic-card.is-core:hover {
+  border-top-color: var(--brand);
 }
 
 .card-icon-wrap {
@@ -805,6 +900,9 @@ h1 {
   border-bottom: 1px solid var(--border);
 }
 
+/* Asymmetric Content-Driven Syllabus Grid:
+   Row 1: Core 50-Q Banks (Vocabulary & Grammar, 3 cols each)
+   Row 2: Applied 15-Q Skills (Reading, Listening, Writing, 2 cols each) */
 .topic-grid {
   display: grid;
   grid-template-columns: repeat(6, 1fr);
@@ -816,12 +914,9 @@ h1 {
   grid-column: span 2;
 }
 
-.topic-grid .unit-card:nth-child(4) {
-  grid-column: 2 / span 2;
-}
-
-.topic-grid .unit-card:nth-child(5) {
-  grid-column: 4 / span 2;
+.topic-grid .unit-card:nth-child(1),
+.topic-grid .unit-card:nth-child(2) {
+  grid-column: span 3;
 }
 
 /* ============================================================================
@@ -1508,8 +1603,8 @@ h1 {
     grid-template-columns: repeat(2, 1fr);
   }
   .topic-grid .unit-card,
-  .topic-grid .unit-card:nth-child(4),
-  .topic-grid .unit-card:nth-child(5) {
+  .topic-grid .unit-card:nth-child(1),
+  .topic-grid .unit-card:nth-child(2) {
     grid-column: auto;
   }
 }
@@ -1600,5 +1695,14 @@ h1 {
   }
   .result-card {
     padding: 28px 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

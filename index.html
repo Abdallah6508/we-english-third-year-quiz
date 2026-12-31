@@ -3,13 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; media-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'" />
+  <meta name="description" content="WE Secondary School of Applied Technology Third Year Advanced English question bank across Units 1 to 12, with side-by-side reading passages and on-demand 3D listening videos." />
+  <meta name="theme-color" content="#4f1d7a" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234f1d7a'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Segoe UI,Arial,sans-serif' font-weight='800' font-size='26' letter-spacing='1'%3EWE%3C/text%3E%3C/svg%3E" />
   <title>WE English — Third Year Curriculum Assessment</title>
-  <link rel="stylesheet" href="styles.css?v=14" />
+  <link rel="stylesheet" href="styles.css?v=15" />
 </head>
 <body>
+  <a href="#mainContent" class="skip-link">Skip to main content</a>
   <canvas id="confetti" aria-hidden="true"></canvas>
 
-  <!-- PERSISTENT INSTITUTIONAL TOP NAVIGATION BAR -->
   <header class="app-bar">
     <div class="app-bar-inner">
       <button id="brandHomeBtn" type="button" class="brand-lockup" title="Return to Units">
@@ -35,15 +39,14 @@
     </div>
   </header>
 
-  <main class="app-main">
-    <!-- SCREEN 1: INSTITUTIONAL HOME DASHBOARD -->
+  <main id="mainContent" class="app-main" tabindex="-1">
     <section id="welcomeScreen" class="screen active">
       <div class="container">
         <div class="hero-band">
           <div class="hero-copy">
             <div class="eyebrow">Advanced English &middot; Third Year Curriculum</div>
             <h1>Select a Curriculum Unit</h1>
-            <p class="hero-desc">Interactive assessment bank aligned strictly with the WE Third Year textbooks, featuring split-screen reading passages and on-demand 3D listening videos.</p>
+            <p class="hero-desc">Practice questions drawn directly from the WE Third Year textbooks, with side-by-side reading passages and on-demand 3D listening videos.</p>
           </div>
           <dl class="hero-metrics" aria-label="Curriculum Bank Summary">
             <div class="metric-item">
@@ -65,7 +68,6 @@
           </dl>
         </div>
 
-        <!-- TERM SWITCHER BAR (TERM 1 / TERM 2 / ALL 12 UNITS) -->
         <div class="term-bar">
           <div class="term-tabs" role="tablist" aria-label="Curriculum Term">
             <button id="tabTerm1" type="button" role="tab" aria-selected="true" class="term-tab active" data-term="term1">
@@ -81,36 +83,36 @@
               <span class="term-tab-meta">01&ndash;12</span>
             </button>
           </div>
-          <div id="termSummaryNote" class="term-summary">Showing Units 01&ndash;06 &middot; 870 Questions &middot; 12 Passages &middot; 10 3D Videos</div>
+          <div class="term-bar-right">
+            <div id="termSummaryNote" class="term-summary">Showing Units 01&ndash;06 &middot; 870 Questions &middot; 12 Passages &middot; 10 3D Videos</div>
+            <button id="resetProgressBtn" type="button" class="btn-reset-progress" hidden>Reset Progress</button>
+          </div>
         </div>
 
-        <!-- 3x2 STRUCTURED UNIT CARDS GRID (RENDERED BY app.js) -->
         <div id="unitGrid" class="unit-grid"></div>
 
-        <!-- COMPREHENSIVE TERM / FULL CURRICULUM ASSESSMENT CALLOUT -->
         <button id="allMixBtn" type="button" class="mega-callout">
           <span class="mega-callout-left">
             <span class="mega-icon-box" id="megaIconSlot" aria-hidden="true"></span>
             <span class="mega-copy">
-              <span id="megaKicker" class="mega-kicker">Term 1 Comprehensive Review</span>
-              <span id="megaTitle" class="mega-title">First Term Mega Assessment (Units 1&ndash;6)</span>
-              <span id="megaSub" class="mega-sub">Practice by individual skill across Term 1 or launch a 50-question comprehensive mix from the 870-question bank.</span>
+              <span id="megaKicker" class="mega-kicker">Term 1 Full Review</span>
+              <span id="megaTitle" class="mega-title">First Term Mixed Assessment (Units 1&ndash;6)</span>
+              <span id="megaSub" class="mega-sub">Practice one skill across Term 1 or start a 50-question mixed round from the 870-question bank.</span>
             </span>
           </span>
           <span class="mega-cta">
-            <span>Open Assessment</span>
-            <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            <span>Open Review</span>
+            <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </span>
         </button>
       </div>
     </section>
 
-    <!-- SCREEN 2: UNIT / SECTION SELECTOR -->
     <section id="topicScreen" class="screen">
       <div class="container">
         <div class="breadcrumb-row">
           <button id="backToUnitsFromTopics" type="button" class="btn-ghost">
-            <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+            <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
             <span>All Units</span>
           </button>
           <span id="selectedUnitTag" class="status-pill">Unit 01 &middot; 145 Questions</span>
@@ -118,13 +120,11 @@
 
         <div class="section-hero">
           <h1 id="topicHeading">Choose a Section</h1>
-          <p id="topicSubtitle" class="hero-desc">Select a specific skill focus or launch a mixed round across all topics in this unit.</p>
+          <p id="topicSubtitle" class="hero-desc">Select a skill below or start a 20-question mixed round across all five sections.</p>
         </div>
 
-        <!-- 5 SKILL SECTION CARDS -->
         <div id="topicGrid" class="topic-grid"></div>
 
-        <!-- MIXED ROUND BAR FOR SELECTED UNIT OR ALL 6 UNITS -->
         <button id="unitMixedBtn" type="button" class="mega-callout compact-callout">
           <span class="mega-callout-left">
             <span class="mega-icon-box" id="unitMixedIconSlot" aria-hidden="true"></span>
@@ -135,23 +135,22 @@
           </span>
           <span class="mega-cta">
             <span>Start Mixed Round</span>
-            <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
           </span>
         </button>
       </div>
     </section>
 
-    <!-- SCREEN 3: FOCUSED QUIZ WORKSPACE (WITH SPLIT-SCREEN READING BOOKLET) -->
     <section id="quizScreen" class="screen quiz-screen">
       <div id="quizWrap" class="quiz-wrap">
         <div class="quiz-subbar">
           <div class="nav-btns">
             <button id="backTopicsBtn" type="button" class="btn-ghost" title="Choose Another Section">
-              <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
+              <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
               <span>Sections</span>
             </button>
             <button id="backUnitsBtn" type="button" class="btn-ghost" title="Choose Another Unit">
-              <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+              <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
               <span>Units</span>
             </button>
           </div>
@@ -166,12 +165,11 @@
         </div>
 
         <div class="quiz-stage">
-          <!-- LEFT PANE (READING QUESTIONS ONLY): EDITORIAL READING BOOKLET -->
           <aside id="passagePane" class="passage-pane" aria-label="Reading Passage">
             <div class="passage-header">
               <div class="passage-meta">
                 <span id="passageLessonPill" class="passage-lesson-pill">Lesson 1 Reading</span>
-                <span id="passageOrderPill" class="passage-order-pill" style="display: none;">Passage 1 of 2</span>
+                <span id="passageOrderPill" class="passage-order-pill" hidden>Passage 1 of 2</span>
               </div>
               <div class="passage-tools">
                 <button id="passageFontDown" type="button" class="tool-btn" title="Decrease text size">A&minus;</button>
@@ -183,7 +181,6 @@
             <div id="passageBody" class="passage-body"></div>
           </aside>
 
-          <!-- RIGHT COLUMN (OR CENTERED WORKSPACE): QUESTION + TACTILE CHOICES + FEEDBACK -->
           <div class="question-column">
             <div class="question-card">
               <div class="topic-row">
@@ -191,8 +188,8 @@
                   <span id="unitPill" class="unit-pill">Unit 1</span>
                   <span id="topicBadge" class="topic-badge">Vocabulary</span>
                 </div>
-                <button id="watchVideoBtn" type="button" class="btn-video" style="display: none;" title="Loads on demand only when clicked">
-                  <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                <button id="watchVideoBtn" type="button" class="btn-video" hidden title="Loads on demand only when clicked">
+                  <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
                   <span>Watch 3D Video</span>
                 </button>
               </div>
@@ -208,7 +205,7 @@
               </div>
               <button id="nextBtn" type="button" class="btn-primary">
                 <span id="nextBtnLabel">Next Question</span>
-                <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </button>
             </div>
           </div>
@@ -216,14 +213,13 @@
       </div>
     </section>
 
-    <!-- SCREEN 4: EDITORIAL ASSESSMENT SUMMARY / RESULTS -->
     <section id="resultScreen" class="screen">
       <div class="result-card">
         <div class="result-emblem" aria-hidden="true">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
         </div>
         <div id="starsRow" class="stars-row" aria-label="Rating"></div>
-        <h1 id="resultHeadline">Outstanding Work</h1>
+        <h1 id="resultHeadline">Strong Result</h1>
         <p id="resultSub" class="result-sub">WE Secondary School &middot; Unit 1 &middot; Vocabulary</p>
 
         <div class="score-display">
@@ -242,12 +238,11 @@
     </section>
   </main>
 
-  <!-- ON-DEMAND 3D VIDEO THEATER MODAL (ZERO PRELOAD — LOADS ONLY WHEN CLICKED) -->
   <div id="videoModal" class="video-modal" role="dialog" aria-modal="true" aria-labelledby="videoTitle">
     <div class="video-box">
       <div class="video-head">
         <h3 id="videoTitle">3D Listening Video</h3>
-        <div id="videoStatus" class="video-status" aria-live="polite" style="display: none;"></div>
+        <div id="videoStatus" class="video-status" aria-live="polite" hidden></div>
       </div>
       <video id="videoPlayer" controls playsinline preload="none"></video>
       <div class="video-actions">
@@ -257,20 +252,19 @@
     </div>
   </div>
 
-  <!-- ALL 12 UNITS QUESTION BANKS (1,740 TEXTBOOK-VERIFIED QUESTIONS + 24 READING PASSAGES + 10 3D VIDEOS) -->
-  <script src="data/unit1.js?v=14"></script>
-  <script src="data/unit2.js?v=14"></script>
-  <script src="data/unit3.js?v=14"></script>
-  <script src="data/unit4.js?v=14"></script>
-  <script src="data/unit5.js?v=14"></script>
-  <script src="data/unit6.js?v=14"></script>
-  <script src="data/unit7.js?v=14"></script>
-  <script src="data/unit8.js?v=14"></script>
-  <script src="data/unit9.js?v=14"></script>
-  <script src="data/unit10.js?v=14"></script>
-  <script src="data/unit11.js?v=14"></script>
-  <script src="data/unit12.js?v=14"></script>
-  <script src="data/sfx.js?v=14"></script>
-  <script src="app.js?v=14"></script>
+  <script src="data/unit1.js?v=15"></script>
+  <script src="data/unit2.js?v=15"></script>
+  <script src="data/unit3.js?v=15"></script>
+  <script src="data/unit4.js?v=15"></script>
+  <script src="data/unit5.js?v=15"></script>
+  <script src="data/unit6.js?v=15"></script>
+  <script src="data/unit7.js?v=15"></script>
+  <script src="data/unit8.js?v=15"></script>
+  <script src="data/unit9.js?v=15"></script>
+  <script src="data/unit10.js?v=15"></script>
+  <script src="data/unit11.js?v=15"></script>
+  <script src="data/unit12.js?v=15"></script>
+  <script src="data/sfx.js?v=15"></script>
+  <script src="app.js?v=15"></script>
 </body>
 </html>
